@@ -479,9 +479,9 @@ input::placeholder { color:#71695d; opacity:1; }
   .feature-grid { gap:1rem; }
   .feature-picture { height:clamp(11rem,52vw,16rem); }
   .resources-layout { gap:1.1rem; }
-  .giraffe { display:block; width:min(45%,9rem); margin-top:1rem; }
+  .giraffe { display:block; width:min(85%,19rem); height:auto; margin-top:1rem; }
   .resource-list { border-inline-start:0; padding-inline-start:0; }
-  .resources-heading p { margin-top:.45rem; }
+  .resources-heading>p { max-width:27ch; margin-top:.45rem; text-wrap:balance; }
   .contact-row { gap:1.4rem; padding:2.5rem 0 1.8rem; }
   .project-address { justify-self:start; }
   .footer-bottom { flex-wrap:wrap; gap:.65rem 1rem; }
