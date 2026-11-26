@@ -552,9 +552,16 @@ body {
   background-image: var(--grain),radial-gradient(ellipse at 50% 38%,#fffaf0 8%,transparent 75%),linear-gradient(90deg,#caa87940,transparent 11% 89%,#caa87940);
 }
 .site-header {
-  background:var(--grain),linear-gradient(#fff8ec,#f8ead5);
-  border-color:#b58a53;
-  box-shadow:0 1px #fff0d5,0 3px 9px #36221122;
+  border-bottom:0;
+  box-shadow:inset 0 -1px #8e602b,inset 0 -3px #e4c492,inset 0 -4px #926d42;
+}
+.site-header .book-mark,.site-header .main-nav a:is(:hover,[aria-current]) { color:#e8c991; }
+.site-header .main-nav a[aria-current]::after { background:currentColor; }
+.site-header .locale { color:#402b28; }
+.site-header .menu-toggle { color:inherit; }
+@media(max-width:56rem) {
+  .site-header .main-nav { background:#401920; }
+  .site-header .main-nav a { border-color:#71534b; }
 }
 .locale { border-color:#ac855b; background:#fff6e6; }
 .locale a[aria-current],.button.wine,.home-search button {
@@ -608,15 +615,16 @@ body {
 }
 .filter-panel:not(.archive-search),.about-aside { background:var(--grain),var(--pale); }
 
-.site-footer {
+.site-header,.site-footer {
   position:relative; background:var(--grain),repeating-linear-gradient(132deg,transparent 0 3px,#efca9820 3px 3.4px,transparent 3.4px 7px),linear-gradient(115deg,#51212b,#38151c);
-  --mark-paper:#49181e; box-shadow:inset 0 1px #8e602b,inset 0 3px #e4c492,inset 0 4px #926d42;
+  --mark-paper:#49181e; color:#faf2e4;
 }
+.site-footer { box-shadow:inset 0 1px #8e602b,inset 0 3px #e4c492,inset 0 4px #926d42; }
 .site-footer::before { top:-20px; }
 .footer-bottom { border-color:#b78f6469; }
 .footer-bottom .book-mark { color:#e8c991; }
 :focus-visible { outline-color:#975116; }
-.site-footer :focus-visible,.hero :focus-visible { outline:3px solid #ffdc95; outline-offset:4px; }
+.site-header :focus-visible,.site-footer :focus-visible,.hero :focus-visible { outline:3px solid #ffdc95; outline-offset:4px; }
 
 @media(min-width:56.01rem) {
   .browse-section::before,.browse-section::after,.shelf-section::before,.resources-section::before {
