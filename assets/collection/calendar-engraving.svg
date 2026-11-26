@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 115" fill="none" stroke="#783a34" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <pattern id="hatch" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 4 4 0" stroke="#783a34" stroke-width=".65" opacity=".6"/></pattern>
+    <pattern id="dates" width="15" height="11" patternUnits="userSpaceOnUse"><path d="m4 4 2-1-.4 4m-2 0h4m5-2h1" stroke="#783a34" stroke-width=".75"/></pattern>
+  </defs>
+  <path d="M13 105h151m-142 3h126m-105 3h86" opacity=".42"/>
+  <path d="m110 20 17 2 33 79-30 4-13-70z" fill="#ebd9ca"/>
+  <path d="m126 23 34 78-30 4-12-63z" fill="url(#hatch)"/>
+  <path d="m110 23 11 2 21 73-15 6" stroke-width="1.3"/>
+  <path d="m38 20 74-1 17 85-108-2z" fill="#fbf2e5" stroke-width="1.6"/>
+  <path d="m38 20 74-1 4 19-82 1z" fill="#edd8c8"/>
+  <path d="m28 91 96 1m-98 5 100 1m-98-54 90-1" stroke-width=".7"/>
+  <path d="m39 47 72-1 9 43-90-1z" fill="url(#dates)" stroke-width=".65"/>
+  <path d="m44 57 69-1m-74 12 77-1m-80 12 82-1" opacity=".35" stroke-width=".6"/>
+  <path d="m49 28 19-.4m13-.3 20-.4m-60 5 66-.8" stroke-width="1"/>
+  <g stroke-width="1.55" fill="#fbf2e5">
+    <path d="M47 24c-7-2-7-15-1-16 5-1 7 5 6 10m12 6c-7-2-7-15-1-16 5-1 7 5 6 10m12 5c-7-2-7-15-1-16 5-1 7 5 6 10m12 6c-7-2-7-15-1-16 5-1 7 5 6 10"/>
+  </g>
+  <path d="m23 103 105 3 33-4m-120 4 68 2m38-1 12-2" stroke-width=".7"/>
+</svg>

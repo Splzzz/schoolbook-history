@@ -1,0 +1,33 @@
+{
+  "id": "book-demo-map",
+  "title": "The Village Map",
+  "year": "1878",
+  "country": {
+    "ru": "Великобритания",
+    "en": "Great Britain"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "authors": [],
+  "bibliography": "The Village Map. — 1878. — 2 с. Учебный макет.",
+  "description": {
+    "ru": "Демонстрационная книга с заданием и ответом. Выходные данные условные.",
+    "en": "Sample booklet with an exercise and answer. Publication details are fictional."
+  },
+  "keywords": [
+    "учебный макет",
+    "демо",
+    "demo",
+    "Geography"
+  ],
+  "coverAlt": {
+    "ru": "Обложка макета «The Village Map»",
+    "en": "Sample cover: The Village Map"
+  },
+  "cover": "additions/book-demo-map/copy.webp",
+  "pdf": "additions/book-demo-map/copy.pdf"
+}

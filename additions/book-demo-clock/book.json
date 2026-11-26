@@ -1,0 +1,33 @@
+{
+  "id": "book-demo-clock",
+  "title": "Часы и минуты",
+  "year": "1901",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "authors": [],
+  "bibliography": "Часы и минуты. — 1901. — 2 с. Учебный макет.",
+  "description": {
+    "ru": "Демонстрационная книга с заданием и ответом. Выходные данные условные.",
+    "en": "Sample booklet with an exercise and answer. Publication details are fictional."
+  },
+  "keywords": [
+    "учебный макет",
+    "демо",
+    "demo",
+    "Арифметика"
+  ],
+  "coverAlt": {
+    "ru": "Обложка макета «Часы и минуты»",
+    "en": "Sample cover: Часы и минуты"
+  },
+  "cover": "additions/book-demo-clock/copy.webp",
+  "pdf": "additions/book-demo-clock/copy.pdf"
+}

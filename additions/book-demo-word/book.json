@@ -1,0 +1,33 @@
+{
+  "id": "book-demo-word",
+  "title": "Мастерская слова",
+  "year": "1868",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "authors": [],
+  "bibliography": "Мастерская слова. — 1868. — 2 с. Учебный макет.",
+  "description": {
+    "ru": "Демонстрационная книга с заданием и ответом. Выходные данные условные.",
+    "en": "Sample booklet with an exercise and answer. Publication details are fictional."
+  },
+  "keywords": [
+    "учебный макет",
+    "демо",
+    "demo",
+    "Русский язык"
+  ],
+  "coverAlt": {
+    "ru": "Обложка макета «Мастерская слова»",
+    "en": "Sample cover: Мастерская слова"
+  },
+  "cover": "additions/book-demo-word/copy.webp",
+  "pdf": "additions/book-demo-word/copy.pdf"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "book-demo-garten",
+  "title": "Der kleine Schulgarten",
+  "year": "1884",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "authors": [],
+  "bibliography": "Der kleine Schulgarten. — 1884. — 2 с. Учебный макет.",
+  "description": {
+    "ru": "Демонстрационная книга с заданием и ответом. Выходные данные условные.",
+    "en": "Sample booklet with an exercise and answer. Publication details are fictional."
+  },
+  "keywords": [
+    "учебный макет",
+    "демо",
+    "demo",
+    "Naturkunde"
+  ],
+  "coverAlt": {
+    "ru": "Обложка макета «Der kleine Schulgarten»",
+    "en": "Sample cover: Der kleine Schulgarten"
+  },
+  "cover": "additions/book-demo-garten/copy.webp",
+  "pdf": "additions/book-demo-garten/copy.pdf"
+}

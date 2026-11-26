@@ -1,0 +1,33 @@
+{
+  "id": "book-demo-fraction",
+  "title": "Доли и дроби",
+  "year": "1912",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "authors": [],
+  "bibliography": "Доли и дроби. — 1912. — 2 с. Учебный макет.",
+  "description": {
+    "ru": "Демонстрационная книга с заданием и ответом. Выходные данные условные.",
+    "en": "Sample booklet with an exercise and answer. Publication details are fictional."
+  },
+  "keywords": [
+    "учебный макет",
+    "демо",
+    "demo",
+    "Арифметика"
+  ],
+  "coverAlt": {
+    "ru": "Обложка макета «Доли и дроби»",
+    "en": "Sample cover: Доли и дроби"
+  },
+  "cover": "additions/book-demo-fraction/copy.webp",
+  "pdf": "additions/book-demo-fraction/copy.pdf"
+}
