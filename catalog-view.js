@@ -55,7 +55,7 @@
     const selected = selectedFacet(field);
     const options = list(field);
     const choices = field === "year"
-      ? [...datedYears.map(year => ({key:String(year), label:String(year)})),
+      ? [...[...datedYears].reverse().map(year => ({key:String(year), label:String(year)})),
         ...options.filter(({key}) => !Number.isFinite(db.yearNumber(key)))]
       : options;
     return `<option value="">${h(t(facets[field][2]))}</option>${choices.map(({key, label}) =>
