@@ -169,11 +169,12 @@
   function resultCard(book) {
     const details = route(`book/${encodeURIComponent(book.id)}`, state.params);
     const preview = db.displayPreview(book);
+    const year = db.displayYear(book);
     const metadata = [book.authors?.join(", "), db.languages(book).map(local).join(", ")].filter(Boolean);
     return `<article class="result-card" data-record="${h(book.id)}">
       ${book.cover || preview ? `<a href="${h(details)}" class="result-image" tabindex="-1" aria-hidden="true">${preview ? image(preview.path, "", 'loading="lazy"') : icon("book", 48)}</a>` : ""}
       <div class="result-body">
-        <div class="edition-meta"><span>${h(local(book.country))}</span><i></i><span>${h(db.displayYear(book))}</span></div>
+        <div class="edition-meta"><span>${h(local(book.country))}</span>${year ? `<i></i><span>${h(year)}</span>` : ""}</div>
         <h3><a href="${h(details)}">${h(book.title)}</a></h3>
         ${metadata.length ? `<div class="book-byline">${h(metadata.join(" · "))}</div>` : ""}
         <div class="record-actions"><a class="text-link" href="${h(details)}">${h(t("bookRecord"))}</a>${copyButton(book, "material-link")}</div>
