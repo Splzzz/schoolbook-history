@@ -121,11 +121,11 @@ Object.assign(window.EDITORIAL, {
     {
       "id": "efimova",
       "name": {
-        "ru": "Елена Алексеевна Ефимова",
+        "ru": "Ефимова Елена Алексеевна",
         "en": "Elena Efimova"
       },
       "dates": "",
-      "photo": "assets/editorial/elena-efimova.webp",
+      "photo": "assets/editorial/elena-efimova-portrait.jpg",
       "role": {
         "ru": "Кандидат педагогических наук, старший методист",
         "en": "PhD in Pedagogic Sciences, Senior Methodologist"
@@ -144,15 +144,6 @@ Object.assign(window.EDITORIAL, {
         "efimova-2013-games",
         "efimova-2018-cossack",
         "efimova-2014-toys"
-      ],
-      "attachments": [
-        {
-          "file": "assets/editorial/efimova-photo-1.jpg",
-          "label": {
-            "ru": "Фотография 1",
-            "en": "Photograph 1"
-          }
-        }
       ],
       "languages": {
         "ru": "русский, английский",
