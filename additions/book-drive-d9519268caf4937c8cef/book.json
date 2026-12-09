@@ -1,0 +1,31 @@
+{
+  "id": "book-drive-d9519268caf4937c8cef",
+  "title": "The New-England Primer Improved",
+  "authors": [],
+  "year": "1805",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "Albany",
+  "publisher": "Whiting, Backus & Whiting",
+  "bibliography": "The New-England Primer Improved, for the More Easy Attaining the True Reading of English. Adorned with Cuts. To Which Is Added the Assembly of Divines’ Catechism. – Albany: Whiting, Backus & Whiting, 1805.",
+  "description": {
+    "ru": "Цифровая копия включает титульный лист и изображения печатных страниц до с. 72. Библиограф Чарльз Хартман описал экземпляры с теми же выходными данными до с. 56. Полнота именно этого экземпляра требует сверки.",
+    "en": "The digital copy includes the title page and images through printed page 72. Bibliographer Charles Heartman recorded copies with the same imprint through page 56. The completeness of this copy remains to be verified."
+  },
+  "keywords": ["The New England Primer"],
+  "pdf": "",
+  "cover": "additions/book-drive-d9519268caf4937c8cef/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1YrRiBXdd-vJ86_Rt1vo2h8OYvw7FInWQ/view",
+  "coverAlt": {
+    "ru": "Титульный лист издания The New-England Primer Improved, Олбани, 1805",
+    "en": "Title page of The New-England Primer Improved, Albany, 1805"
+  }
+}

@@ -1,5 +1,6 @@
 {
   "id": "book-drive-88ce24c96da919cfdcc4",
+  "editionOf": "drug-1940",
   "title": "Друг",
   "authors": [
     "Озолина О. Х.",
@@ -7,8 +8,8 @@
   ],
   "year": "1940",
   "country": {
-    "ru": "Россия",
-    "en": "Russia"
+    "ru": "Латвия",
+    "en": "Latvia"
   },
   "languages": [
     {

@@ -396,7 +396,7 @@
     window.ArchiveUI.bindKeywordSearch(form, readFilters, () => state.params);
   }
   function detail(bookId) {
-    const book = db.books.find(item => item.id === bookId);
+    const book = db.getBook(bookId);
     if (!book) return `<div class="wrap inner-page"><h1>${h(t("notFound"))}</h1><p>${h(t("unknownBook"))}</p><a href="${route("catalog")}">${h(t("browse"))}</a></div>`;
     const back = route("catalog", state.params);
     const fact = (label, value) => value ? `<dt>${h(label)}</dt><dd>${value}</dd>` : "";

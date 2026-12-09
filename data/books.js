@@ -378,8 +378,8 @@ window.BOOKS = [
     ],
     "year": "1940",
     "country": {
-      "ru": "Россия",
-      "en": "Russia"
+      "ru": "Латвия",
+      "en": "Latvia"
     },
     "languages": [
       {

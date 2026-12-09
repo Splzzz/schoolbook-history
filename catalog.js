@@ -1,9 +1,30 @@
 // All catalogue views and their options are derived from the same records.
 (() => {
-  const books = window.BOOKS.map(book => ({
+  const records = window.BOOKS.map(book => ({
     ...book,
     authors: (book.authors || []).map(name => name.replace(/[\[\]{}]/g, "").trim()).filter(Boolean)
   }));
+  const byId = new Map(records.map(book => [book.id, book]));
+  const editions = new Map();
+  for (const book of records) {
+    const edition = byId.get(book.editionOf);
+    if (edition && edition !== book && !edition.editionOf) editions.set(book.id, edition);
+  }
+  const books = records.filter(book => !editions.has(book.id));
+  function getBook(id) {
+    const copy = byId.get(id);
+    const edition = editions.get(id);
+    if (!edition) return copy;
+    return {
+      ...edition,
+      pdf: copy.pdf,
+      cloudUrl: copy.cloudUrl,
+      cover: copy.cover,
+      coverAlt: copy.coverAlt,
+      scanPreview: copy.scanPreview,
+      previewPage: copy.previewPage
+    };
+  }
   const unknownAuthor = "@unknown";
   const booksByAuthor = new Map();
   for (const book of books) {
@@ -144,5 +165,5 @@
     const path = preferScan ? (book.scanPreview || book.cover) : book.cover;
     return path ? {path} : null;
   }
-  window.Catalogue = {books, languages, results, suggestions, options, unknownAuthor, parseYear, yearKey, yearNumber, datedYears, displayYear, displayPreview};
+  window.Catalogue = {books, getBook, languages, results, suggestions, options, unknownAuthor, parseYear, yearKey, yearNumber, datedYears, displayYear, displayPreview};
 })();

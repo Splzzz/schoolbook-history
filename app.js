@@ -313,7 +313,7 @@
     if (group === "book") {
       let id = state.page.slice(5);
       try { id = decodeURIComponent(id); } catch {}
-      pageTitle = db.books.find(book => book.id === id)?.title || t("notFound");
+      pageTitle = db.getBook(id)?.title || t("notFound");
       main.innerHTML = views.detail(id);
     } else if (state.page === "file" && files().has(state.params.get("path"))) {
       pageTitle = t("openFile");
