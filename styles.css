@@ -248,11 +248,20 @@ input::placeholder { color:#71695d; opacity:1; }
 .contact-row h2 { font-size:clamp(2.3rem,3.2vw,3.1rem); }
 .contact-intro { margin:.5rem 0 .92rem; color:#e3d4c4; }
 .contact-email { display:inline-flex; gap:.65rem; align-items:center; font-size:1.24rem; border-bottom:1px solid #b79b82; }
-.developer-contact { margin:.65rem 0 0; }
-.developer-contact .contact-email { font-size:1.125rem; }
 .project-address { max-width:31rem; justify-self:end; color:#f0e2d4; }
 .project-address p+p { display:flex; align-items:baseline; gap:.4rem; margin-top:.6rem; color:#dac6b5; }
 .project-address svg { align-self:center; }
+.developer-contact {
+  display:inline-grid; gap:.25rem; box-sizing:border-box; max-width:100%;
+  margin-top:.9rem; padding:.55rem .85rem; border:1px solid #c8a673a6; border-radius:.25rem;
+  background:#e8c9910d; color:#f2dbb5; line-height:1.3;
+}
+.developer-contact-label { font-size:.95rem; font-weight:600; }
+.developer-contact-email {
+  font-size:1.0625rem; overflow-wrap:anywhere;
+  text-decoration:underline; text-decoration-color:#c8a673; text-underline-offset:.18em;
+}
+.developer-contact:hover { background:#e8c9911c; border-color:#e8c991; }
 .footer-bottom { border-top:1px solid #71534b; padding:1.25rem 0; display:flex; align-items:center; gap:1.5rem; font-size:.93rem; }
 .footer-bottom .book-mark { color:#ddc6a4; width:2.2rem; }
 .footer-bottom .brand span { font-size:1.15rem; }

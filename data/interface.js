@@ -14,7 +14,7 @@ window.INTERFACE = {
   retrySection: ["Повторить", "Try again"],
   randomBook: ["Случайный учебник", "Random textbook"],
   anotherBook: ["Ещё один учебник", "Another textbook"],
-  contactDeveloper: ["Связаться с разработчиком", "Contact the developer"],
+  contactDeveloper: ["Связаться с разработчиком сайта", "Contact the site developer"],
   heroCredit: ["«Школа в Московское время»", "“School in Muscovite times”"],
   heroCreditDetail: ["По гравюре из букваря Фёдора Поликарпова", "After an engraving in Fyodor Polikarpov’s primer"],
   heroAlt: ["Разворот старинной книги с гравюрой, изображающей учителя с учениками, и библиотечным штампом.", "An open historical book with a classroom engraving and a library stamp."],

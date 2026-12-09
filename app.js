@@ -35,8 +35,13 @@
     footer.innerHTML = `<div class="wrap">
       <div class="contact-row"><div><h2>${h(t("team"))}</h2><p class="contact-intro">${h(local(edit.home.contactIntro))}</p>
         ${contact ? `<a class="contact-email" href="mailto:${h(contact.email)}">${icon("mail",22)}${h(contact.email)}</a>` : ""}
-        <p class="developer-contact"><a class="contact-email" href="mailto:${h(developerEmail)}">${h(t("contactDeveloper"))}</a></p>
-      </div><div class="project-address"><p>${h(local(edit.home.projectLead))}</p><p>${icon("pin",17)}${h(local(edit.home.address))}</p></div></div>
+      </div><div class="project-address">
+        <p>${h(local(edit.home.projectLead))}</p><p>${icon("pin",17)}${h(local(edit.home.address))}</p>
+        <a class="developer-contact" href="mailto:${h(developerEmail)}">
+          <span class="developer-contact-label">${h(t("contactDeveloper"))}</span>
+          <span class="developer-contact-email">${h(developerEmail)}</span>
+        </a>
+      </div></div>
       <div class="footer-bottom">${brand()}<a href="${route("about")}">${h(t("about"))}</a><a href="https://creativecommons.org/licenses/by-nc/4.0/" ${ext}>CC BY-NC 4.0</a></div></div>`;
   }
   let featured;
