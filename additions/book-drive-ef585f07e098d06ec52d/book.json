@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-ef585f07e098d06ec52d",
+  "title": "Букварь-газета",
+  "authors": [],
+  "year": "1930",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "[Вологда]",
+  "publisher": "Вологодcкая окружная особая комиссия ликбеза",
+  "bibliography": "Букварь-газета. – [Вологда]: Вологодcкая окружная особая комиссия ликбеза, 1930. – 6 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-ef585f07e098d06ec52d/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/10Xy7mGPFlU6tnyhtpg70QMmowgSSieM0/view",
+  "scanPreview": "additions/book-drive-ef585f07e098d06ec52d/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь-газета",
+    "ru": "Скан издания «Букварь-газета»"
+  }
+}

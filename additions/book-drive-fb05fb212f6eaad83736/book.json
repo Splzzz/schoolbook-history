@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-fb05fb212f6eaad83736",
+  "title": "Елка",
+  "authors": [
+    "Дараган А. М."
+  ],
+  "year": "1845",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт- Петербург",
+  "publisher": "тип. Journal de St. Petersbourg",
+  "bibliography": "Дараган А. М. Елка. Подарок на Рождество. Азбука с примерами постепенного чтения / А.М. Дараган. – Санкт- Петербург: тип. Journal de St. Petersbourg, 1845. – 112 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-fb05fb212f6eaad83736/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1CgXRdSWL0f7kkPx-GMnQRlPvEfjsAwFG/preview",
+  "scanPreview": "additions/book-drive-fb05fb212f6eaad83736/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Елка",
+    "ru": "Скан издания «Елка»"
+  }
+}

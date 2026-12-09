@@ -1,0 +1,38 @@
+{
+  "id": "book-drive-d10d6f60824088e1f7ba",
+  "title": "Букварь славено-греко-латинский",
+  "authors": [
+    "Федор Поликарпович Поликарпов-Орлов"
+  ],
+  "year": "1701",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Церковнославянский",
+      "en": "Church Slavonic"
+    },
+    {
+      "ru": "Греческий",
+      "en": "Greek"
+    },
+    {
+      "ru": "Латинский",
+      "en": "Latin"
+    }
+  ],
+  "place": "М.",
+  "publisher": "Печатный двор",
+  "bibliography": "Поликарпов-Орлов Федор Поликарпович Букварь славено-греко-латинский. – М.: Печатный двор, 1701. – 159 л.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-d10d6f60824088e1f7ba/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/14RwzA1AaAN9lx7Vtk4sCCNKvGP3Gr9Gq/preview",
+  "scanPreview": "additions/book-drive-d10d6f60824088e1f7ba/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь славено-греко-латинский",
+    "ru": "Скан издания «Букварь славено-греко-латинский»"
+  }
+}

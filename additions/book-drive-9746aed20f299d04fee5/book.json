@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-9746aed20f299d04fee5",
+  "title": "Азбука и скоропись XVII века",
+  "authors": [],
+  "year": "1875",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "тип. В. Готье",
+  "bibliography": "Азбука и скоропись XVII века для наглядного изучения. – Москва: тип. В. Готье, 1875. – [5], 60с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-9746aed20f299d04fee5/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/12Y4BtAbx1AzPLUP1HeQoTGwYlO5CzEvJ/view",
+  "scanPreview": "additions/book-drive-9746aed20f299d04fee5/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Азбука и скоропись XVII века",
+    "ru": "Скан издания «Азбука и скоропись XVII века»"
+  }
+}

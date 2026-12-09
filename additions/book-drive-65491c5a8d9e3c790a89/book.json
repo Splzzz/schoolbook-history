@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-65491c5a8d9e3c790a89",
+  "title": "Азбука",
+  "authors": [
+    "Бунаков Н. Ф."
+  ],
+  "year": "1889",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Типография Котомина",
+  "bibliography": "Бунаков Н. Ф. Азбука и уроки чтения и письма в трех книжках / Н. Ф. Бунаков. – Санкт-Петербург: Типография Котомина, 1889. – 81 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-65491c5a8d9e3c790a89/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1U7qtF0sv2PeXmWhFaK2ypDYJ5jSzCamm/view",
+  "scanPreview": "additions/book-drive-65491c5a8d9e3c790a89/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Азбука",
+    "ru": "Скан издания «Азбука»"
+  }
+}

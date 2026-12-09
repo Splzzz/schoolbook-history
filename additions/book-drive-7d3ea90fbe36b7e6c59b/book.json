@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-7d3ea90fbe36b7e6c59b",
+  "title": "Грамоту в колхозы",
+  "authors": [
+    "Будный Г. И."
+  ],
+  "year": "1930",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "[Ростов на Дону]",
+  "publisher": "Сев. Кавказ",
+  "bibliography": "Будный Г. И. Грамоту в колхозы. Букварь для взрослых / Г. И. Будный, С. Фрейдин. – [Ростов на Дону]: Сев. Кавказ,1930. – 32 с.: ил., портр.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-7d3ea90fbe36b7e6c59b/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1ll4oq7ZS3J9vybP9y2OSF_hG6O1MLlLG/view",
+  "scanPreview": "additions/book-drive-7d3ea90fbe36b7e6c59b/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Грамоту в колхозы",
+    "ru": "Скан издания «Грамоту в колхозы»"
+  }
+}

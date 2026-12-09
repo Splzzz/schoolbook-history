@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-0b0ecf027411c00f0012",
+  "title": "Kinderheimat. Ein Lesebuch für das erste Schuljahr in schweizerischen Volksschulen",
+  "authors": [
+    "Otto Fröhlich"
+  ],
+  "year": "1927",
+  "country": {
+    "ru": "Чехия",
+    "en": "Czechia"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Zürich",
+  "publisher": "",
+  "bibliography": "Fröhlich O. Kinderheimat. Ein Lesebuch für das erste Schuljahr in schweizerischen Volksschulen / Otto Fröhlich. – Zürich, 1927. – 80 s.",
+  "keywords": [],
+  "pdf": "",
+  "cloudUrl": "https://drive.google.com/file/d/1ysroXsZfpO92DnwwXWNtxzG1CHzJhf7c/view",
+  "cover": "additions/book-drive-0b0ecf027411c00f0012/copy.jpg",
+  "scanPreview": "additions/book-drive-0b0ecf027411c00f0012/copy.jpg",
+  "coverAlt": {
+    "ru": "Изображение издания «Kinderheimat. Ein Lesebuch für das erste Schuljahr in schweizerischen Volksschulen»",
+    "en": "Image from Kinderheimat. Ein Lesebuch für das erste Schuljahr in schweizerischen Volksschulen"
+  }
+}

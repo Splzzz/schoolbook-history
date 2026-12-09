@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-fdc9582b9a5f8b03bfdb",
+  "title": "Русская азбука",
+  "authors": [],
+  "year": "1889",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "[Москва]",
+  "publisher": "[Литогр Л. Л. Щеглова]",
+  "bibliography": "Русская азбука. – [Москва]: [Литогр Л. Л. Щеглова], [1889]. – 8 с., 4 л. цв. ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-fdc9582b9a5f8b03bfdb/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1F4odMdQxbnUtt3U7AZh6IdOA2lpw2VwS/view",
+  "scanPreview": "additions/book-drive-fdc9582b9a5f8b03bfdb/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Русская азбука",
+    "ru": "Скан издания «Русская азбука»"
+  }
+}

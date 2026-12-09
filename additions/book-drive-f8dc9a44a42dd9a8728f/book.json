@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-f8dc9a44a42dd9a8728f",
+  "title": "Октябрята",
+  "authors": [
+    "Щербакова Н. А."
+  ],
+  "year": "1932",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва; Ленинград",
+  "publisher": "Учпедгиз",
+  "bibliography": "Щербакова Н. А. Октябрята: книга. для обучения грамоте в шк. ФЗС / Н. А. Щербакова; ил.: бригада худож.: И. Вальтер, Р. Великанова, К. Думаревская и др. – Москва; Ленинград: Учпедгиз, 1932. – 80 с.: ил., 8 л. азбуки.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-f8dc9a44a42dd9a8728f/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1eGSKY_RhM4z3uhEsRrG7lFX3FStgovO6/view",
+  "scanPreview": "additions/book-drive-f8dc9a44a42dd9a8728f/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Октябрята",
+    "ru": "Скан издания «Октябрята»"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "book-drive-f825b3375608e83c84e9",
+  "title": "Русско-славянский букварь фрагмент",
+  "authors": [
+    "Андрияшев А."
+  ],
+  "year": "1870",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    },
+    {
+      "ru": "Церковнославянский",
+      "en": "Church Slavonic"
+    }
+  ],
+  "place": "Киев",
+  "publisher": "в университетской типографии",
+  "bibliography": "Андрияшев А. Русско-славянский букварь / сост. А. Андрияшев. – Киев: в университетской типографии, 1870. – 84 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-f825b3375608e83c84e9/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1k-ZNYlre2WDsfSqJ4jptZNW4U7PoqObP/view",
+  "scanPreview": "additions/book-drive-f825b3375608e83c84e9/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Русско-славянский букварь фрагмент",
+    "ru": "Скан издания «Русско-славянский букварь фрагмент»"
+  }
+}

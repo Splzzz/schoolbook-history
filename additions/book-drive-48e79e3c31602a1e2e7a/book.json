@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-48e79e3c31602a1e2e7a",
+  "title": "Der kleine Schulfreund",
+  "authors": [
+    "Hempel C. F."
+  ],
+  "year": "1861",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Leipzig",
+  "publisher": "Verlag der Dürr'schen Buchhaltung",
+  "bibliography": "Hempel C.F. Der kleine Schulfreund, ein Lesebuch für Anfänger im Lesen und Denken, zur Vorbereitung auf den Volksschulenfreund und ähnliche Bücher / Carl Friedrich Hempel. – Leipzig: Verlag der Dürr'schen Buchhaltung, 1861. – 173 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-48e79e3c31602a1e2e7a/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1iV2ZgY92M0Org79a-w2pN5Oc-F14ZBz5/view",
+  "scanPreview": "additions/book-drive-48e79e3c31602a1e2e7a/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Der kleine Schulfreund",
+    "ru": "Скан издания «Der kleine Schulfreund»"
+  }
+}

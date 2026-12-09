@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-2450366420c5ebc8f0ef",
+  "title": "Abécédaire contenant les devoirs des petits enfants",
+  "authors": [],
+  "year": "1839",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "Châtillon-sur-Seine",
+  "publisher": "Châtillon-sur-Seine, imprimeur-libraire C. Cornillac",
+  "bibliography": "Abécédaire contenant les devoirs des petits enfants qui fréquentent les Écoles. – Châtillon-sur-Seine: Châtillon-sur-Seine, imprimeur-libraire C. Cornillac, 1839. – 35p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-2450366420c5ebc8f0ef/preview.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1BPyQaY39Qgvr0aETtdI_eI9QRBBpyC4R/view",
+  "scanPreview": "additions/book-drive-2450366420c5ebc8f0ef/preview.jpg",
+  "coverAlt": {
+    "en": "Scan of Abécédaire contenant les devoirs des petits enfants",
+    "ru": "Скан издания «Abécédaire contenant les devoirs des petits enfants»"
+  }
+}

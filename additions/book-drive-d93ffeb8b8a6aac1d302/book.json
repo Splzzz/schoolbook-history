@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-d93ffeb8b8a6aac1d302",
+  "title": "Für unsere Kleinen (fragment)",
+  "authors": [
+    "Wagner A."
+  ],
+  "year": "1915",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Cassel",
+  "publisher": "R. Röttger",
+  "bibliography": "Wagner A. Für unsere Kleinen. Hessischen Fibel. 1. Teil / A.Wagner. – Cassel: R. Röttger, 1915. – 97 s. (fragment)",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-d93ffeb8b8a6aac1d302/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1mHXXex_aLVJG4Le2u7N3dVR-UgCLMy0R/view",
+  "scanPreview": "additions/book-drive-d93ffeb8b8a6aac1d302/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Für unsere Kleinen (fragment)",
+    "ru": "Скан издания «Für unsere Kleinen (fragment)»"
+  }
+}

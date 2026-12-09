@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-9ec1f13f3a75e7f8899b",
+  "title": "Живописная азбука",
+  "authors": [],
+  "year": "1862",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Тип. А. Семена",
+  "bibliography": "Живописная азбука с 18 гравированными картинами и объяснительным текстом к ним. – Москва: Тип. А. Семена, 1862. – 30 с., 9 л. ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-9ec1f13f3a75e7f8899b/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1CvvmdhC9rgoWwvrNOe5k4uRQLXcpgP_Y/view",
+  "scanPreview": "additions/book-drive-9ec1f13f3a75e7f8899b/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Живописная азбука",
+    "ru": "Скан издания «Живописная азбука»"
+  }
+}

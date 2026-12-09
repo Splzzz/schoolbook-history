@@ -1,0 +1,31 @@
+{
+  "id": "book-drive-c00f12daf46047859570",
+  "title": "Berilo za obče ljudske šole",
+  "authors": [
+    "Fran Gabršek",
+    "Anton Razinger"
+  ],
+  "year": "1918",
+  "country": {
+    "ru": "Словения",
+    "en": "Slovenia"
+  },
+  "languages": [
+    {
+      "ru": "Словенский",
+      "en": "Slovenian"
+    }
+  ],
+  "place": "V Ljubljani",
+  "publisher": "Ig. pl. Kleinmayr & Fed. Bamberg",
+  "bibliography": "Gabršek, Fran, Razinger, Anton, Berilo za obče ljudske šole. II. del. (S slovniškim dodatkom.) Drugo šolsko leto / Fran Gabršek, Anton Razinger. – V Ljubljani: Ig. pl. Kleinmayr & Fed. Bamberg, 1918. – 112 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-c00f12daf46047859570/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1JIr_ohNJHP_0B8oPG-SGTh0KN7bEaCdS/view",
+  "scanPreview": "additions/book-drive-c00f12daf46047859570/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Berilo za obče ljudske šole",
+    "ru": "Скан издания «Berilo za obče ljudske šole»"
+  }
+}

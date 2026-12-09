@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-8d6bfdc48d1ac4595299",
+  "title": "Vier seltene Schriften des 16 Jahrhunderts",
+  "authors": [],
+  "year": "1882",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Berlin",
+  "publisher": "Wiegandt und Grieben",
+  "bibliography": "Vier seltene Schriften des 16 Jahrhunderts: 1. «Ein Teütsche Grammatica» von Valentinus Ickelsamer. 2. «Die rechte weis auffs kürtzist lessen zu lerner» von Valentinus Ickelsamer (Ausgabe von 1534) 3. Die «Leyenschül» von Peter Jordan (1533) 4. «Eyn Besonder fast nützlich stymen büchlein mit figuren» von Jacob Grüssbeütel (Ausgabe von 1534) mit einer bisher ungedruckten Abhandlung über V. Iсkelsamer von Dr. Friedrich Ludwig Karl Weigand herausgegeben von Heinrich Fechner. – Berlin: Wiegandt und Grieben, 1882. – 256 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-8d6bfdc48d1ac4595299/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/11u3NAlgBQw1ouLZMkfDnsngojIazpG6_/view",
+  "scanPreview": "additions/book-drive-8d6bfdc48d1ac4595299/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Vier seltene Schriften des 16 Jahrhunderts",
+    "ru": "Скан издания «Vier seltene Schriften des 16 Jahrhunderts»"
+  }
+}

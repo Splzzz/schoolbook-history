@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-3e7fb956a32d2e08bf08",
+  "title": "Pervo Berilo in Slovnica za slovenske šole",
+  "authors": [],
+  "year": "1870",
+  "country": {
+    "ru": "Австрия",
+    "en": "Austria"
+  },
+  "languages": [
+    {
+      "ru": "Словенский",
+      "en": "Slovenian"
+    }
+  ],
+  "place": "Na Danaju",
+  "publisher": "V ces. kralj. založbi šolskih bukev",
+  "bibliography": "Pervo Berilo in Slovnica za slovenske šole. – Na Danaju: V ces. kralj. založbi šolskih bukev, 1870. – 171 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-3e7fb956a32d2e08bf08/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1cCJdss8XahQ-Lvsf03UFXkj37OikzVXL/view",
+  "scanPreview": "additions/book-drive-3e7fb956a32d2e08bf08/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Pervo Berilo in Slovnica za slovenske šole",
+    "ru": "Скан издания «Pervo Berilo in Slovnica za slovenske šole»"
+  }
+}

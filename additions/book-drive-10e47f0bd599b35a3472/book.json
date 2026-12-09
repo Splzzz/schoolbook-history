@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-10e47f0bd599b35a3472",
+  "title": "Азбука",
+  "authors": [
+    "Бунаков Н. Ф."
+  ],
+  "year": "1912",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Изд. М. М. Гутзаца",
+  "bibliography": "Бунаков Н. Ф. Азбука и уроки чтения и письма в трех книжках с 241 рисунком в тексте / сост. Н. Бунаков. – Санкт-Петербург: Изд. М. М. Гутзаца, 1912. – 80 c.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-10e47f0bd599b35a3472/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1BTJyeoEHK33UyZgxtZYwU15k6nt0cPNF/view",
+  "scanPreview": "additions/book-drive-10e47f0bd599b35a3472/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Азбука",
+    "ru": "Скан издания «Азбука»"
+  }
+}

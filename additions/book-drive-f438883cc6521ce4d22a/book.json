@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-f438883cc6521ce4d22a",
+  "title": "To and Fro. A First Reader",
+  "authors": [
+    "Myrtle Banks Quinlan"
+  ],
+  "year": "1939",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "Boston",
+  "publisher": "Allyn and Bacon",
+  "bibliography": "Quinlan Myrtle BanksTo and Fro: A First Reader. Illustrated by Constance Heffron, Kayren Draper. – Boston: Allyn and Baccon, 1939. – 188 p.",
+  "keywords": [],
+  "pdf": "",
+  "cloudUrl": "https://drive.google.com/file/d/1MbZHDHpfAc6K37g6ttVxElAME0zO7XzJ/view",
+  "cover": "additions/book-drive-f438883cc6521ce4d22a/copy.jpg",
+  "scanPreview": "additions/book-drive-f438883cc6521ce4d22a/copy.jpg",
+  "coverAlt": {
+    "ru": "Изображение издания «To and Fro. A First Reader»",
+    "en": "Image from To and Fro. A First Reader"
+  }
+}

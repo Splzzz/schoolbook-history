@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-14a9ddba5dea619df209",
+  "title": "Malo berilo za pervošolce",
+  "authors": [],
+  "year": "1854",
+  "country": {
+    "ru": "Австрия",
+    "en": "Austria"
+  },
+  "languages": [
+    {
+      "ru": "Словенский",
+      "en": "Slovenian"
+    }
+  ],
+  "place": "Na Dunaju",
+  "publisher": "v zalogi ces. kralj. bukvarnica za šole, pri sveti Ani v Janezovih ulicah",
+  "bibliography": "Malo berilo za pervošolce / Urednic Jože Rožman. – Na Dunaju: v zalogi ces. kralj. bukvarnica za šole, pri sveti Ani v Janezovih ulicah, 1854. – 160 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-14a9ddba5dea619df209/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1AuWplDvYWUP7dwDicm8B-oSCa8nFWy03/view",
+  "scanPreview": "additions/book-drive-14a9ddba5dea619df209/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Malo berilo za pervošolce",
+    "ru": "Скан издания «Malo berilo za pervošolce»"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-4ba3e53bf1ffd74c5f3d",
+  "title": "Kinderschatz für Schule und Haus",
+  "authors": [],
+  "year": "1868",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Altenburg",
+  "publisher": "Verlag von Oskar Bonde",
+  "bibliography": "Kinderschatz für Schule und Haus Erste Stufe für Elementarklaffen. – Altenburg: Verlag von Oskar Bonde, 1868 (fragment).",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-4ba3e53bf1ffd74c5f3d/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1HE3nBnw5pPgL4hqWFSsRCD65CQlBtQ6_/view",
+  "scanPreview": "additions/book-drive-4ba3e53bf1ffd74c5f3d/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Kinderschatz für Schule und Haus",
+    "ru": "Скан издания «Kinderschatz für Schule und Haus»"
+  }
+}

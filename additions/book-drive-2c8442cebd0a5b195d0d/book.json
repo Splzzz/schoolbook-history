@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-2c8442cebd0a5b195d0d",
+  "title": "Nouvel abécédaire a l'usage des petits enfants",
+  "authors": [],
+  "year": "1875",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "Coutances",
+  "publisher": "Chez Salettes",
+  "bibliography": "Nouvel abécédaire a l'usage des petits enfants. – Coutances: Chez Salettes, 1875. – 16 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-2c8442cebd0a5b195d0d/preview.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1xykCFkZHJhfAHvc99HWX0AV_wutulPnj/view",
+  "scanPreview": "additions/book-drive-2c8442cebd0a5b195d0d/preview.jpg",
+  "coverAlt": {
+    "en": "Scan of Nouvel abécédaire a l'usage des petits enfants",
+    "ru": "Скан издания «Nouvel abécédaire a l'usage des petits enfants»"
+  }
+}

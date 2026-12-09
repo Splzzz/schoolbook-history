@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-31665b079b84e61e8987",
+  "title": "Русская грамота",
+  "authors": [
+    "Добровольский В."
+  ],
+  "year": "1897",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Ф. А. Сущинская",
+  "bibliography": "Добровольский В. Русская грамота. Букварь для народных школ: пособие при обучении по способу Н. А. Корфа / В. Добровольский. – Санкт-Петербург: Ф. А. Сущинская, 1897. – 32 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-31665b079b84e61e8987/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1K1UsAT3Ebu3k0qoGhJXwWDcHllt7zCeu/view",
+  "scanPreview": "additions/book-drive-31665b079b84e61e8987/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Русская грамота",
+    "ru": "Скан издания «Русская грамота»"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "book-drive-8bfde2f34805de7888a3",
+  "title": "Старославянская грамматика",
+  "authors": [
+    "Колосов М. А."
+  ],
+  "year": "1868",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [],
+  "place": "Одесса",
+  "publisher": "тип. П. Францова",
+  "bibliography": "Колосов М. А. Старославянская грамматика. Учебник для гимназий. Выпуск 1. Фонетика / М. А. Колосов, учитель Ришельевской гимназии. – Одесса: тип. П. Францова, 1868. – 27 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-8bfde2f34805de7888a3/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/18gYXzleoIb1LUpi0SlLaFe32owOqh5mD/view",
+  "scanPreview": "additions/book-drive-8bfde2f34805de7888a3/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Старославянская грамматика",
+    "ru": "Скан издания «Старославянская грамматика»"
+  }
+}

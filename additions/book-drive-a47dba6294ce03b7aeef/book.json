@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-a47dba6294ce03b7aeef",
+  "title": "Древняя история для детей",
+  "authors": [
+    "Ламе-Флери Ж. Р."
+  ],
+  "year": "1869",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Тип. В. Готье",
+  "bibliography": "Ламе-Флери Ж. Р. Древняя история в рассказах для детей / Соч. Ляме Флери; Пер. с фр. [и предисл. снабдил] В. Модестов. – 2-е изд. – Москва: Тип. В. Готье, 1869. – [4], 256, XVII с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-a47dba6294ce03b7aeef/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1mH1BhH7iVHlBc5sH0bOsdVAniNRT4xvq/view",
+  "scanPreview": "additions/book-drive-a47dba6294ce03b7aeef/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Древняя история для детей",
+    "ru": "Скан издания «Древняя история для детей»"
+  }
+}

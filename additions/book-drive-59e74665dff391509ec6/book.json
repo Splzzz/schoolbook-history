@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-59e74665dff391509ec6",
+  "title": "Очерки культурной истории России",
+  "authors": [
+    "Стеблев А. П."
+  ],
+  "year": "1913",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "И. Кнебель",
+  "bibliography": "Стеблев А. П. Очерки культурной истории России с древнейших времен: Для ст. кл. сред. учеб. зав[едений] и для самообразования. Ч. 1- / А.П. Стеблев, преп. Моск. 1-го реал. уч-ща. – Москва: И. Кнебель, 1913. – Ч. 1. – 1913. – 184, II с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-59e74665dff391509ec6/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1oBDRvdKirZdKN9KccnUTpJpnf9V9sB9H/view",
+  "scanPreview": "additions/book-drive-59e74665dff391509ec6/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Очерки культурной истории России",
+    "ru": "Скан издания «Очерки культурной истории России»"
+  }
+}

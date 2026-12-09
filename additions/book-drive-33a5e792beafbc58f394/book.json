@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-33a5e792beafbc58f394",
+  "title": "Букварь или началное учение",
+  "authors": [],
+  "year": "1765",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Чернигов",
+  "publisher": "Тип. Свято-Троицкого Ильинского монастыря",
+  "bibliography": "Букварь, или Началное учение, хотящым учитися книг писмены славенскими. – Чернигов: Тип. Свято-Троицкого Ильинского монастыря, 1765. – 21 л.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-33a5e792beafbc58f394/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/12fuIongQjAZoaBt7RRou3taye_vX04hr/preview",
+  "scanPreview": "additions/book-drive-33a5e792beafbc58f394/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь или началное учение",
+    "ru": "Скан издания «Букварь или началное учение»"
+  }
+}

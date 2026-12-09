@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-bbd649a3d8b509708ef2",
+  "title": "Сибирский букварь для взрослых",
+  "authors": [
+    "Кондрашев В. Я."
+  ],
+  "year": "1928",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва, Ленинград",
+  "publisher": "Госиздат",
+  "bibliography": "Кондрашев В. Я. Сибирский букварь для взрослых / В. Я. Кондрашев, В. А. Пупышев при участии Вележаниной, Коптевской, Шатровой; под ред. А. Ансона. – Москва, Ленинград: Госиздат, 1928. – 80 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-bbd649a3d8b509708ef2/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1DzfBex8dCgIt5avFV5aqBM6jkdftcWKd/view",
+  "scanPreview": "additions/book-drive-bbd649a3d8b509708ef2/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Сибирский букварь для взрослых",
+    "ru": "Скан издания «Сибирский букварь для взрослых»"
+  }
+}

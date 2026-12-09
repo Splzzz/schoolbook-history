@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-d3dc92e106ec48dfb482",
+  "title": "Атлас для обучения русскому языку",
+  "authors": [
+    "Тростников М. А."
+  ],
+  "year": "1915",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Юрьев",
+  "publisher": "изд. авт.",
+  "bibliography": "Тростников М.А. Атлас для обучения русскому языку, чтению и орфографии с помощью картин М.А. Тростникова / М.А. Тростников. – 6-е изд. – Юрьев: изд. авт., 1915. – 16 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-d3dc92e106ec48dfb482/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1UslzLAvkVdlv-GKv70wGGkprBMbnaLrf/view",
+  "scanPreview": "additions/book-drive-d3dc92e106ec48dfb482/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Атлас для обучения русскому языку",
+    "ru": "Скан издания «Атлас для обучения русскому языку»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-050520d4073a89eb694a",
+  "title": "Пионер. Детский букварь. Издание третье",
+  "authors": [
+    "И. Сверчков"
+  ],
+  "year": "1925",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Ленинград",
+  "publisher": "Госиздат",
+  "bibliography": "Сверчков И. Пионер. Детский букварь: со 130 рис. / И. Сверчков; худож. Симаков. – Изд. 3-е, перераб. – Ленинград: Госиздат, 1925. – 100 с.: ил. – (Учебники и учебные пособия для трудовой школы).",
+  "keywords": [],
+  "pdf": "",
+  "cloudUrl": "https://drive.google.com/file/d/1-9mN6b0j2mv1dAfXtU1-KfG7OvuK-44n/view",
+  "cover": "additions/book-drive-050520d4073a89eb694a/copy.jpg",
+  "scanPreview": "additions/book-drive-050520d4073a89eb694a/copy.jpg",
+  "coverAlt": {
+    "ru": "Изображение издания «Пионер. Детский букварь. Издание третье»",
+    "en": "Image from Пионер. Детский букварь. Издание третье"
+  }
+}

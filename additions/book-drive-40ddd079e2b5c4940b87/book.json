@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-40ddd079e2b5c4940b87",
+  "title": "Des Kindes erstes Schulbuch",
+  "authors": [],
+  "year": "1881",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Сassel",
+  "publisher": "Druck und Verlag von Baier & Lewalier",
+  "bibliography": "Des Kindes erstes Schulbuch. Rach der Schreiblefemethode bearbeitet mit besonderer Berücksichtigung des Anschauungs und Sprach Unterrichts. – Сassel: Druck und Verlag von Baier & Lewalier, 1881 (fragment).",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-40ddd079e2b5c4940b87/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/10mSxlhxWaT0MIGsEVrMq3L5AbTEXwu6R/view",
+  "scanPreview": "additions/book-drive-40ddd079e2b5c4940b87/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Des Kindes erstes Schulbuch",
+    "ru": "Скан издания «Des Kindes erstes Schulbuch»"
+  }
+}

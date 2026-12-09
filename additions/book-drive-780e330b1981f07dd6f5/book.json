@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-780e330b1981f07dd6f5",
+  "title": "Abécédaire méthodique",
+  "authors": [],
+  "year": "1850",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "Remiremont",
+  "publisher": "impr. Mougin",
+  "bibliography": "Abécédaire méthodique, ou Syllabaire adapté à la capacité des enfants pour leur faciliter la lecture des mots entiers. – Remiremont: impr. Mougin, 1850. – 24 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-780e330b1981f07dd6f5/preview.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1SEgKxg8F7O8bpmlQCbxlqVv-C4dCPWlE/view",
+  "scanPreview": "additions/book-drive-780e330b1981f07dd6f5/preview.jpg",
+  "coverAlt": {
+    "en": "Scan of Abécédaire méthodique",
+    "ru": "Скан издания «Abécédaire méthodique»"
+  }
+}

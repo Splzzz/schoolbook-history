@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-fd6827ab09be7f0136c3",
+  "title": "Ключик. Букварь",
+  "authors": [
+    "Никитин П. Я."
+  ],
+  "year": "1912",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Екатеринодар",
+  "publisher": "типо-лито-фотоцинкогр. С. Казарова",
+  "bibliography": "Никитин П. Я. «Ключик»: Букварь для обучения чтению / сост. П. Никитин. – Екатеринодар: типо-лито-фотоцинкогр. С. Казарова, 1912. – 29 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-fd6827ab09be7f0136c3/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1L8sifx7tKiYfs6UmoEVzQ99qmBB3kyxM/view",
+  "scanPreview": "additions/book-drive-fd6827ab09be7f0136c3/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Ключик. Букварь",
+    "ru": "Скан издания «Ключик. Букварь»"
+  }
+}

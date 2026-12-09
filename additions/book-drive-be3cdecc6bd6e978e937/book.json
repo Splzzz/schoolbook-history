@@ -1,0 +1,34 @@
+{
+  "id": "book-drive-be3cdecc6bd6e978e937",
+  "title": "Bukwar",
+  "authors": [
+    "Wasilewich G. M."
+  ],
+  "year": "1936",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    },
+    {
+      "ru": "Эвенкийский",
+      "en": "Evenki"
+    }
+  ],
+  "place": "Moskwa, Leningrad",
+  "publisher": "Ucpedgiz",
+  "bibliography": "Wasilewich G.M. Әvedi bukwar / G.M. Wasilewich. – Moskwa, Leningrad: Ucpedgiz, 1936. – 81 s. (Василевич Г.М. Эвенкийский (тунгусский) букварь).",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-be3cdecc6bd6e978e937/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1dvPOaoi9csum-wh6oJjKQZUx_MaRdLOG/view",
+  "scanPreview": "additions/book-drive-be3cdecc6bd6e978e937/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Bukwar",
+    "ru": "Скан издания «Bukwar»"
+  }
+}

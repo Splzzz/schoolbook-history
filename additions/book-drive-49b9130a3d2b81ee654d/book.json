@@ -1,0 +1,25 @@
+{
+  "id": "book-drive-49b9130a3d2b81ee654d",
+  "title": "Российский лексикон",
+  "authors": [
+    "Родде Я. М."
+  ],
+  "year": "1784",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [],
+  "place": "Лейпциг",
+  "publisher": "[Тип. Иогана Готлоба Мануила Брейткопфа]",
+  "bibliography": "Родде Я. М. Российской лексикон по алфавиту / Изданный Яковом Родде секретарем и переводчиком при Магистрате российско императорскаго города Риги. – [Лейпциг]: [Тип. Иогана Готлоба Мануила Брейткопфа], 1784. – [2], 418, [2] с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-49b9130a3d2b81ee654d/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1HBmSQvSdqfXft9WojxTGuGMQLVgJHgQG/view",
+  "scanPreview": "additions/book-drive-49b9130a3d2b81ee654d/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Российский лексикон",
+    "ru": "Скан издания «Российский лексикон»"
+  }
+}

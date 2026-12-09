@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-41ea5e7af3e194b9385e",
+  "title": "The Elson Readers. Book Four",
+  "authors": [
+    "Elson W. H."
+  ],
+  "year": "1920",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "Chicago",
+  "publisher": "Scott, Foresman and Co",
+  "bibliography": "Elson W. H. The Elson Readers. Book Four / William H. Elson. – Chicago: Scott, Foresman and Co, 1920. – 415 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-41ea5e7af3e194b9385e/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1_mrpbi4CV8WRviiqAX7NppMUct5iPjjJ/view",
+  "scanPreview": "additions/book-drive-41ea5e7af3e194b9385e/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The Elson Readers. Book Four",
+    "ru": "Скан издания «The Elson Readers. Book Four»"
+  }
+}

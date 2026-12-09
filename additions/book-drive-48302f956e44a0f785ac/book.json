@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-48302f956e44a0f785ac",
+  "title": "Nature Stories",
+  "authors": [
+    "Gardner M."
+  ],
+  "year": "1913",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "New York",
+  "publisher": "The Macmillan Company",
+  "bibliography": "Gardner M. Nature Stories / Mary Gardner. – New York: The Macmillan Company, 1913. – 255 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-48302f956e44a0f785ac/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1CGiW4HhksjlLtAngNA6ntRY0jGgGILfd/view",
+  "scanPreview": "additions/book-drive-48302f956e44a0f785ac/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Nature Stories",
+    "ru": "Скан издания «Nature Stories»"
+  }
+}

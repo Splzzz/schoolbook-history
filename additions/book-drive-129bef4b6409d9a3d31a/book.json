@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-129bef4b6409d9a3d31a",
+  "title": "Новейшая русская азбука.",
+  "authors": [
+    "Кузмичев О."
+  ],
+  "year": "1868",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Издание книгопродавца Манухина",
+  "bibliography": "Кузмичев О. Новейшая русская азбука с картинками по азбучному порядку, с присовокуплением молитв, исторических анекдотов и нравоучительных басен / О. Кузмичев. – Москва: Издание книгопродавца Манухина, 1868. – 72 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-129bef4b6409d9a3d31a/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1Tchy0ypu4ge8UdzEdkK9Mt1qz_Q8H7O_/preview",
+  "scanPreview": "additions/book-drive-129bef4b6409d9a3d31a/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Новейшая русская азбука.",
+    "ru": "Скан издания «Новейшая русская азбука.»"
+  }
+}

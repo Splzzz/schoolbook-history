@@ -1,0 +1,32 @@
+{
+  "id": "book-drive-ece86a333982f0ce21e8",
+  "title": "Октябрь – детям",
+  "authors": [],
+  "year": "1925",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Идиш",
+      "en": "Yiddish"
+    },
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Центральное издательство народов СССР",
+  "bibliography": "Октябрь – детям. – Москва: Центральное издательство народов СССР, 1925. – 176 с. (Idish).",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-ece86a333982f0ce21e8/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1RsOa5uGbR62YNGT1WRnEsPV45qGVNA5L/view",
+  "scanPreview": "additions/book-drive-ece86a333982f0ce21e8/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Октябрь – детям",
+    "ru": "Скан издания «Октябрь – детям»"
+  }
+}

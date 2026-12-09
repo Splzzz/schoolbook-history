@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-58a404130b2c6875ee5b",
+  "title": "Lesebuch für allgemeine Volksschulen. Erster Teil",
+  "authors": [],
+  "year": "1921",
+  "country": {
+    "ru": "Австрия",
+    "en": "Austria"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Innsbruck",
+  "publisher": "R. Bemporad",
+  "bibliography": "Lesebuch für allgemeine Volksschulen im oberen Etschlande: Erster Teil der Ausgabe für ein- und zweiklassige und der Ausgabe für mehrklassige Volksschulen. Fibel. – Innsbruck: R. Bemporad, 1921. – 134 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-58a404130b2c6875ee5b/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1dv8xjq6s1dAO85FAQEA-S9bqGM3JDef0/view",
+  "scanPreview": "additions/book-drive-58a404130b2c6875ee5b/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Lesebuch für allgemeine Volksschulen. Erster Teil",
+    "ru": "Скан издания «Lesebuch für allgemeine Volksschulen. Erster Teil»"
+  }
+}

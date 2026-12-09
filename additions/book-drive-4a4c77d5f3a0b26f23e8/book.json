@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-4a4c77d5f3a0b26f23e8",
+  "title": "Букварь",
+  "authors": [
+    "Костин Н. А."
+  ],
+  "year": "1937",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Учпедгиз",
+  "bibliography": "Костин Н.А. Букварь. Макет / Н.А. Костин. – Москва: Учпедгиз, 1937. – 83 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-4a4c77d5f3a0b26f23e8/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1JtRs2yVgJjyNXpOGB9oNPPYeLPu8UwIJ/view",
+  "scanPreview": "additions/book-drive-4a4c77d5f3a0b26f23e8/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь",
+    "ru": "Скан издания «Букварь»"
+  }
+}

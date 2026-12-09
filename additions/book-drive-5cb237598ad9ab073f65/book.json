@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-5cb237598ad9ab073f65",
+  "title": "Deutsches Lesebuch",
+  "authors": [
+    "Dietlein R."
+  ],
+  "year": "1872",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Wittenberg",
+  "publisher": "Verlag von R. Herrose",
+  "bibliography": "Dietlein R. Dietlein W. Deutsches Lesebuch für Unter-, Mittel – und Oberstufe der Bürger undVolksschulen des deutschen Reichs Deutsche Fibel / Rudolf Dietlein, Woldemar Dietlein. – Wittenberg: Verlag von R. Herrose, 1872. – 80 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-5cb237598ad9ab073f65/preview.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1eP30ZRUo-xQKGyK9Dy8_VNZIVr86xAbm/view",
+  "scanPreview": "additions/book-drive-5cb237598ad9ab073f65/preview.jpg",
+  "coverAlt": {
+    "en": "Scan of Deutsches Lesebuch",
+    "ru": "Скан издания «Deutsches Lesebuch»"
+  }
+}

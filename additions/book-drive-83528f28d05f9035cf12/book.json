@@ -1,0 +1,34 @@
+{
+  "id": "book-drive-83528f28d05f9035cf12",
+  "title": "Абхазский букварь",
+  "authors": [
+    "Бартоломей И."
+  ],
+  "year": "1865",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    },
+    {
+      "ru": "Абхазский",
+      "en": "Abkhaz"
+    }
+  ],
+  "place": "Тифлис",
+  "publisher": "тип. Главного наместника Кавказского",
+  "bibliography": "Бартоломей И. Абхазский букварь / И. Бартоломей. – Тифлис: тип. Главного наместника Кавказского, 1865. – 188с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-83528f28d05f9035cf12/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1qN_ZRv3iccd0PoKU70TltCG3no1HnvDZ/view",
+  "scanPreview": "additions/book-drive-83528f28d05f9035cf12/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Абхазский букварь",
+    "ru": "Скан издания «Абхазский букварь»"
+  }
+}

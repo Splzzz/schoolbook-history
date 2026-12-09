@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-bb9424c68298886a08ea",
+  "title": "Наглядная азбука",
+  "authors": [
+    "Павленков Ф."
+  ],
+  "year": "1898",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Типография товарищества «Общественная польза»",
+  "bibliography": "Павленков Ф. Наглядная азбука для обучения и самообучения грамоте по наглядно-звуковому способу / Ф. Павленков. – Санкт-Петербург: Типография товарищества «Общественная польза», 1898. – 64 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-bb9424c68298886a08ea/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1OeIKC-21hOn73_QLzwE2pFVpN3yP-F0I/view",
+  "scanPreview": "additions/book-drive-bb9424c68298886a08ea/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Наглядная азбука",
+    "ru": "Скан издания «Наглядная азбука»"
+  }
+}

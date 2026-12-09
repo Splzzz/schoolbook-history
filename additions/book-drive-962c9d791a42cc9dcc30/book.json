@@ -1,0 +1,25 @@
+{
+  "id": "book-drive-962c9d791a42cc9dcc30",
+  "title": "Живое слово",
+  "authors": [
+    "Корханиди П. М."
+  ],
+  "year": "1913",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [],
+  "place": "Тифлис",
+  "publisher": "Электропеч. Груз. изд. т-ва",
+  "bibliography": "Корханиди П. М. Живое слово: Учеб. рус. яз. по наглядно-перевод. методу для татар. шк. / сост. П. Корханиди. – 9-е изд. – Ч. 1. – Тифлис: Электропеч. Груз. изд. т-ва, 1913. – 95 с., 1 л. табл.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-962c9d791a42cc9dcc30/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/15Fuh2XysGTspyF21PbGlK6yMmljp3uJq/preview",
+  "scanPreview": "additions/book-drive-962c9d791a42cc9dcc30/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Живое слово",
+    "ru": "Скан издания «Живое слово»"
+  }
+}

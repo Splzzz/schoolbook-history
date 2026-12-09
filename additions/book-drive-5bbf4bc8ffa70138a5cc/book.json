@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-5bbf4bc8ffa70138a5cc",
+  "title": "Азбучка Подарок детям",
+  "authors": [],
+  "year": "1864",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "[Москва]",
+  "publisher": "Изд. Андреева",
+  "bibliography": "Азбучка. Подарок детям, состоящий из 18-ти раскидных картинок. – [Москва] : Изд. Андреева, 1864. – [18] с. на 1-м склад. л.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-5bbf4bc8ffa70138a5cc/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1KZxDPANNnH30T2WnxAJ9V-ktCvfbxDXl/view",
+  "scanPreview": "additions/book-drive-5bbf4bc8ffa70138a5cc/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Азбучка Подарок детям",
+    "ru": "Скан издания «Азбучка Подарок детям»"
+  }
+}

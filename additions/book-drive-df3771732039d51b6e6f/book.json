@@ -1,0 +1,31 @@
+{
+  "id": "book-drive-df3771732039d51b6e6f",
+  "title": "The New World",
+  "authors": [
+    "Bruce H.",
+    "Montgomery G."
+  ],
+  "year": "1920",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "New York",
+  "publisher": "The Macmillan Company",
+  "bibliography": "Bruce H., Montgomery G. The New World. College readings in English / Harold Bruce, Guy Montgomery. – New York: The Macmillan Company, 1920. – 464 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-df3771732039d51b6e6f/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1YLMlXC7lQty3JROZ0xZdwWWi7DlTUzEo/view",
+  "scanPreview": "additions/book-drive-df3771732039d51b6e6f/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The New World",
+    "ru": "Скан издания «The New World»"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-9c7b08049055fe143185",
+  "title": "Le nouvel abécédaire illustré",
+  "authors": [],
+  "year": "1845",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "Paris",
+  "publisher": "publication Aubert et Cie et imprimerie chez Plon frères",
+  "bibliography": "Le Nouvel abécédaire illustré par MM. Daumier, Forest, Grandville, et autres artistes du Musée Philipon / Daumier, Forest, Grandville. – Paris: publication Aubert et Cie et imprimerie chez Plon frères, 1845. – 138, II p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-9c7b08049055fe143185/preview.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1g37Qf8IlqRA8RVoG-WPv5TD6k3Ez--aV/view",
+  "scanPreview": "additions/book-drive-9c7b08049055fe143185/preview.jpg",
+  "coverAlt": {
+    "en": "Scan of Le nouvel abécédaire illustré",
+    "ru": "Скан издания «Le nouvel abécédaire illustré»"
+  }
+}

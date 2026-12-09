@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-7a4af9bce4b9d0228bfe",
+  "title": "Mein Lesebüchlein. Erstes Heft",
+  "authors": [
+    "H. Witzing"
+  ],
+  "year": "1930",
+  "country": {
+    "ru": "Швейцария",
+    "en": "Switzerland"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Zürich",
+  "publisher": "Karl Jauch",
+  "bibliography": "Witzing H. Mein Lesebüchlein. Erstes Heft / Bearbeitet von einem Kollegium schweizerischer lehrer von Dr. H. Witzing. – Zürich: Karl Jauch, 1930. – 91 s.",
+  "keywords": [],
+  "pdf": "",
+  "cloudUrl": "https://drive.google.com/file/d/1CuUGi80Hzjl9vwlYu1U5VEChr6JW3g9n/view",
+  "cover": "additions/book-drive-7a4af9bce4b9d0228bfe/copy.jpg",
+  "scanPreview": "additions/book-drive-7a4af9bce4b9d0228bfe/copy.jpg",
+  "coverAlt": {
+    "ru": "Изображение издания «Mein Lesebüchlein. Erstes Heft»",
+    "en": "Image from Mein Lesebüchlein. Erstes Heft"
+  }
+}

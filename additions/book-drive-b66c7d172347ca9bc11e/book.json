@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-b66c7d172347ca9bc11e",
+  "title": "Букварь и книжка для чтения",
+  "authors": [
+    "В. Маклецкая"
+  ],
+  "year": "1883",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "",
+  "bibliography": "Букварь и книжка для чтения / составила для народных школ В. Маклецкая. – Санкт-Петербург, 1883.",
+  "keywords": [],
+  "pdf": "",
+  "cloudUrl": "https://drive.google.com/file/d/1GvW4RIp4gRb2P2InQaVlsNssL643fRU2/view",
+  "cover": "additions/book-drive-b66c7d172347ca9bc11e/copy.jpg",
+  "scanPreview": "additions/book-drive-b66c7d172347ca9bc11e/copy.jpg",
+  "coverAlt": {
+    "ru": "Изображение издания «Букварь и книжка для чтения»",
+    "en": "Image from Букварь и книжка для чтения"
+  }
+}

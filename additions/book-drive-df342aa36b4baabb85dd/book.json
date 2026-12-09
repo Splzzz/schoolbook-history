@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-df342aa36b4baabb85dd",
+  "title": "Дивные пути промысла божия",
+  "authors": [
+    "Новик Е. Ф."
+  ],
+  "year": "1900",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Одесса",
+  "publisher": "тип. Е.И. Фесенко",
+  "bibliography": "Новик Е. Ф. Дивные пути промысла божия в истории русской церкви и русского государства : Излож. в строгом применении к прогр. по закону божию в 6 кл. муж. и жен. гимназий и реал. уч-щ / Сост. свящ. Евстафий Новик. – Одесса : тип. Е.И. Фесенко, 1900. – 180, II с.; 23.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-df342aa36b4baabb85dd/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1WAifMMbZzAlZjtdq6pBmiIgZGaCD2r1a/preview",
+  "scanPreview": "additions/book-drive-df342aa36b4baabb85dd/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Дивные пути промысла божия",
+    "ru": "Скан издания «Дивные пути промысла божия»"
+  }
+}

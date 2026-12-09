@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-37f3baa8dad2fd6d4622",
+  "title": "Русская азбука",
+  "authors": [
+    "Дмитриев Д."
+  ],
+  "year": "1842",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Университетская типография",
+  "bibliography": "Дмитриев Д. Русская азбука, какой еще не бывало, или Новая, самая простая и легкая метода учить грамоте, не употребляя даже складов, изданная другом детей. – 2-е изд., совершенно вновь переделанное другом детей. – Москва: Университетская типография, 1842. – 80 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-37f3baa8dad2fd6d4622/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1G5cY0X_3NayArVq-zKAwgFBvS3cxMtm3/view",
+  "scanPreview": "additions/book-drive-37f3baa8dad2fd6d4622/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Русская азбука",
+    "ru": "Скан издания «Русская азбука»"
+  }
+}

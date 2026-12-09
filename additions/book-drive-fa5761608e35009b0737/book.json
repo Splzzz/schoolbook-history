@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-fa5761608e35009b0737",
+  "title": "По морю житейскому",
+  "authors": [
+    "Лукашевич К. В."
+  ],
+  "year": "1908",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "В.И. Губинский",
+  "bibliography": "Лукашевич К. В. По морю житейскому / К. В. Лукашевич – Санкт-Петербург: В.И. Губинский, 1908. – 286 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-fa5761608e35009b0737/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1VKVQZayyfedvWIMZFgPNuY71Y7i9b4Em/preview",
+  "scanPreview": "additions/book-drive-fa5761608e35009b0737/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of По морю житейскому",
+    "ru": "Скан издания «По морю житейскому»"
+  }
+}

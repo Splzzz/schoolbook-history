@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-151e7efe21558d2612c2",
+  "title": "Lesebuch für katholische Volksschulen",
+  "authors": [],
+  "year": "1861",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Freiburg im Breisgau",
+  "publisher": "Herber'sche Verlagshandlung",
+  "bibliography": "Lesebuch für katholische Volksschulen. Bearbeitet von Dr. I. Bumüller und Dr. I. Schufter. – Freiburg im Breisgau: Herber'sche Verlagshandlung, 1861. – 96 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-151e7efe21558d2612c2/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/14XsssAC3dpqpp9W2MxdBQUG-snitWPYM/view",
+  "scanPreview": "additions/book-drive-151e7efe21558d2612c2/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Lesebuch für katholische Volksschulen",
+    "ru": "Скан издания «Lesebuch für katholische Volksschulen»"
+  }
+}

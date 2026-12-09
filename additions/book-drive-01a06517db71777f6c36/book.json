@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-01a06517db71777f6c36",
+  "title": "Русский букварь для обучения чтению",
+  "authors": [],
+  "year": "1864",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Киев",
+  "publisher": "Тип. Университета",
+  "bibliography": "Русский букварь для обучения чтению. – Изд. 5-е. – Киев: Тип. Университета, 1864. – 28 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-01a06517db71777f6c36/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1Ju7_jSbhellQmPcaqN0Tbv85ttxbEqM3/view",
+  "scanPreview": "additions/book-drive-01a06517db71777f6c36/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Русский букварь для обучения чтению",
+    "ru": "Скан издания «Русский букварь для обучения чтению»"
+  }
+}

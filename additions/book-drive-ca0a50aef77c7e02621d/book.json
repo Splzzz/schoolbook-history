@@ -1,0 +1,32 @@
+{
+  "id": "book-drive-ca0a50aef77c7e02621d",
+  "title": "ABC Bukvize sa Slovenze",
+  "authors": [],
+  "year": "1810",
+  "country": {
+    "ru": "Словения",
+    "en": "Slovenia"
+  },
+  "languages": [
+    {
+      "ru": "Словенский",
+      "en": "Slovenian"
+    },
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Marburg an der Drau",
+  "publisher": "pertisneno pri Ignatiusu Dunsheggi",
+  "bibliography": "ABC Bukvize sa Slovenze: taku dobru sa te odsrashene, koker te maihine otroke; kateri se brati navuzhiti shelijo. – Marburg an der Drau: pertisneno pri Ignatiusu Dunsheggi, 1810. – 30, [1] s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-ca0a50aef77c7e02621d/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1bVmHwRM99UF5TJPB1sgLyGJXhDnJzkgr/view",
+  "scanPreview": "additions/book-drive-ca0a50aef77c7e02621d/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of ABC Bukvize sa Slovenze",
+    "ru": "Скан издания «ABC Bukvize sa Slovenze»"
+  }
+}

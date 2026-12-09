@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-2ce23084bb54a760d258",
+  "title": "Азбука скорописная",
+  "authors": [],
+  "year": "1798",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Азбука скорописная для малолетны детей. – Б.м., 1798. – 8 л.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-2ce23084bb54a760d258/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1Xb8fNZ3Qr3W2vLRDyDWe8N_dRIEmDEFi/view",
+  "scanPreview": "additions/book-drive-2ce23084bb54a760d258/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Азбука скорописная",
+    "ru": "Скан издания «Азбука скорописная»"
+  }
+}

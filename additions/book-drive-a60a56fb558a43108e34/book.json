@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-a60a56fb558a43108e34",
+  "title": "Великолепная русская азбука",
+  "authors": [],
+  "year": "1844",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "С. Гуро",
+  "bibliography": "Великолепная русская азбука. Подарок для добрых детей. [Шрифты, бордюры и политипажи из Словолитни Ревильона и К°]. – Санкт-Петербург: С. Гуро, 1844. – 32 с. : ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-a60a56fb558a43108e34/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1VIJsd0xgIcx3j8JkmZ4gn1lp7wWrHFaV/view",
+  "scanPreview": "additions/book-drive-a60a56fb558a43108e34/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Великолепная русская азбука",
+    "ru": "Скан издания «Великолепная русская азбука»"
+  }
+}

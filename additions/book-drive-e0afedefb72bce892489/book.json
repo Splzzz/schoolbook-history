@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-e0afedefb72bce892489",
+  "title": "Le Petit naturaliste",
+  "authors": [],
+  "year": "1851",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "Paris",
+  "publisher": "Fonteney et Peltier",
+  "bibliography": "Le Petit naturaliste. Abécédaire des enfants illustré. – Paris: Fonteney et Peltier, 1851. – 72 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-e0afedefb72bce892489/preview.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/15eygTW-3kor6LI_IQxPBxN8dKnreO9zq/view",
+  "scanPreview": "additions/book-drive-e0afedefb72bce892489/preview.jpg",
+  "coverAlt": {
+    "en": "Scan of Le Petit naturaliste",
+    "ru": "Скан издания «Le Petit naturaliste»"
+  }
+}

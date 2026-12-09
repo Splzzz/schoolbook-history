@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-b95142565e0cb6a830f7",
+  "title": "La petite ménagerie des enfants, abécédaire",
+  "authors": [],
+  "year": "1830",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "La petite ménagerie des enfants: abécédaire contenant un petit cours de civilité et quelques fragments d’histoire naturelle. – [Pas de place], 1830. – 71 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-b95142565e0cb6a830f7/preview.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1GUCh6FemGxSb3IrkTcP2nDnVzGvNzYCs/view",
+  "scanPreview": "additions/book-drive-b95142565e0cb6a830f7/preview.jpg",
+  "coverAlt": {
+    "en": "Scan of La petite ménagerie des enfants, abécédaire",
+    "ru": "Скан издания «La petite ménagerie des enfants, abécédaire»"
+  }
+}

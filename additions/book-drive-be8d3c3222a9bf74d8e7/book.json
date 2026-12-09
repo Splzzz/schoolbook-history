@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-be8d3c3222a9bf74d8e7",
+  "title": "Neues Buchstabier und Lesebuch",
+  "authors": [
+    "Georg Friedrich Seiler"
+  ],
+  "year": "1795",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Erlangen",
+  "publisher": "in der Bibelanstalt",
+  "bibliography": "Neues Buchstabier und Lesebuch mit der erften Grundlage menschlicher Erkenntnis. Dritte verbesserte auflage / Georg Friedrich Seiler. – Erlangen: in der Bibelanstalt, 1795. – 64 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-be8d3c3222a9bf74d8e7/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1Tjrz-Xq2etEKIAtLs742pklLSgYqTDZs/view",
+  "scanPreview": "additions/book-drive-be8d3c3222a9bf74d8e7/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Neues Buchstabier und Lesebuch",
+    "ru": "Скан издания «Neues Buchstabier und Lesebuch»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-d84b4b5b28ce0a9c160c",
+  "title": "Das Buchfür Lehrer und Eltern",
+  "authors": [
+    "Felbiger J. I."
+  ],
+  "year": "1775",
+  "country": {
+    "ru": "Австрия",
+    "en": "Austria"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Wien",
+  "publisher": "im Verlage der deutschen Schulanflalt",
+  "bibliography": "Felbiger J. I. von Das Buchfür Lehrer und Eltern, um daraus die in öffentlichen Schulen durch den zweckmäßigen Gebrauch des Lesebuches in Religionssachen unterwiesene Jugend zu prüfen / Johann Ignaz von Felbiger. – Wien: im Verlage der deutschen Schulanflalt, 1775. – 240 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-d84b4b5b28ce0a9c160c/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1Q5ewOieY2C6eyMWnpR7JN19KFKgcFPvz/preview",
+  "scanPreview": "additions/book-drive-d84b4b5b28ce0a9c160c/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Das Buchfür Lehrer und Eltern",
+    "ru": "Скан издания «Das Buchfür Lehrer und Eltern»"
+  }
+}

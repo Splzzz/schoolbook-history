@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-c8e35bd41786c68c97dc",
+  "title": "Русская азбука",
+  "authors": [
+    "Гребеник М. П."
+  ],
+  "year": "1889",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Типография Грачева и К°",
+  "bibliography": "Гребеник М. П. Русская азбука, или Руководство для обучения детей сразу читать и писать, начиная с 6-ти летнего возраста / М. П. Гребеник. – Москва: Типография Грачева и К°, 1889. – 60 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-c8e35bd41786c68c97dc/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1Tg0QJd-bFYmvRr6V4UxMpkGS8whuiUNk/view",
+  "scanPreview": "additions/book-drive-c8e35bd41786c68c97dc/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Русская азбука",
+    "ru": "Скан издания «Русская азбука»"
+  }
+}

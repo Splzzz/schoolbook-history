@@ -1,0 +1,32 @@
+{
+  "id": "book-drive-fc4256a419a52ed575ee",
+  "title": "The Golden Door book",
+  "authors": [
+    "Hershey S.",
+    "Hodges G.",
+    "Stevens E. L."
+  ],
+  "year": "1913",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "New York",
+  "publisher": "The Macmillan Company",
+  "bibliography": "Hershey S., Hodges G., Stevens E. L. The Golden Door book: A school reader / Sneath Hershey, Georg Hodges, Edward Lawrence Stevens. – New York: The Macmillan Company, 1913. – 308 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-fc4256a419a52ed575ee/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1vUCsMQzNkEclQbAd714wyzgIQnTN_bUE/view",
+  "scanPreview": "additions/book-drive-fc4256a419a52ed575ee/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The Golden Door book",
+    "ru": "Скан издания «The Golden Door book»"
+  }
+}

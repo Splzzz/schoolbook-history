@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-e53acbc282f59974cc2b",
+  "title": "Пособие",
+  "authors": [
+    "Балталон Ц. П."
+  ],
+  "year": "1904",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Т-во тип. А. И. Мамонтова",
+  "bibliography": "Балталон Ц. П. Пособие для литературных бесед и письменных работ: Вопросы для изуч. произведений Пушкина, Лермонтова, Гоголя, Тургенева, гр. Л. Толстого, Островского, Шекспира / Сост. Ц. Балталон. – Изд. 5-е, значит. доп. – Москва: Т-во тип. А. И. Мамонтова, 1904. – 201 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-e53acbc282f59974cc2b/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1wzVNKZAKkaNsHpf8bVNAhJwLNtgASTp4/view",
+  "scanPreview": "additions/book-drive-e53acbc282f59974cc2b/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Пособие",
+    "ru": "Скан издания «Пособие»"
+  }
+}

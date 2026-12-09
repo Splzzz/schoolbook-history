@@ -1,0 +1,34 @@
+{
+  "id": "book-drive-3e24993aa7446f449683",
+  "title": "Русско-славянский букварь",
+  "authors": [
+    "Лубенец Т. Г."
+  ],
+  "year": "1910",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    },
+    {
+      "ru": "Церковнославянский",
+      "en": "Church Slavonic"
+    }
+  ],
+  "place": "Киев",
+  "publisher": "типо-лит. Кушнерев и К°",
+  "bibliography": "Лубенец Т. Г. Русско-славянский букварь / сост. Т. Г. Лубенец. – Изд. 15-е. – Киев: типо-лит. Кушнерев и К°, 1910. – 48, 11 л. прописей.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-3e24993aa7446f449683/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1JNx8ofuT1PfIWNMf9s8pDaUk_zbfC3H5/view",
+  "scanPreview": "additions/book-drive-3e24993aa7446f449683/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Русско-славянский букварь",
+    "ru": "Скан издания «Русско-славянский букварь»"
+  }
+}

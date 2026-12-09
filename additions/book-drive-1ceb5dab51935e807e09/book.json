@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-1ceb5dab51935e807e09",
+  "title": "L'abécédaire du musée des petitsenfants",
+  "authors": [],
+  "year": "1840",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "Paris",
+  "publisher": "publication Langlumé et Peltier, imprimeriede J.-B. Gros",
+  "bibliography": "L'abécédaire du musée des petitsenfants orné de jolies figures. – Paris: publication Langlumé et Peltier, imprimeriede J.-B. Gros, 1840. – 48p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-1ceb5dab51935e807e09/preview.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1_vDUQzgKNsyIO-PWDxMmZqI7730OXmTU/view",
+  "scanPreview": "additions/book-drive-1ceb5dab51935e807e09/preview.jpg",
+  "coverAlt": {
+    "en": "Scan of L'abécédaire du musée des petitsenfants",
+    "ru": "Скан издания «L'abécédaire du musée des petitsenfants»"
+  }
+}

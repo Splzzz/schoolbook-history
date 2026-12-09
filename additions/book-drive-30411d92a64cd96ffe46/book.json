@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-30411d92a64cd96ffe46",
+  "title": "Lesebüchlein",
+  "authors": [
+    "Ratke W."
+  ],
+  "year": "1619",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Ratke W. Lesebüchlein für die Angehende Jugend. Nach der Lehr Art / Wolfgang Ratke. – Cöthen, 1619. – 32 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-30411d92a64cd96ffe46/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1BCh6cjUiBMyHvnr-jThwmaOVvmbvVZjD/view",
+  "scanPreview": "additions/book-drive-30411d92a64cd96ffe46/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Lesebüchlein",
+    "ru": "Скан издания «Lesebüchlein»"
+  }
+}

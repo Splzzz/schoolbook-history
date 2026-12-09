@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-fec62093c93fd4f0df51",
+  "title": "Advanced First Reader",
+  "authors": [
+    "Cyr E. M."
+  ],
+  "year": "1902",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "Boston",
+  "publisher": "Ginn & Company",
+  "bibliography": "Cyr E. M. Advanced First Reader / Ellen M. Cyr. – Boston: Ginn & Company, 1902. – 104 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-fec62093c93fd4f0df51/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1M3EmQPMFT6MEOFYZ39wkobIp6nKxK30K/view",
+  "scanPreview": "additions/book-drive-fec62093c93fd4f0df51/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Advanced First Reader",
+    "ru": "Скан издания «Advanced First Reader»"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "book-drive-500769cafed6974ad021",
+  "title": "Orbis sensualium pictus",
+  "authors": [
+    "Johannis Amos Comenii"
+  ],
+  "year": "1689",
+  "country": {
+    "ru": "Швеция",
+    "en": "Sweden"
+  },
+  "languages": [
+    {
+      "ru": "Латинский",
+      "en": "Latin"
+    },
+    {
+      "ru": "Шведский",
+      "en": "Swedish"
+    }
+  ],
+  "place": "Aboe",
+  "publisher": "Johan Winter",
+  "bibliography": "Comenii Joh. A. Orbis sensualium pictus / Comenii Johannis Amos. – Aboe: Johan Winter, 1689. – 317, [3].",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-500769cafed6974ad021/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1j5v_4xfKTtk4OOkAz-dJGDbN8O7Bezik/view",
+  "scanPreview": "additions/book-drive-500769cafed6974ad021/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Orbis sensualium pictus",
+    "ru": "Скан издания «Orbis sensualium pictus»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-e561bdee64ad07c6fd17",
+  "title": "Neuestes ABC Syllabir und Lesebuch",
+  "authors": [
+    "G. A. Eberhard"
+  ],
+  "year": "1801",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Leipzig",
+  "publisher": "ben Friedrich August Leo",
+  "bibliography": "Neuestes ABC Syllabir und Lesebuch fur Kinder aller Stände / G. A. Eberhard. – Leipzig: ben Friedrich August Leo, 1801. – 169 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-e561bdee64ad07c6fd17/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1f7Mg8PKHZpP68LXx_VclJ5YmZcokgxp9/preview",
+  "scanPreview": "additions/book-drive-e561bdee64ad07c6fd17/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Neuestes ABC Syllabir und Lesebuch",
+    "ru": "Скан издания «Neuestes ABC Syllabir und Lesebuch»"
+  }
+}

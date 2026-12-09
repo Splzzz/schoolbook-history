@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-8c0276217e6976807678",
+  "title": "Русское начальное слово",
+  "authors": [
+    "Абрамов Я. В."
+  ],
+  "year": "1889",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Рига; Дерпт",
+  "publisher": "Шнакенбург",
+  "bibliography": "Абрамов Я. В. Русское начальное слово для преподавания грамоты и речи по звуковой и наглядной методе с 96-ю рисунками. Вып. 1/ Я. В. Абрамов. – Рига; Дерпт: Шнакенбург, 1889. – Прил.: Стенные класс. табл., приспособл. к «Рус. нач. слову». – 36 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-8c0276217e6976807678/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1EhxYMYj41oPg9i6zhJJiy69SuVHgcCrh/view",
+  "scanPreview": "additions/book-drive-8c0276217e6976807678/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Русское начальное слово",
+    "ru": "Скан издания «Русское начальное слово»"
+  }
+}

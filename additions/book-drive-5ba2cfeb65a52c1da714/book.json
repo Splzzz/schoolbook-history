@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-5ba2cfeb65a52c1da714",
+  "title": "Азбука",
+  "authors": [
+    "Зилов Л."
+  ],
+  "year": "1914",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "«Цветок»",
+  "bibliography": "Зилов Л. Азбука про Юру и Валю / сост. Л. Н. Зилов, рис. М. Н. Яковлев. – Москва: «Цветок», 1914. – 36 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-5ba2cfeb65a52c1da714/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1zcKtJnrHX4UsqqTo7KzuqmxxiZCmZLrs/view",
+  "scanPreview": "additions/book-drive-5ba2cfeb65a52c1da714/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Азбука",
+    "ru": "Скан издания «Азбука»"
+  }
+}

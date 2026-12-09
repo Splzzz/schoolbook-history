@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-c59b79b864c34e3c8c99",
+  "title": "Колхозным ребятам",
+  "authors": [
+    "Орлова П. В."
+  ],
+  "year": "1932",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва; Иваново-Вознесенск",
+  "publisher": "[б. и.]",
+  "bibliography": "Орлова П. В. Колхозным ребятам: пособие по обучению грамоте в сел. шк. I ступени / П. В. Орлова, А. А. Соловьева, Е. А. Соловьева. – Москва; Иваново-Вознесенск: [б. и.], 1932. – 64, 8 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-c59b79b864c34e3c8c99/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1YE8EY41sQuA73fUUARQM-IGtpfVLnIMP/view",
+  "scanPreview": "additions/book-drive-c59b79b864c34e3c8c99/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Колхозным ребятам",
+    "ru": "Скан издания «Колхозным ребятам»"
+  }
+}

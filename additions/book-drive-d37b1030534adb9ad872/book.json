@@ -1,0 +1,34 @@
+{
+  "id": "book-drive-d37b1030534adb9ad872",
+  "title": "Букварь",
+  "authors": [
+    "Тихомиров Д. И."
+  ],
+  "year": "1905",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    },
+    {
+      "ru": "Церковнославянский",
+      "en": "Church Slavonic"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Тихомиров Д. И. Букварь для совместного обучения письму, русскому и церковнославянскому чтению и счету: для нар. шк. / сост. Д. Тихомиров, Е. Тихомирова. – Изд. 152-е. – Москва, 1905. – 112 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-d37b1030534adb9ad872/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/12Y8Uk2IIdFBA_rIt8LOApjVjcEmGxfnp/view",
+  "scanPreview": "additions/book-drive-d37b1030534adb9ad872/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь",
+    "ru": "Скан издания «Букварь»"
+  }
+}

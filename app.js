@@ -39,81 +39,119 @@
       </div><div class="project-address"><p>${h(local(edit.home.projectLead))}</p><p>${icon("pin",17)}${h(local(edit.home.address))}</p></div></div>
       <div class="footer-bottom">${brand()}<a href="${route("about")}">${h(t("about"))}</a><a href="https://creativecommons.org/licenses/by-nc/4.0/" ${ext}>CC BY-NC 4.0</a></div></div>`;
   }
-  const featured = [...db.books];
-  for (let i = featured.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [featured[i], featured[j]] = [featured[j], featured[i]];
+  let featured;
+  function prepareFeatured() {
+    if (featured) return;
+    featured = db.books.flatMap(book => {
+        const first = window.CAROUSEL_FRAMES?.[book.id];
+        const other = window.CAROUSEL_SCENES?.[book.id] || [];
+        // The exhibit uses only frames that have passed visual review.
+        const frames = first ? [first, ...other] : other;
+        return frames.map(art => ({...book, art}));
+    });
+    for (let i = featured.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [featured[i], featured[j]] = [featured[j], featured[i]];
+    }
+    // A single edition can have several distinct images, but don't open with a run of the same book.
+    for (let i = 1; i < featured.length; i++) {
+      if (featured[i].id !== featured[i - 1].id) continue;
+      const j = featured.findIndex((row, at) => at > i && row.id !== featured[i - 1].id &&
+        featured[at - 1]?.id !== featured[i].id && featured[at + 1]?.id !== featured[i].id);
+      if (j !== -1) [featured[i], featured[j]] = [featured[j], featured[i]];
+    }
+    const firstBookKey = "archive-last-opening-book";
+    try {
+      if (featured.length > 1 && featured[0].id === localStorage.getItem(firstBookKey)) {
+        const replacement = featured.findIndex((book,i) => i > 1 &&
+          book.id !== featured[0].id && book.id !== featured[1].id &&
+          featured[i-1]?.id !== featured[0].id && featured[i+1]?.id !== featured[0].id);
+        if (replacement !== -1) [featured[0], featured[replacement]] = [featured[replacement], featured[0]];
+      }
+    } catch {
+      // The carousel also works when browser storage is unavailable.
+    }
   }
   let featureIndex = 0;
-  const firstBookKey = "archive-last-opening-book";
-  try {
-    if (featured.length > 1 && featured[0].id === localStorage.getItem(firstBookKey)) {
-      const replacement = 1 + Math.floor(Math.random() * (featured.length - 1));
-      [featured[0], featured[replacement]] = [featured[replacement], featured[0]];
-    }
-  } catch {
-    // The shuffled catalogue also works when browser storage is unavailable.
+  const featureGroupSize = 5;
+  function featureGroupStart(index) {
+    // Let the final group overlap the preceding one when needed to fill the picker.
+    return Math.min(Math.floor(index / featureGroupSize) * featureGroupSize,
+      Math.max(0, featured.length - featureGroupSize));
   }
-  const spreadImage = book => image(book.scanPreview || book.cover,local(book.coverAlt),'loading="lazy"') || icon("book",64);
+  function exhibitImage(book, thumbnail = false) {
+    const {path,width,height,label} = book.art;
+    const size = width && height ? `width="${width}" height="${height}" ` : "";
+    return image(path, thumbnail ? "" : local(label || book.coverAlt) || book.title, size+'loading="lazy" decoding="async"');
+  }
+  const spreadImage = book => exhibitImage(book);
   function spreadDetails(book) {
     const details = route("book/"+encodeURIComponent(book.id));
-    const hasPage = book.pdf && Number.isInteger(book.previewPage) && book.previewPage > 0;
+    const primaryFrame = window.CAROUSEL_FRAMES?.[book.id];
+    const page = book.art.pdfPage ?? (book.art === primaryFrame ? book.previewPage : null);
+    const hasPage = /\.pdf(?:$|[?#])/i.test(book.pdf || "") && Number.isInteger(page) && page > 0;
+    const caption = local(book.art.caption || book.art.label);
+    const showCaption = caption && ![
+      "Фрагмент страницы с буквами или рисунками",
+      "Detail from an illustrated alphabet",
+      "Фрагмент издания",
+      "Detail from the edition"
+    ].includes(caption);
+    const pageLink = state.lang === "ru" ? "Открыть PDF, лист " : "Open PDF, sheet ";
     const title = book.shortTitle || book.title;
     return `
-      <p class="edition-meta">${h([local(book.country),book.year].filter(Boolean).join(" · "))}</p>
-      <h3>${h(title)}</h3><p class="spread-note">${h(local(book.coverAlt))}</p>
-      <div class="spread-actions">${hasPage ? fileLink(book.pdf,t("openScanPage"),{css:"spread-primary",icon:"book",page:book.previewPage,pdf:false}) : ""}
+      <p class="edition-meta">${h([local(book.country),db.displayYear(book)].filter(Boolean).join(" · "))}</p>
+      <h3>${h(title)}</h3>
+      ${book.authors?.length ? `<p class="spread-author">${h(book.authors.join(", "))}</p>` : ""}
+      ${showCaption ? `<p class="spread-note">${h(caption)}</p>` : ""}
+      <div class="spread-actions">${hasPage ? fileLink(book.pdf,pageLink + page,{css:"spread-primary",icon:"book",page,pdf:false}) :
+        fileLink(book.cloudUrl || book.pdf,t("read"),{css:"spread-primary",icon:"book",pdf:false})}
       <a class="text-link" href="${h(details)}">${h(t("bookRecord"))}</a></div>`;
   }
   function featureButtons() {
-    const start = Math.floor(featureIndex / 5) * 5;
-    return featured.slice(start,start + 5).map((book,offset) => {
+    const start = featureGroupStart(featureIndex);
+    return featured.slice(start,start + featureGroupSize).map((book,offset) => {
       const i = start + offset;
-      return `<button type="button" data-feature="${i}" aria-pressed="${i === featureIndex}" aria-controls="spread-plate spread-copy" aria-label="${h(book.shortTitle || book.title)}" title="${h(book.shortTitle || book.title)}">${image(book.scanPreview || book.cover,"",'loading="lazy"') || icon("book",19)}</button>`;
+      return `<button type="button" data-feature="${i}" aria-pressed="${i === featureIndex}" aria-controls="spread-plate spread-copy" aria-label="${h(book.shortTitle || book.title)}" title="${h(book.shortTitle || book.title)}">${exhibitImage(book,true)}</button>`;
     }).join("");
   }
   function carousel() {
     if (!featured.length) return "";
-    try {
-      localStorage.setItem(firstBookKey, featured[0].id);
-    } catch {
-      // Some browser settings disable local storage.
-    }
+    try { localStorage.setItem(firstBookKey, featured[0].id); } catch {}
     return `<div class="book-exhibit" role="region" aria-labelledby="featured-title">
-      <div class="spread-plate" id="spread-plate">${spreadImage(featured[featureIndex])}</div>
-      ${featured.length > 1 ? `<div class="spread-controls">
-      <div class="spread-picker" role="group" aria-label="${h(t("chooseBook"))}">${featureButtons()}</div>
-      <div class="spread-arrows">${[["left","previousItem",-1],["right","nextItem",1]].map(([glyph,label,step]) =>
-        `<button type="button" data-step="${step}" aria-controls="spread-plate spread-copy" aria-label="${h(t(label))}">${icon(glyph,19)}</button>`).join("")}</div></div>` : ""}
+      <div class="spread-gallery">
+        <div class="spread-plate" id="spread-plate">${spreadImage(featured[featureIndex])}</div>
+        ${featured.length > 1 ? `<div class="spread-controls">
+        <div class="spread-picker" role="group" aria-label="${h(t("chooseBook"))}">${featureButtons()}</div>
+        <div class="spread-arrows">${[["left","previousItem",-1],["right","nextItem",1]].map(([glyph,label,step]) =>
+          `<button type="button" data-step="${step}" aria-controls="spread-plate spread-copy" aria-label="${h(t(label))}">${icon(glyph,19)}</button>`).join("")}</div></div>` : ""}
+      </div>
       <div class="spread-copy" id="spread-copy">${spreadDetails(featured[featureIndex])}</div>
       <span class="sr-only" id="spread-status" role="status"></span>
     </div>`;
   }
   function selectFeature(index) {
-    const previousGroup = Math.floor(featureIndex / 5);
+    const previousGroup = featureGroupStart(featureIndex);
     featureIndex = (index + featured.length) % featured.length;
     const book = featured[featureIndex];
     document.getElementById("spread-plate").innerHTML = spreadImage(book);
     document.getElementById("spread-copy").innerHTML = spreadDetails(book);
     document.getElementById("spread-status").textContent = book.shortTitle || book.title;
-    if (Math.floor(featureIndex / 5) !== previousGroup) {
+    if (featureGroupStart(featureIndex) !== previousGroup) {
       main.querySelector(".spread-picker").innerHTML = featureButtons();
     }
-    main.querySelectorAll("[data-feature]").forEach((button,i) => button.setAttribute("aria-pressed",String(i === featureIndex)));
+    main.querySelectorAll("[data-feature]").forEach(button => button.setAttribute("aria-pressed",String(Number(button.dataset.feature) === featureIndex)));
   }
   function homePage() {
-    const years = db.options("year",state.lang).filter(item => Number.isFinite(db.yearNumber(item.key)));
-    const yearExamples = years.filter((_,i) => i === 0 || i === Math.floor(years.length/2) || i === years.length-1);
+    const years = db.options("year",state.lang).filter(item => /^\d{4}$/.test(item.key));
     const authors = db.options("author",state.lang).filter(item => item.key !== db.unknownAuthor);
     const languages = db.options("language",state.lang);
-    const preferred = ["Croatian","German","Mohawk"];
-    const languageExamples = [...preferred.map(key => languages.find(item => item.key === key)).filter(Boolean),
-      ...languages.filter(item => !preferred.includes(item.key))].slice(0,3);
+    const mostCommon = (items, limit) => [...items].sort((a, b) => b.count - a.count).slice(0, limit);
     const examples = (items,total) => items.map(item => item.label).join(", ") + (items.length < total ? "…" : "");
     const cards = [
-      ["year",examples(yearExamples,years.length)],
-      ["author",examples(authors.slice(0,2),authors.length)],
-      ["language",examples(languageExamples.map((item,i) => ({
+      ["year",examples(mostCommon(years,3),years.length)],
+      ["author",examples(mostCommon(authors,2),authors.length)],
+      ["language",examples(mostCommon(languages,3).map((item,i) => ({
         label: state.lang === "ru" && i > 0 ? item.label.toLocaleLowerCase("ru") : item.label
       })),languages.length)]
     ];
@@ -155,21 +193,49 @@
       <aside class="about-aside">${image("assets/collection/library-inscription.webp",t("inscription"),'loading="lazy"')}
       <nav class="contents" aria-label="${h(t("contents"))}"><h2>${h(t("contents"))}</h2>${edit.aboutSections.map((section,i) => `<a href="${h(route("about",{section:String(i)}))}">${h(local(section.title))}</a>`).join("")}</nav></aside></div></div>`;
   }
+  function attachmentLinks(items = []) {
+    return items.map(item => fileLink(item.file, local(item.label))).join(" ");
+  }
+  function byline(study) {
+    return study.byline.map(author => author.person
+      ? `<a class="study-author" href="${h(route("researchers",{person:author.person}))}">${h(local(author.name))}</a>`
+      : h(local(author.name))).join(", ");
+  }
+  function bibliographyItem(item) {
+    const study = edit.studies.find(study => study.id === item);
+    if (!study) return `<li>${h(local(item.citation || item))}</li>`;
+    return `<li>${h(study.citation)} ${fileLink(study.file,t("fullText"))}</li>`;
+  }
+  function studyCaption(citation) {
+    const source = citation.split(/(?<!:)\/\/|\. In: /, 2)[1] || citation;
+    return source
+      .replace(/\u001f/g, "")
+      .replace(/\s+/g, " ")
+      .trim()
+      .replace(/ \/ /g, ". ")
+      .replace(/\.\s*(?=(?:\d{4}\.|(?:С|Т|Вып)\.\s*\d|№\s*\d))/g, ", ")
+      .replace(/(^|\s|\.)(С|Т|Вып)\.\s*(?=\d)/g, (_, boundary, label) =>
+        `${boundary === "." ? ". " : boundary}${{С:"с.",Т:"т.",Вып:"вып."}[label]} `)
+      .replace(/№\s*(?=\d)/g, "№ ")
+      .replace(/(\d)-(\d)/g, "$1–$2");
+  }
   function studiesPage() {
     return `<div class="wrap inner-page">${breadcrumbs([[t("studies")]])}
       <div class="page-heading"><h1>${h(t("studies"))}</h1><p>${h(t("studyIntro"))}</p></div>
       <div class="study-list">${edit.studies.map(study => `<article class="study-row"><div class="study-year">${h(study.year)}</div>
-        <div><a class="study-author" href="${h(route("researchers",{person:study.authorId}))}">${h(state.lang === "en" ? study.authorEn || study.author : study.author)}</a>
-        <h2>${h(local(study.title))}</h2><p class="citation">${h(study.citation)}</p></div>
-        <div class="study-file">${fileLink(study.file,t("fullText"))}</div></article>`).join("")}</div></div>`;
+        <div>${byline(study)}
+        <h2>${h(local(study.title))}</h2><p class="citation">${h(studyCaption(study.citation))}</p></div>
+        <div class="study-file">${fileLink(study.file,t("fullText"))}${attachmentLinks(study.attachments)}</div></article>`).join("")}</div></div>`;
   }
   function researcherCard(person) {
     return `<article class="person" id="person-${h(person.id)}"><div class="person-photo ${h(person.id)}">${image(person.photo, local(person.name), 'loading="lazy"')}</div>
       <div class="person-text"><h2>${h(local(person.name))}</h2><p class="person-role">${person.dates ? h(person.dates)+" · " : ""}${h(local(person.role))}</p>
       ${paragraphs(person.bio[state.lang])}
+      ${person.languages?.[state.lang] ? `<p class="person-languages"><strong>${state.lang === "ru" ? "Языки" : "Languages"}:</strong> ${h(person.languages[state.lang])}</p>` : ""}
       ${person.orcid ? `<p class="person-id"><a href="https://orcid.org/${h(person.orcid)}" ${ext}>ORCID ${h(person.orcid)}</a></p>` : ""}
       ${person.email ? `<p class="person-id"><a href="mailto:${h(person.email)}">${h(person.email)}</a></p>` : ""}
-      <details class="bibliography"><summary>${h(t("bibliography"))}${icon("down",18)}</summary><ul>${person.bibliography.map(item => `<li>${h(local(item))}</li>`).join("")}</ul></details>
+      ${attachmentLinks(person.attachments)}
+      <details class="bibliography"><summary>${h(t("bibliography"))}${icon("down",18)}</summary><ul>${person.bibliography.map(bibliographyItem).join("")}</ul></details>
       ${person.bibliographyFile ? fileLink(person.bibliographyFile,t("completeBibliography"),{icon:"shelf"}) : ""}</div></article>`;
   }
   function researchersPage() {
@@ -188,8 +254,54 @@
     state.params = new URLSearchParams(split < 0 ? "" : hash.slice(split+1));
     try { localStorage.setItem("textbook-locale",state.lang); } catch {}
   }
-  function render() {
+  let navigation = 0;
+  const sectionScripts = {
+    home: [["data/carousel.js", () => Boolean(window.CAROUSEL_SCENES)]],
+    about: [["data/about.js", () => Boolean(edit.about)]],
+    researchers: [["data/researchers.js", () => Boolean(edit.researchers)], ["data/studies.js", () => Boolean(edit.studies)]],
+    studies: [["data/studies.js", () => Boolean(edit.studies)]]
+  };
+  const pendingScripts = new Map();
+  function loadSectionScript(src) {
+    if (pendingScripts.has(src)) return pendingScripts.get(src);
+    const script = document.createElement("script");
+    script.src = src;
+    const pending = new Promise((resolve, reject) => {
+      script.onload = resolve;
+      script.onerror = () => {
+        pendingScripts.delete(src);
+        script.remove();
+        reject(new Error(src));
+      };
+    });
+    pendingScripts.set(src, pending);
+    document.head.append(script);
+    return pending;
+  }
+  async function render() {
+    const current = ++navigation;
     readLocation();
+    const dependencies = (Object.hasOwn(sectionScripts, state.page) ? sectionScripts[state.page] : [])
+      .filter(([, loaded]) => !loaded());
+    if (dependencies.length) {
+      document.documentElement.lang = state.lang;
+      renderHeader(state.page);
+      renderFooter();
+      main.innerHTML = `<div class="wrap inner-page" role="status">${h(t("loadingSection"))}</div>`;
+      try {
+        await Promise.all(dependencies.map(([src]) => loadSectionScript(src)));
+      } catch {
+        if (current !== navigation) return;
+        main.innerHTML = `<div class="wrap inner-page"><p role="alert">${h(t("sectionLoadError"))}</p><button class="button wine" type="button">${h(t("retrySection"))}</button></div>`;
+        main.querySelector("button").addEventListener("click", render);
+        return;
+      }
+      if (current !== navigation) return;
+    }
+    if (state.page === "home") prepareFeatured();
+    renderPage();
+  }
+  function renderPage() {
     const group = state.page.split("/")[0];
     const section = group === "book" ? "catalog" : group;
     document.documentElement.lang = state.lang;
@@ -250,6 +362,15 @@
     header.querySelectorAll("[data-locale]").forEach(a => { a.href = route(state.page,state.params,a.dataset.locale); });
   });
   main.addEventListener("click",event => {
+    const randomButton = event.target.closest("button[data-random-book]");
+    if (randomButton) {
+      const candidates = db.books.filter(book => book.id !== randomButton.dataset.randomBook);
+      if (candidates.length) {
+        const book = candidates[Math.floor(Math.random() * candidates.length)];
+        location.hash = route("book/" + encodeURIComponent(book.id), state.params);
+      }
+      return;
+    }
     const button = event.target.closest("button[data-feature],button[data-step]");
     if (!button) return;
     selectFeature(button.hasAttribute("data-step") ? featureIndex + Number(button.dataset.step) : Number(button.dataset.feature));

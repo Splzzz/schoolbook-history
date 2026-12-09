@@ -27,6 +27,16 @@
     globe: '<circle cx="12" cy="12" r="9.1"/><ellipse cx="12" cy="12" rx="4.3" ry="9.1"/><path d="M3 12h18M5.2 6.2c4 2.2 9.7 2.2 13.6 0M5.2 17.8c4-2.2 9.7-2.2 13.6 0"/>',
     search: '<circle cx="10.6" cy="10.5" r="6.6"/><path d="m15.5 15.4 5 5"/>',
     sliders: '<path d="M3 6h5m4 0h9M3 12h10m4 0h4M3 18h3m4 0h11"/><circle cx="10" cy="6" r="2"/><circle cx="15" cy="12" r="2"/><circle cx="8" cy="18" r="2"/>',
+    dice: `<g stroke-width="1.1">
+      <path d="M12 1.5 22 6.5 12 11.5 2 6.5Z" fill="#fff5e3"/>
+      <path d="M2 6.5 12 11.5 12 22.5 2 17.5Z" fill="#efcfaa"/>
+      <path d="M12 11.5 22 6.5 22 17.5 12 22.5Z" fill="#d9a080"/>
+      <g fill="currentColor" stroke="none">
+        <ellipse cx="9.3" cy="5.2" rx="1.3" ry=".82"/><ellipse cx="14.7" cy="7.8" rx="1.3" ry=".82"/>
+        <ellipse cx="5" cy="11.1" rx="1.05" ry="1.35"/><ellipse cx="7" cy="14.5" rx="1.05" ry="1.35"/><ellipse cx="9" cy="17.9" rx="1.05" ry="1.35"/>
+        <ellipse cx="17" cy="14.5" rx="1.25" ry="1.55"/>
+      </g>
+    </g>`,
     menu: '<path d="M3.5 6h17m-17 6h17m-17 6h17"/>',
     x: '<path d="m6 6 12 12m0-12L6 18"/>',
     mail: '<rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="m4 6 8 6 8-6"/>',
@@ -71,13 +81,13 @@
   function image(path, alt, attrs = "") {
     return path ? `<img src="${h(asset(path))}" alt="${h(alt)}" ${attrs}>` : "";
   }
-  function keywordInput(value = "") {
-    const prompt = h(t("keywordPrompt"));
+  function keywordInput(value = "", promptKey = "keywordPrompt") {
+    const prompt = h(t(promptKey));
     return `<div class="keyword-search"><label class="keyword-field">${icon("search",20)}<span class="keyword-entry">
       <input type="search" name="q" placeholder="${prompt}" aria-label="${prompt}" autocomplete="off" value="${h(value)}">
       <span aria-hidden="true">${prompt}</span></span></label><ul class="keyword-suggestions" aria-label="${h(t("searchSuggestions"))}" hidden></ul><span class="sr-only" role="status"></span></div>`;
   }
-  function bindKeywordSearch(form, readFilters = () => ({}), readParams = () => ({})) {
+  function bindKeywordSearch(form, readFilters = () => ({}), readParams = () => ({view:"advanced"})) {
     const field = form.querySelector(".keyword-search");
     const input = field.querySelector("input");
     const list = field.querySelector(".keyword-suggestions");
@@ -89,9 +99,12 @@
     }
     function refresh() {
       const books = db.suggestions(input.value, readFilters());
+      const params = new URLSearchParams(readParams());
+      params.set("q", input.value.trim());
+      params.delete("page");
       list.innerHTML = books.map(book => {
-        const href = route("book/" + encodeURIComponent(book.id), readParams());
-        const metadata = [book.year, db.languages(book).map(local).join(", "), local(book.country)].filter(Boolean);
+        const href = route("book/" + encodeURIComponent(book.id), params);
+        const metadata = [db.displayYear(book), db.languages(book).map(local).join(", "), local(book.country)].filter(Boolean);
         return '<li><a href="' + h(href) + '"><strong>' + h(book.title) + '</strong><small>' + h(metadata.join(" · ")) + '</small></a></li>';
       }).join("");
       list.hidden = !books.length;
@@ -121,7 +134,7 @@
   function fileLink(path, label, options = {}) {
     if (typeof path !== "string") return "";
     const localFile = /^(?:assets|additions)\/(?:[\p{L}\p{N}_ -]+\/)*[\p{L}\p{N}_ -]+\.pdf$/iu.test(path)
-      || /^assets\/editorial\/[\p{L}\p{N}_ -]+\.html$/iu.test(path);
+      || /^assets\/editorial\/[\p{L}\p{N}_ -]+\.(?:html|jpg|doc)$/iu.test(path);
     if (!localFile) {
       if (!/^https?:\/\//i.test(path)) return "";
       try { new URL(path); } catch { return ""; }

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-4748cd5dfe9ad304b120",
+  "title": "Утро: букварь",
+  "authors": [
+    "Кружок народных учителей"
+  ],
+  "year": "1900",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Тип. И. Я. Полякова",
+  "bibliography": "Утро: букварь / cост. кружком нар. учителей. – Москва: Тип. И. Я. Полякова, 1900. – 36 с.: ил., 3 л. разрезной азбуки.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-4748cd5dfe9ad304b120/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1lqIfhneqltlm4Po_y9FmdhzAwapHqo91/view",
+  "scanPreview": "additions/book-drive-4748cd5dfe9ad304b120/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Утро: букварь",
+    "ru": "Скан издания «Утро: букварь»"
+  }
+}

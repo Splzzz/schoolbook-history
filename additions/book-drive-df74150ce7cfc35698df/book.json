@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-df74150ce7cfc35698df",
+  "title": "The Interstate primer and first reader",
+  "authors": [
+    "Cyr E. M."
+  ],
+  "year": "1886",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "Boston",
+  "publisher": "Lothrop publishing company",
+  "bibliography": "Cyr E.M. The Interstate primer and first reader / Ellen M. Cyr. – Boston: Lothrop publishing company, 1886. – 136 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-df74150ce7cfc35698df/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1Pp6aJm8wEpwAdURpp4fwVnHom8RPmkme/view",
+  "scanPreview": "additions/book-drive-df74150ce7cfc35698df/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The Interstate primer and first reader",
+    "ru": "Скан издания «The Interstate primer and first reader»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-b5140e2ff8787e347a7a",
+  "title": "Труд и природа",
+  "authors": [
+    "Вольберг Ф. Х."
+  ],
+  "year": "1930",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва; Ленинград",
+  "publisher": "Госиздат",
+  "bibliography": "Вольберг Ф. Х. Труд и природа. Рабочая книга для всего I-го года обучения в городской школе / Ф. Х. Вольберг, Л. В. Кричевский. – Москва; Ленинград: Госиздат,1930. – 248 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-b5140e2ff8787e347a7a/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1Pn6__qBZ-e7H0UPTYnQvsIlaChEG8ZEc/view",
+  "scanPreview": "additions/book-drive-b5140e2ff8787e347a7a/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Труд и природа",
+    "ru": "Скан издания «Труд и природа»"
+  }
+}

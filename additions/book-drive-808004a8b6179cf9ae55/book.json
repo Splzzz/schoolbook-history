@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-808004a8b6179cf9ae55",
+  "title": "Из прошлого и настоящего",
+  "authors": [],
+  "year": "1871",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Досуг и дело",
+  "bibliography": "Из прошлого и настоящего – книжки для солдат. – Санкт-Петербург: Досуг и дело, 1871. – 52с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-808004a8b6179cf9ae55/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1-Uq8xY0J8gmDwZYflVv5WKCCqJ9U25wX/view",
+  "scanPreview": "additions/book-drive-808004a8b6179cf9ae55/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Из прошлого и настоящего",
+    "ru": "Скан издания «Из прошлого и настоящего»"
+  }
+}

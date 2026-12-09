@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-6057bc573af52c307d40",
+  "title": "Neues ABC Büchlein (Faksimiledruck 1990)",
+  "authors": [],
+  "year": "1720",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "ABC- und Büchstabierbücher des 18 Jahrhunderts vollständing oder in Auszügen. Neues ABC Büchlein ca. 1720, usw. – Köln, 1990. – 33 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-6057bc573af52c307d40/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1y6hQ0iApkPImNySmkPoi4CQBEhTrU87c/view",
+  "scanPreview": "additions/book-drive-6057bc573af52c307d40/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Neues ABC Büchlein (Faksimiledruck 1990)",
+    "ru": "Скан издания «Neues ABC Büchlein (Faksimiledruck 1990)»"
+  }
+}

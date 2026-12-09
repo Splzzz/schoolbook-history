@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-8f8c63220890876f8c58",
+  "title": "Lehr- und Lesebuch für die Gemeindeschulen des Kantons Aargau",
+  "authors": [
+    "Herold Eberhard"
+  ],
+  "year": "1872",
+  "country": {
+    "ru": "Чехия",
+    "en": "Czechia"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Zürich",
+  "publisher": "",
+  "bibliography": "Eberhard H. Lehr- und Lesebuch für die Gemeindechulen des Kantons Aargau / Herold Eberhard. – Zürich: Verlag von Fridrich Schulhen, Aaran, Depot bei R. Sauerländer, Verlagebuchhandlung, 1872. – 472 s.",
+  "keywords": [],
+  "pdf": "",
+  "cloudUrl": "https://drive.google.com/file/d/1UZKoH_icjS0UeX5jo9zNejPk7vZ5GoVq/preview",
+  "cover": "additions/book-drive-8f8c63220890876f8c58/copy.jpg",
+  "scanPreview": "additions/book-drive-8f8c63220890876f8c58/copy.jpg",
+  "coverAlt": {
+    "ru": "Изображение издания «Lehr- und Lesebuch für die Gemeindeschulen des Kantons Aargau»",
+    "en": "Image from Lehr- und Lesebuch für die Gemeindeschulen des Kantons Aargau"
+  }
+}

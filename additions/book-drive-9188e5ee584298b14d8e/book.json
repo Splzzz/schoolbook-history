@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-9188e5ee584298b14d8e",
+  "title": "Родное слово",
+  "authors": [
+    "Ушинский К. Д."
+  ],
+  "year": "1867",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "в типографии Ф. С. Сущинского",
+  "bibliography": "Ушинский К. Д. Родное слово: для детей мл. возраста. Год 1-й : азбука и первая после азбуки кн. для чтения, с прописями, образцами для первонач. рисовки и картинками в тексте / К. Д. Ушинский. – Санкт-Петербург: в типографии Ф. С. Сущинского, 1867. – 103 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-9188e5ee584298b14d8e/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1--Zq24-hLIvziuW0yYMnNWU6Op1Cee_8/preview",
+  "scanPreview": "additions/book-drive-9188e5ee584298b14d8e/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Родное слово",
+    "ru": "Скан издания «Родное слово»"
+  }
+}

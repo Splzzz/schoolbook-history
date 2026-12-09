@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-1c537dc8f2e4e802df7b",
+  "title": "В кооперации наша сила: Букварь для взрослых",
+  "authors": [],
+  "year": "1925 – 1926",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "[Москва]",
+  "publisher": "Долой неграмотность",
+  "bibliography": "В кооперации наша сила: Букварь для взрослых / ВЧК. Всерос. чрезв. комис. по ликвидации неграмотности. Сельскосоюз. Всерос. союз. с-х. кооперации. – [Москва]: Долой неграмотность, [1925]. – 50 с., 1 л. табл.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-1c537dc8f2e4e802df7b/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1zcm3rSyQkzJlxdjIGxpcGcbprPyVCb8t/view",
+  "scanPreview": "additions/book-drive-1c537dc8f2e4e802df7b/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of В кооперации наша сила: Букварь для взрослых",
+    "ru": "Скан издания «В кооперации наша сила: Букварь для взрослых»"
+  }
+}

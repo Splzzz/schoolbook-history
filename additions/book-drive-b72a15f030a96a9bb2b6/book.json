@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-b72a15f030a96a9bb2b6",
+  "title": "Abécédaire figuratif",
+  "authors": [],
+  "year": "1848",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "Valence",
+  "publisher": "chez Marc Aurel",
+  "bibliography": "Abécédaire figuratif, orné de beaucoup de figures, pour exciter la curiosité des enfans. Septième édition. – Valence: chez Marc Aurel, 1848. – 94 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-b72a15f030a96a9bb2b6/preview.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/16NfLEJkkTpNOnaEX07m_WGxHzMP26QAx/view",
+  "scanPreview": "additions/book-drive-b72a15f030a96a9bb2b6/preview.jpg",
+  "coverAlt": {
+    "en": "Scan of Abécédaire figuratif",
+    "ru": "Скан издания «Abécédaire figuratif»"
+  }
+}

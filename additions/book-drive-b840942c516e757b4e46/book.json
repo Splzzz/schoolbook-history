@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-b840942c516e757b4e46",
+  "title": "Букварь для обучения чтению и письму",
+  "authors": [],
+  "year": "1921",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Иваново-Вознесенск",
+  "publisher": "Госиздат",
+  "bibliography": "Букварь для обучения чтению и письму: перепеч. с букваря Всеволода Флерова с прил. кн. для первого чтения. – Иваново-Вознесенск: Госиздат, 1921. – 31 с.: ил., 1л . разрезной азбуки.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-b840942c516e757b4e46/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1gIIMQEFX1njHhdOo22R1TSDXyp2pIcRb/view",
+  "scanPreview": "additions/book-drive-b840942c516e757b4e46/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь для обучения чтению и письму",
+    "ru": "Скан издания «Букварь для обучения чтению и письму»"
+  }
+}

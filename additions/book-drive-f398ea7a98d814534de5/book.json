@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-f398ea7a98d814534de5",
+  "title": "The new Franklin primer and first reader",
+  "authors": [
+    "Campbell L. J."
+  ],
+  "year": "1885",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "New York, Chicago",
+  "publisher": "American book company",
+  "bibliography": "Campbell L. J. The new Franklin primer and first reader / Loomis J. Campbell. – New York, Chicago: American book company, 1885. – 112 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-f398ea7a98d814534de5/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1Rdw0yRtqP-mgGtZ225noMGE4wRe13WdJ/view",
+  "scanPreview": "additions/book-drive-f398ea7a98d814534de5/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The new Franklin primer and first reader",
+    "ru": "Скан издания «The new Franklin primer and first reader»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-e79bb70bc2db0bc3d4ec",
+  "title": "Уроки начальной грамматики русского языка",
+  "authors": [
+    "С. З. Бураковский"
+  ],
+  "year": "1884",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Новгород",
+  "publisher": "Типография Новгородского губернского правления",
+  "bibliography": "Уроки начальной грамматики русского языка, приспособленные к программе приготовительного и первого классов гимназий и реальных училищ / составил С. Бураковский. – Новгород: типография Новгородского губернского правления, 1884.",
+  "keywords": [],
+  "pdf": "",
+  "cloudUrl": "https://drive.google.com/file/d/1WHi_EFvBZfKsXbhJ8Nxxu9uweEPNreOm/preview",
+  "cover": "additions/book-drive-e79bb70bc2db0bc3d4ec/copy.jpg",
+  "scanPreview": "additions/book-drive-e79bb70bc2db0bc3d4ec/copy.jpg",
+  "coverAlt": {
+    "ru": "Изображение издания «Уроки начальной грамматики русского языка»",
+    "en": "Image from Уроки начальной грамматики русского языка"
+  }
+}

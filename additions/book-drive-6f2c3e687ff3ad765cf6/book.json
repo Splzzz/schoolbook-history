@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-6f2c3e687ff3ad765cf6",
+  "title": "Учебная книга русской словесности",
+  "authors": [
+    "Греч Н. И."
+  ],
+  "year": "1844",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург.",
+  "publisher": "В тип. К. Жернакова",
+  "bibliography": "Греч Н.И. Учебная книга российской словесности, или Избранные места из русских сочинений и переводов в стихах и прозе, с присовокуплением кратких правил риторики и пиитики, и истории российской словесности, изданные Николаем Гречем / Н.И. Греч. – Санкт-Петербург.: В тип. К. Жернакова, 1844. – 346 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-6f2c3e687ff3ad765cf6/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1dvwUd6lkHYHTmrhZyuChtwmx1OSnbCiV/view",
+  "scanPreview": "additions/book-drive-6f2c3e687ff3ad765cf6/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Учебная книга русской словесности",
+    "ru": "Скан издания «Учебная книга русской словесности»"
+  }
+}

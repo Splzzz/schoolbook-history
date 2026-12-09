@@ -1,0 +1,31 @@
+{
+  "id": "book-drive-598d39c9e3dd1f58ce6e",
+  "title": "Elson – Runkel Primer",
+  "authors": [
+    "Elson W. H.",
+    "Runkel L. E."
+  ],
+  "year": "1914",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Elson W. H., Runkel L. E. Elson – Runkel Primer / William Elson, Lura Runkel. – New York: Scott, Foresman and Co. – Chicago, 1914. – 128 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-598d39c9e3dd1f58ce6e/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1v-HdAc21c8mwYoBDE6aDJazsSFmunzY-/view",
+  "scanPreview": "additions/book-drive-598d39c9e3dd1f58ce6e/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Elson – Runkel Primer",
+    "ru": "Скан издания «Elson – Runkel Primer»"
+  }
+}

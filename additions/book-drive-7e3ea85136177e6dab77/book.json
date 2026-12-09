@@ -1,0 +1,32 @@
+{
+  "id": "book-drive-7e3ea85136177e6dab77",
+  "title": "Букварь для вотских детей",
+  "authors": [],
+  "year": "1892",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    },
+    {
+      "ru": "Удмуртский",
+      "en": "Udmurt"
+    }
+  ],
+  "place": "Казань",
+  "publisher": "Изд. Православного миссионерского общества",
+  "bibliography": "Букварь для вотских детей. – Казань: Изд. Православного миссионерского общества, 1892. – 34 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-7e3ea85136177e6dab77/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1YRxAmnT76J2pvfM6vHe1HFYZ3N6EPmQJ/view",
+  "scanPreview": "additions/book-drive-7e3ea85136177e6dab77/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь для вотских детей",
+    "ru": "Скан издания «Букварь для вотских детей»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-0f65ef16867a487c3821",
+  "title": "Das Buch für Anfänger im Lesen und Denken",
+  "authors": [
+    "Wolke C. H."
+  ],
+  "year": "1785",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Wolke C. H. Das Buch für Anfänger im Lesen und Denken / Von C. H. Wolke. - St. Petersburg: aus der Breitkopfschen Buchdruck, 1785. – XXVI, 294 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-0f65ef16867a487c3821/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1LEqxf_dof9yVwcrUT8DpEfyYu9F3ThaM/view",
+  "scanPreview": "additions/book-drive-0f65ef16867a487c3821/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Das Buch für Anfänger im Lesen und Denken",
+    "ru": "Скан издания «Das Buch für Anfänger im Lesen und Denken»"
+  }
+}

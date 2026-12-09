@@ -1,0 +1,32 @@
+{
+  "id": "book-drive-73ebe3a3b3340e72647f",
+  "title": "The Golden Word book",
+  "authors": [
+    "Hershey S.",
+    "Hodges G.",
+    "Stevens E. L."
+  ],
+  "year": "1913",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "New York",
+  "publisher": "The Macmillan Company",
+  "bibliography": "Hershey S., Hodges G., Stevens E. L. The Golden Word book: A school reader / Sneath Hershey, Georg Hodges, Edward Lawrence Stevens. – New York: The Macmillan Company, 1913. – 338 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-73ebe3a3b3340e72647f/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1xKUWTAWlNMZdG9DRbvfhuXqO0Zv-F9Zi/view",
+  "scanPreview": "additions/book-drive-73ebe3a3b3340e72647f/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The Golden Word book",
+    "ru": "Скан издания «The Golden Word book»"
+  }
+}

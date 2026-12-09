@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-6ac673c4c698bfbc3bf0",
+  "title": "Светлый путь",
+  "authors": [
+    "Поляков В. Г."
+  ],
+  "year": "1918",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Поляков В. Г. Светлый путь: Букварь для обучения детей письму и чтению по новой орфографии. Со многими картинками для наглядных образовательных бесед и развития устной речи / В. Г. Поляков. – Москва; Петроград: т-во «В. В. Думнов, насл. бр. Салаевых», 1918. – 64 с. : ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-6ac673c4c698bfbc3bf0/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1vmsf__qvwMcpO0sHWI-QGbSk6a_YW-GA/view",
+  "scanPreview": "additions/book-drive-6ac673c4c698bfbc3bf0/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Светлый путь",
+    "ru": "Скан издания «Светлый путь»"
+  }
+}

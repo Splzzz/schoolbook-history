@@ -1,0 +1,32 @@
+{
+  "id": "book-drive-243b3c3cd1c5ba112042",
+  "title": "Греко-российская азбука",
+  "authors": [],
+  "year": "1820",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    },
+    {
+      "ru": "Греческий",
+      "en": "Greek"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Тип. С. Селивановского",
+  "bibliography": "Греко-российская азбука, изданная иждивением гг. братьев Зосим в пользу Московской практической-коммерческой академии юношества. – Изд. 2-е с прибавлением. – Москва: Тип. С. Селивановского, 1820. – 146, [2] с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-243b3c3cd1c5ba112042/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1IPAiEzoWYxuM3R_6RzlMyHLiwG1ecRh2/preview",
+  "scanPreview": "additions/book-drive-243b3c3cd1c5ba112042/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Греко-российская азбука",
+    "ru": "Скан издания «Греко-российская азбука»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-8e8c6d7bf63ded8d25a1",
+  "title": "The picturesque primer",
+  "authors": [
+    "Fletcher W."
+  ],
+  "year": "1837",
+  "country": {
+    "ru": "Великобритания",
+    "en": "Great Britain"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "London",
+  "publisher": "John Harris",
+  "bibliography": "Fletcher W. The picturesque primer or, useful matter made pleasing pastime for leisure hours / W. Fletcher. – London: John Harris, 1837. – 168 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-8e8c6d7bf63ded8d25a1/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1IjtG7WMryNWKenX8wQHMPECU-NMkMr6W/view",
+  "scanPreview": "additions/book-drive-8e8c6d7bf63ded8d25a1/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The picturesque primer",
+    "ru": "Скан издания «The picturesque primer»"
+  }
+}

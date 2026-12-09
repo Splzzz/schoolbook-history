@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-56542788752de8295b57",
+  "title": "Атлас для обучения русскому языку",
+  "authors": [
+    "Тростников М. А."
+  ],
+  "year": "1910",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Юрьев",
+  "publisher": "тип. Эд. Бергмана",
+  "bibliography": "Тростников М.А. Атлас для обучения русскому языку, чтению, письму и грамматике по картинам Шрейбера/ М.А. Тростников. – Изд-е 4-е. – Юрьев: тип. Эд. Бергмана, 1910. – 48 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-56542788752de8295b57/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1bCrPp34dXibqrrSMpdyzx1cNutieOjKE/view",
+  "scanPreview": "additions/book-drive-56542788752de8295b57/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Атлас для обучения русскому языку",
+    "ru": "Скан издания «Атлас для обучения русскому языку»"
+  }
+}

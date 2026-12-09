@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-16cbb9b0ec33ddc4e006",
+  "title": "The American first-class book",
+  "authors": [
+    "Pierpont J."
+  ],
+  "year": "1823",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "Boston",
+  "publisher": "William B. Fowle",
+  "bibliography": "Pierpont J. The American first-class book or, exercises in reading and recitation selected principally from modern authors of Great Britain and America and design for the use or the highest class in public and private schools / John Pierpont. – Boston: William B. Fowle, 1823. – 480 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-16cbb9b0ec33ddc4e006/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1BJNOppi9rPTNv-8X9bW2fXWYgHM4aWEV/view",
+  "scanPreview": "additions/book-drive-16cbb9b0ec33ddc4e006/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The American first-class book",
+    "ru": "Скан издания «The American first-class book»"
+  }
+}

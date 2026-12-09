@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-2cd921f2559609eee022",
+  "title": "Daheim. Lesebuch der Volksschulen",
+  "authors": [],
+  "year": "1926",
+  "country": {
+    "ru": "Австрия",
+    "en": "Austria"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Daheim. Lesebuch der Volksschulen in den Bundesländern Österreichs: Unterstuse. 2. Teil / Hrsg.: Hans Bartl, Leopold Hiesberger, Milla Ohnhäuser. – Wien: Hölder – Pichler – Tempsky, 1926. – 118 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-2cd921f2559609eee022/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1YpAluuOUZtvxVxhxogrjR1AaY7k2mCFY/preview",
+  "scanPreview": "additions/book-drive-2cd921f2559609eee022/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Daheim. Lesebuch der Volksschulen",
+    "ru": "Скан издания «Daheim. Lesebuch der Volksschulen»"
+  }
+}

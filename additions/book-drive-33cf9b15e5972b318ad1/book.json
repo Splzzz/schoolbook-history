@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-33cf9b15e5972b318ad1",
+  "title": "Начальная книга",
+  "authors": [
+    "Бухарев И."
+  ],
+  "year": "1880",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Издание книжного магазина наследников Бр. Салаевых",
+  "bibliography": "Бухарев И. Начальная книга по обучению Закону Божию в сельских и начальных городских школах / И. Бухарев. – Москва: Издание книжного магазина наследников Бр. Салаевых, 1880. – 280, XXIV с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-33cf9b15e5972b318ad1/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1DOrONnW0n0MJxCogVKI3f_yEOHnJb3ql/preview",
+  "scanPreview": "additions/book-drive-33cf9b15e5972b318ad1/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Начальная книга",
+    "ru": "Скан издания «Начальная книга»"
+  }
+}

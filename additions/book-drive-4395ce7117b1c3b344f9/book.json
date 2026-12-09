@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-4395ce7117b1c3b344f9",
+  "title": "The United States School Primer",
+  "authors": [],
+  "year": "1844",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "New York",
+  "publisher": "George F. Cooledge & Brother",
+  "bibliography": "The United States School Primer. – New York: George F. Cooledge & Brother, 1844. – 48 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-4395ce7117b1c3b344f9/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1_KRa1KCfvWeB7kJ07RNzTSJHX9FRMeBX/view",
+  "scanPreview": "additions/book-drive-4395ce7117b1c3b344f9/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The United States School Primer",
+    "ru": "Скан издания «The United States School Primer»"
+  }
+}

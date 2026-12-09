@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-6fd82ef02db485a5cd05",
+  "title": "Азбука чтения",
+  "authors": [
+    "Жирков И. Ф."
+  ],
+  "year": "1882",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Рус. тип.",
+  "bibliography": "Жирков И. Ф. Азбука чтения, содержащая в себе ряд упражнений для последовательного преодоления механических трудностей чтения / сост. для сел. шк. учитель И. Ф. Жирков. – Москва: Рус. тип., 1882. – VI, 18 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-6fd82ef02db485a5cd05/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1nO3lVePB757PdHwVQYHiRiNFxNf0PcKb/view",
+  "scanPreview": "additions/book-drive-6fd82ef02db485a5cd05/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Азбука чтения",
+    "ru": "Скан издания «Азбука чтения»"
+  }
+}

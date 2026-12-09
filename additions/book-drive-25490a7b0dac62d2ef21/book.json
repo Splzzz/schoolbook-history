@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-25490a7b0dac62d2ef21",
+  "title": "Mein Lesebüchlein. Zweites Heft",
+  "authors": [
+    "Witzing H."
+  ],
+  "year": "1930",
+  "country": {
+    "ru": "Швейцария",
+    "en": "Switzerland"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Zürich",
+  "publisher": "A. Schilling",
+  "bibliography": "Witzing H. Mein Lesebüchlein. Zweites Heft / Bearbeitet von einem Kollegium schweizerischer lehrer von Dr. H. Witzing. – Zürich: A. Schilling, 1930. – 134 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-25490a7b0dac62d2ef21/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1TfhTMgBblAxCz8Cd2sfm5jBE285awgwU/view",
+  "scanPreview": "additions/book-drive-25490a7b0dac62d2ef21/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Mein Lesebüchlein. Zweites Heft",
+    "ru": "Скан издания «Mein Lesebüchlein. Zweites Heft»"
+  }
+}

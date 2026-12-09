@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-08026d111ce497a5217f",
+  "title": "Drugo Berilo za slovenske šole",
+  "authors": [],
+  "year": "1865",
+  "country": {
+    "ru": "Австрия",
+    "en": "Austria"
+  },
+  "languages": [
+    {
+      "ru": "Словенский",
+      "en": "Slovenian"
+    }
+  ],
+  "place": "Na Dunaju",
+  "publisher": "V ces. kralj. Založbi šolskih bukev",
+  "bibliography": "Drugo Berilo za slovenske šole v c. k. avstrijanskih deželah (S pesemsko priloge.). – Na Dunaju: V ces. kralj. Založbi šolskih bukev, 1865. – 305 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-08026d111ce497a5217f/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1_wn8-782MfIvxgZLW9YNX9ZKY_NrHLNW/view",
+  "scanPreview": "additions/book-drive-08026d111ce497a5217f/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Drugo Berilo za slovenske šole",
+    "ru": "Скан издания «Drugo Berilo za slovenske šole»"
+  }
+}

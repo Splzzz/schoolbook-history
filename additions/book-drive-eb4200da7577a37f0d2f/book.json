@@ -1,0 +1,31 @@
+{
+  "id": "book-drive-eb4200da7577a37f0d2f",
+  "title": "Slabikář",
+  "authors": [
+    "Adolf Frumar",
+    "Jan Jursa"
+  ],
+  "year": "1928",
+  "country": {
+    "ru": "Чехия",
+    "en": "Czechia"
+  },
+  "languages": [
+    {
+      "ru": "Чешский",
+      "en": "Czech"
+    }
+  ],
+  "place": "Praha",
+  "publisher": "Státní Nakl.",
+  "bibliography": "Slabikář / Složili Adolf Frumar, Jan Jursa. Vydany B. – Praha: Státní Nakl., 1928. – 128 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-eb4200da7577a37f0d2f/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1eeNrDsMHA3yqINtpHYwQUELE3ALcQmWR/view",
+  "scanPreview": "additions/book-drive-eb4200da7577a37f0d2f/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Slabikář",
+    "ru": "Скан издания «Slabikář»"
+  }
+}

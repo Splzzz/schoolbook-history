@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-f7472b0311f7489291d6",
+  "title": "The New England primer",
+  "authors": [],
+  "year": "",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "The New England primer improved an easy and pleasant guide to the art of reading to which is added the assembly`s shorter catechism. – Pittsburgh: United Presbyterian board of publication, 18[-?]. – 40 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-f7472b0311f7489291d6/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1qwxXWTd5w289b4FBuvdnMJElSbCvQ0eJ/view",
+  "scanPreview": "additions/book-drive-f7472b0311f7489291d6/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The New England primer",
+    "ru": "Скан издания «The New England primer»"
+  }
+}

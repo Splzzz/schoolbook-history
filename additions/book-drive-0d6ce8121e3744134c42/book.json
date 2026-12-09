@@ -1,0 +1,31 @@
+{
+  "id": "book-drive-0d6ce8121e3744134c42",
+  "title": "Samçi dәs",
+  "authors": [
+    "Ҫejrani Ţ.",
+    "Çejrani M."
+  ],
+  "year": "1934",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Удинский",
+      "en": "Udi"
+    }
+  ],
+  "place": "Suxum",
+  "publisher": "Abgizen ţәrbi",
+  "bibliography": "Ҫejrani Ţ., Çejrani M. Samçi dәs / Ҫejrani Ţodor, Çejrani Mixaki ķөmәgen. – Suxum: Abgizen ţәrbi, 1934. – 80 с.: ил. (Первый урок. На удинском яз. Два диалекта).",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-0d6ce8121e3744134c42/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1SRY33s88v5eV8fc7wZSu7dWPOYMG1rxq/view",
+  "scanPreview": "additions/book-drive-0d6ce8121e3744134c42/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Samçi dәs",
+    "ru": "Скан издания «Samçi dәs»"
+  }
+}

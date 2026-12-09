@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-5e6ad00e3837a4132686",
+  "title": "Букварь солдатский",
+  "authors": [],
+  "year": "1867",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Досуг и дело",
+  "bibliography": "Букварь солдатский. Вып. 1. – Санкт-Петербург: Досуг и дело,1867. – 42 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-5e6ad00e3837a4132686/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/14yOsaasf3KcYs_qKOEu7w7EEDVFtrgJ_/view",
+  "scanPreview": "additions/book-drive-5e6ad00e3837a4132686/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь солдатский",
+    "ru": "Скан издания «Букварь солдатский»"
+  }
+}

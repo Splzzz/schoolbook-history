@@ -1,0 +1,31 @@
+{
+  "id": "book-drive-ed6acac8bb61b92eaa59",
+  "title": "Fibel für Hilfsschulen (fragment)",
+  "authors": [
+    "Zausch W.",
+    "Fuchs A."
+  ],
+  "year": "1925",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Breslau",
+  "publisher": "F. Hirt",
+  "bibliography": "Zausch W., Fuchs A. Fibel für Hilfsschulen / W. Zausch, A. Fuchs. – Breslau: F. Hirt, 1925. – 109 s. (fragment)",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-ed6acac8bb61b92eaa59/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1ZCorLR5X9aJNG0P0-CCljkH8dFHI0Y1C/view",
+  "scanPreview": "additions/book-drive-ed6acac8bb61b92eaa59/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Fibel für Hilfsschulen (fragment)",
+    "ru": "Скан издания «Fibel für Hilfsschulen (fragment)»"
+  }
+}

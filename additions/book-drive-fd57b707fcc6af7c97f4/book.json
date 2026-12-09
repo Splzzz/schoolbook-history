@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-fd57b707fcc6af7c97f4",
+  "title": "Азбучка для детей с картинами",
+  "authors": [],
+  "year": "1884",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Издание книгопродавца С. И. Леухина",
+  "bibliography": "Азбучка для детей. С картинами. – Москва: издание книгопродавца С. И. Леухина, 1884.",
+  "keywords": [],
+  "pdf": "",
+  "cloudUrl": "https://drive.google.com/file/d/1v78K5EhxtZy435jRlRoruWu13WGoynHk/view",
+  "cover": "additions/book-drive-fd57b707fcc6af7c97f4/copy.jpg",
+  "scanPreview": "additions/book-drive-fd57b707fcc6af7c97f4/copy.jpg",
+  "coverAlt": {
+    "ru": "Изображение издания «Азбучка для детей с картинами»",
+    "en": "Image from Азбучка для детей с картинами"
+  }
+}

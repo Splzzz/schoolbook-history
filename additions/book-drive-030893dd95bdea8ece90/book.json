@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-030893dd95bdea8ece90",
+  "title": "Читай, брат!",
+  "authors": [
+    "Бухарин С. П."
+  ],
+  "year": "1889",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Ковно",
+  "publisher": "Ковненск. губ. тип.",
+  "bibliography": "Бухарин С. П. «Читай, брат!» : Сб. ст. для чтения солдатам в шк. и командах: В 2 ч. / Сост. 110 Пехот. Камск. полка поручиком Бухариным. – 1-е изд. – Ковно: Ковненск. губ. тип., 1889. – 208, 149; 24 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-030893dd95bdea8ece90/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1BGJ9WZ5wfMSTe6YtDFtx1x10svbhSHVf/preview",
+  "scanPreview": "additions/book-drive-030893dd95bdea8ece90/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Читай, брат!",
+    "ru": "Скан издания «Читай, брат!»"
+  }
+}

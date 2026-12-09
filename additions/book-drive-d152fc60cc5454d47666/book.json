@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-d152fc60cc5454d47666",
+  "title": "Slovenski Abecednik za pervi razred ljudskih šol",
+  "authors": [
+    "Praprotnik A."
+  ],
+  "year": "1869",
+  "country": {
+    "ru": "Австрия",
+    "en": "Austria"
+  },
+  "languages": [
+    {
+      "ru": "Словенский",
+      "en": "Slovenian"
+    }
+  ],
+  "place": "Na Dunaju",
+  "publisher": "V c. kr. založbi šolskih knjig",
+  "bibliography": "Praprotnik A. Slovenski Abecednik za pervi razred ljudskih šol / Andrej Praprotnik. – Na Dunaju: V c. kr. založbi šolskih knjig, 1869. – 96 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-d152fc60cc5454d47666/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/12KxMcS3hMEqEOc30Rh39mapKwBJhUDgi/view",
+  "scanPreview": "additions/book-drive-d152fc60cc5454d47666/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Slovenski Abecednik za pervi razred ljudskih šol",
+    "ru": "Скан издания «Slovenski Abecednik za pervi razred ljudskih šol»"
+  }
+}

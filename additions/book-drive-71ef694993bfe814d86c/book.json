@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-71ef694993bfe814d86c",
+  "title": "Рiдна школа",
+  "authors": [
+    "Черкасенко С."
+  ],
+  "year": "1919",
+  "country": {
+    "ru": "Украина",
+    "en": "Ukraine"
+  },
+  "languages": [
+    {
+      "ru": "Украинский",
+      "en": "Ukrainian"
+    }
+  ],
+  "place": "Киiв, Львiв, Вiдень",
+  "publisher": "т-во «Дзвiн», видавництво «Українська школа»",
+  "bibliography": "Черкасенко С. Рiдна школа. Читанка третя / Спиридон Черкасенко. Пiд редакцiэю С. Русовоi, Ю. Сiрого, Я. Чепiги I С. Черкасенка. – Киiв, Львiв, Вiдень: т-во «Дзвiн», видавництво «Українська школа», 1919. – 304 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-71ef694993bfe814d86c/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1VUqZl5GyHg9xlJjWZAAYf8M3FPlho16u/view",
+  "scanPreview": "additions/book-drive-71ef694993bfe814d86c/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Рiдна школа",
+    "ru": "Скан издания «Рiдна школа»"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-30a13da2f3996ab1e070",
+  "title": "Букварь языка славенскаго",
+  "authors": [],
+  "year": "1766",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Львов",
+  "publisher": "Тип. Ставропигийского братства",
+  "bibliography": "Букварь языка славенскаго чтения и писания учащими, в полезное руковождение. – Львов: Тип. Ставропигийского братства, 1766. – 40 л.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-30a13da2f3996ab1e070/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1hCAWrZiDdtvbGcHT9FZSEC8eougJij6x/preview",
+  "scanPreview": "additions/book-drive-30a13da2f3996ab1e070/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь языка славенскаго",
+    "ru": "Скан издания «Букварь языка славенскаго»"
+  }
+}

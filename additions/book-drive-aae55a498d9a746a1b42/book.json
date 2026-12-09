@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-aae55a498d9a746a1b42",
+  "title": "Словечко",
+  "authors": [
+    "Мироносицкий П. П."
+  ],
+  "year": "1922",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Иркутск",
+  "publisher": "Госиздат",
+  "bibliography": "Мироносицкий П. П. Словечко: книжка для обучения грамоте с методическими указаниями для учителя / Сост. П. П. Мироносицкий. – Иркутск: Госиздат, 1922. – 64 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-aae55a498d9a746a1b42/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/15qkl5pFYZ4UKirXynd3RaI6Yye9Kkhn5/view",
+  "scanPreview": "additions/book-drive-aae55a498d9a746a1b42/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Словечко",
+    "ru": "Скан издания «Словечко»"
+  }
+}

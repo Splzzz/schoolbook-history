@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-0c0d13e04f11e3c873e5",
+  "title": "Книга для начального обучения",
+  "authors": [
+    "Бухарев И. Н."
+  ],
+  "year": "1905",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "книжный магазин В. В. Думнова",
+  "bibliography": "Бухарев И. Н. Книга для начального обучения закону божию дома и в начальных училищах: сост. протоиерей И. Бухарев. – 9-е изд. – Москва: книжный магазин В. В. Думнова, 1905. – 276 с. : ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-0c0d13e04f11e3c873e5/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1chksEZcWacQu31ZuV8x_M_bupmEbt21j/view",
+  "scanPreview": "additions/book-drive-0c0d13e04f11e3c873e5/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Книга для начального обучения",
+    "ru": "Скан издания «Книга для начального обучения»"
+  }
+}

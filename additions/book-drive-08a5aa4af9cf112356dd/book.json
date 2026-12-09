@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-08a5aa4af9cf112356dd",
+  "title": "Русская азбука. Часть 2",
+  "authors": [
+    "Данненберг А. Р."
+  ],
+  "year": "1907",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Типогр. т-ва И. Д. Сытина",
+  "bibliography": "Данненберг А. Р. Русская азбука или первоначальный учебник грамоты и правописания. Ч. 1, II / сост. А. Р. Данненберг. – Москва: Типогр. т-ва И. Д. Сытина, 1907. – Ч. II. – 80 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-08a5aa4af9cf112356dd/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1FKW2d2aL30qgCxUh7ll44W1z2UqK0vNG/view",
+  "scanPreview": "additions/book-drive-08a5aa4af9cf112356dd/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Русская азбука. Часть 2",
+    "ru": "Скан издания «Русская азбука. Часть 2»"
+  }
+}

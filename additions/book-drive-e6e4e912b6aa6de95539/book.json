@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-e6e4e912b6aa6de95539",
+  "title": "The Dixie Primer",
+  "authors": [
+    "Moore M. B."
+  ],
+  "year": "1862",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Moore M. B. The Dixie Primer, for the Little Folks. – Raleigh, 1862. – 28 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-e6e4e912b6aa6de95539/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1n2Pp0D14lE-uySuTwLAlaCVFmtXnL6cI/view",
+  "scanPreview": "additions/book-drive-e6e4e912b6aa6de95539/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The Dixie Primer",
+    "ru": "Скан издания «The Dixie Primer»"
+  }
+}

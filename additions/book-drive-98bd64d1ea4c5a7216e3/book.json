@@ -1,0 +1,32 @@
+{
+  "id": "book-drive-98bd64d1ea4c5a7216e3",
+  "title": "The rational method in reading",
+  "authors": [
+    "Ward E. G.",
+    "Ward M. A.",
+    "Barnum D. M."
+  ],
+  "year": "1907",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "New York",
+  "publisher": "published by Silver, Burdett and company New York, Boston, Chicago",
+  "bibliography": "Ward E. G., Ward M. A., Barnum D. M. The rational method in reading / Edward G. Ward, Mary A. Ward, Madalene D. Barnum. – New York: published by Silver, Burdett and company New York, Boston, Chicago, 1907. – 128p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-98bd64d1ea4c5a7216e3/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1aBSEqfF2gZbnhpYwrkmw9cN-FXCGlVyF/view",
+  "scanPreview": "additions/book-drive-98bd64d1ea4c5a7216e3/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The rational method in reading",
+    "ru": "Скан издания «The rational method in reading»"
+  }
+}

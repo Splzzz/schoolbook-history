@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-92aa3575f40649add921",
+  "title": "Русская азбука",
+  "authors": [
+    "Греч Н. И."
+  ],
+  "year": "1846",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "типография В. Гаспера",
+  "bibliography": "Греч Н. И. Русская азбука – Санкт-Петербург: типография В. Гаспера, 1846. – 94 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-92aa3575f40649add921/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1inzK6co4-DxHuV7LYvztA6-h_P09oZvl/preview",
+  "scanPreview": "additions/book-drive-92aa3575f40649add921/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Русская азбука",
+    "ru": "Скан издания «Русская азбука»"
+  }
+}

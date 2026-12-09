@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-c4f6b3614b02a53b1884",
+  "title": "Русские прописи",
+  "authors": [
+    "Гербач В. С."
+  ],
+  "year": "1887",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Д.Д. Полубояринов",
+  "bibliography": "Гербач В.С. Русския прописи, составленныя согласно указаниям Училищнаго при Святейшем синоде совета / В.С. Гербач. – Санкт-Петербург: Д.Д. Полубояринов, 1887. – 16 с. с ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-c4f6b3614b02a53b1884/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1WhBeCTc9AZaCUsNx8LKO45f68utL3ngp/view",
+  "scanPreview": "additions/book-drive-c4f6b3614b02a53b1884/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Русские прописи",
+    "ru": "Скан издания «Русские прописи»"
+  }
+}

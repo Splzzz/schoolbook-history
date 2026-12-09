@@ -1,0 +1,32 @@
+{
+  "id": "book-drive-827d274aa5720687f79c",
+  "title": "Großes Lesebuch für slovenisch-deutsche Schulen",
+  "authors": [],
+  "year": "1858",
+  "country": {
+    "ru": "Австрия",
+    "en": "Austria"
+  },
+  "languages": [
+    {
+      "ru": "Словенский",
+      "en": "Slovenian"
+    },
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Wien",
+  "publisher": "Jm k. k. Verlage Schulbücher",
+  "bibliography": "Großes Lesebuch für slovenisch-deutsche Schulen / gedrucktbei Leopold Grund. – Wien: Jm k. k. Verlage Schulbücher, 1858. – 446 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-827d274aa5720687f79c/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1Ojvkrc5nRF7VucTWzdgSkuQuizssf25J/preview",
+  "scanPreview": "additions/book-drive-827d274aa5720687f79c/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Großes Lesebuch für slovenisch-deutsche Schulen",
+    "ru": "Скан издания «Großes Lesebuch für slovenisch-deutsche Schulen»"
+  }
+}

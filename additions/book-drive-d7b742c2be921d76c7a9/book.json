@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-d7b742c2be921d76c7a9",
+  "title": "Искра Божия",
+  "authors": [
+    "Кондратьев И. К."
+  ],
+  "year": "1887",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "П. П. Щеглов",
+  "bibliography": "Кондратьев И. К. Искра Божия: кн. для нач. чтения в 6-ти отд. с олеогр. рис. / И. К. Кондратьев. – Москва: П. П. Щеглов, 1887. – 224 с., 8 л. цв. ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-d7b742c2be921d76c7a9/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1E0-0r1c5GdmInOyS8x8aGqIJy7QfbcJ4/view",
+  "scanPreview": "additions/book-drive-d7b742c2be921d76c7a9/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Искра Божия",
+    "ru": "Скан издания «Искра Божия»"
+  }
+}

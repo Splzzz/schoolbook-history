@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-93ced9ddf8d03a63e8e7",
+  "title": "Stories grandmother told",
+  "authors": [
+    "Oswell K. F."
+  ],
+  "year": "1912",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "New York",
+  "publisher": "The Macmillan Company",
+  "bibliography": "Oswell K. F. Stories grandmother told / Kate Forrest Oswell. – New York: The Macmillan Company, 1912. – 246 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-93ced9ddf8d03a63e8e7/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1XLt4s4UBNQGbSFAx7bb1ZmK984jLaaEb/view",
+  "scanPreview": "additions/book-drive-93ced9ddf8d03a63e8e7/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Stories grandmother told",
+    "ru": "Скан издания «Stories grandmother told»"
+  }
+}

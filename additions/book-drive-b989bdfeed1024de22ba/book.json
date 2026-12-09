@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-b989bdfeed1024de22ba",
+  "title": "Школка грамоты",
+  "authors": [
+    "Александрович М. С."
+  ],
+  "year": "1905",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Тип. т-ва И. Д. Сытина",
+  "bibliography": "Александрович М. С. Школка грамоты. Начатки родного языка, Христова учения и счета для крестьянских ребят: с рис. / сост. М. Александрович. – Москва: Тип. т-ва И. Д. Сытина, 1905. – 46 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-b989bdfeed1024de22ba/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1iZny6DxIKCu-imv6S2TPVZZt6xy41bMd/view",
+  "scanPreview": "additions/book-drive-b989bdfeed1024de22ba/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Школка грамоты",
+    "ru": "Скан издания «Школка грамоты»"
+  }
+}

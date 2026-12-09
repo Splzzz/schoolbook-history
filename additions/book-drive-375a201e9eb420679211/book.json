@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-375a201e9eb420679211",
+  "title": "Азбука в картинках (фрагмент)",
+  "authors": [
+    "Тулупов Н. В."
+  ],
+  "year": "1903",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "И. Д. Сытин",
+  "bibliography": "Тулупов Н. В. Азбука в картинках: для домаш. обучения. Чтение, письмо, картинки для бесед / сост. Н. В. Тулупов. – Изд. 2-е. – Москва: И. Д. Сытин, 1903. – 52 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-375a201e9eb420679211/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1pPdk38INtwn547xydFNgc7JoLU_02vyh/view",
+  "scanPreview": "additions/book-drive-375a201e9eb420679211/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Азбука в картинках (фрагмент)",
+    "ru": "Скан издания «Азбука в картинках (фрагмент)»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-87620c24bf9d778fce55",
+  "title": "Vollständiges Lehrbuch der deutschen Sprache sammt Rechtschreib-Lehre",
+  "authors": [
+    "Zeheter M."
+  ],
+  "year": "1837",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Augsburg",
+  "publisher": "verlag der Karl Kollmann'schen Buchhandlung",
+  "bibliography": "Zeheter M.Vollständiges Lehrbuch der deutschen Sprache sammt Rechtschreib-Lehre: Zunächst zum Gebrauche für deutsche Schulen, Schulpräparanden, Schullehrer-Seminaristen und zum Selbstunterrichte / MatthäusZeheter. – Augsburg: verlag der Karl Kollmann'schen Buchhandlung, 1837. – VIII, 222 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-87620c24bf9d778fce55/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1jVWX4QuqKgU74FPYFZXeL36aDBkvp_1k/view",
+  "scanPreview": "additions/book-drive-87620c24bf9d778fce55/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Vollständiges Lehrbuch der deutschen Sprache sammt Rechtschreib-Lehre",
+    "ru": "Скан издания «Vollständiges Lehrbuch der deutschen Sprache sammt Rechtschreib-Lehre»"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "book-drive-245fd45f0ebfbcaea70c",
+  "title": "Новый путь",
+  "authors": [
+    "Л. Бельды",
+    "И. Ходжер",
+    "К. Ходжер",
+    "Б. Киле",
+    "Н. Киле",
+    "А. Оненка",
+    "М. Самар",
+    "М. Удинкан"
+  ],
+  "year": "1932",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Нанайский",
+      "en": "Nanai"
+    },
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Ленинград",
+  "publisher": "Учпедгиз",
+  "bibliography": "Новый путь. Начальная нанайская учебная книга (Sikun Pocto) / Л. Бельды, И. Ходжер, К. Ходжер, Б. Киле, Н. Киле, А. Оненка, М. Самар, М. Удинкан. Под рук. В.А. Аврорина. – Ленинград: Учпедгиз, 1932. – 72 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-245fd45f0ebfbcaea70c/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1TXrCR8YEuZc9xvxVM_4-h6-3adNSoexY/view",
+  "scanPreview": "additions/book-drive-245fd45f0ebfbcaea70c/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Новый путь",
+    "ru": "Скан издания «Новый путь»"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "book-drive-bf6f8937c52636aa7880",
+  "title": "Наше родное",
+  "authors": [
+    "Баранов А. Г."
+  ],
+  "year": "1900",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    },
+    {
+      "ru": "Церковнославянский",
+      "en": "Church Slavonic"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Баранов А. Г. Наше родное. Русский и церковно-славянский букварь и сборник статей для упражнений в русском и церковно-славянском чтении, с образцами для письма и материалом для самостоятельных письменных упражнений: первый год обучения в сел. нар. шк. с трехлет. курсом / А. Г. Баранов. – Изд. 44-е. – Санкт-Петербург Д. Д. Полубояринов, 1900. – 96 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-bf6f8937c52636aa7880/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/15nH8LrqKCuTaGyXN4pzF2zzDUQ8QSl8x/view",
+  "scanPreview": "additions/book-drive-bf6f8937c52636aa7880/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Наше родное",
+    "ru": "Скан издания «Наше родное»"
+  }
+}

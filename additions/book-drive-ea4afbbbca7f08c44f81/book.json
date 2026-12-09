@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-ea4afbbbca7f08c44f81",
+  "title": "Lesebuch für Preussische Schulen",
+  "authors": [],
+  "year": "1833",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Potsdam",
+  "publisher": "F. Riegel",
+  "bibliography": "Lesebuch für Preussische Schulen: Für Kinder von 6 bis 9 Jahren / herausgegeben von der Lehrern der Höhere Bürgerschule in Potsdam. – Potsdam: F. Riegel, 1833. – 559 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-ea4afbbbca7f08c44f81/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1Zp7jrHT3tgwD2fdrLfTSJ-l4sm5_zGwH/view",
+  "scanPreview": "additions/book-drive-ea4afbbbca7f08c44f81/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Lesebuch für Preussische Schulen",
+    "ru": "Скан издания «Lesebuch für Preussische Schulen»"
+  }
+}

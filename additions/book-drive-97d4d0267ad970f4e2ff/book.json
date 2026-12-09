@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-97d4d0267ad970f4e2ff",
+  "title": "Školákova první knížka",
+  "authors": [
+    "Dostál J."
+  ],
+  "year": "[1937]",
+  "country": {
+    "ru": "Чехия",
+    "en": "Czechia"
+  },
+  "languages": [
+    {
+      "ru": "Чешский",
+      "en": "Czech"
+    }
+  ],
+  "place": "Praha",
+  "publisher": "Hokr",
+  "bibliography": "Dostál J. Školákova první knížka / Jaroslav Dostál. – Praha: Hokr, [1937]. – 67 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-97d4d0267ad970f4e2ff/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1L69pZlRUcaiXd9RGltM_zkMWzRkvV8hE/view",
+  "scanPreview": "additions/book-drive-97d4d0267ad970f4e2ff/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Školákova první knížka",
+    "ru": "Скан издания «Školákova první knížka»"
+  }
+}

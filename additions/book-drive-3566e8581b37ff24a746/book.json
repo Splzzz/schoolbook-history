@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-3566e8581b37ff24a746",
+  "title": "Российский букварь",
+  "authors": [
+    "Ф. И. Янкович де Мириево"
+  ],
+  "year": "1782",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "СПб.",
+  "publisher": "Тип. Акад. наук",
+  "bibliography": "Янкович де Мириево Ф. И. Российский букварь для обучения юношества чтению, изданный при учреждении народных училищ в Российской империи: По высочайшему повелению царствующей имп. Екатерины Вторыя. – СПб.: Тип. Акад. наук, 1782. – 36 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-3566e8581b37ff24a746/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1E6bN3WtYnTrzBMuoSJvU4pxVtTURwXz6/view",
+  "scanPreview": "additions/book-drive-3566e8581b37ff24a746/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Российский букварь",
+    "ru": "Скан издания «Российский букварь»"
+  }
+}

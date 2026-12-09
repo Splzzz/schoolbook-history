@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-1857432e336c1bf8cb9a",
+  "title": "Elemental (Faksimiledruck. Breslau, 1929)",
+  "authors": [
+    "Helicz P."
+  ],
+  "year": "1543",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Helicz P. Elemental-oder Lesebuchlein / Paul Heliez. – Hundsfeld, 1543. – (Faksimiledruck. Breslau: Herausgegeben von Verein Jüdisches Museum Breslau, 1929)",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-1857432e336c1bf8cb9a/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1P7bRYjZPlRGX1x-3eFqS220dGMbZEdG8/view",
+  "scanPreview": "additions/book-drive-1857432e336c1bf8cb9a/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Elemental (Faksimiledruck. Breslau, 1929)",
+    "ru": "Скан издания «Elemental (Faksimiledruck. Breslau, 1929)»"
+  }
+}

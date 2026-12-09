@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-826c0777f044f6ebb512",
+  "title": "Букварь солдатский",
+  "authors": [],
+  "year": "1869",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Досуг и дело",
+  "bibliography": "Букварь солдатский. Вып.3 – Санкт-Петербург: Досуг и дело,1869. – 66с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-826c0777f044f6ebb512/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/11CF-hGOuwsLBVGMMlZ-M9eek4BWTDQxd/view",
+  "scanPreview": "additions/book-drive-826c0777f044f6ebb512/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь солдатский",
+    "ru": "Скан издания «Букварь солдатский»"
+  }
+}

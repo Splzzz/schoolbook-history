@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-bf7ec15599918099271b",
+  "title": "Abécédaire des enfants",
+  "authors": [],
+  "year": "1878",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "Limoges",
+  "publisher": "éditeurs Eugène Ardant et Cie",
+  "bibliography": "Abécédaire des enfants illustré de lettres ornées. – Limoges: éditeurs Eugène Ardant et Cie, 1878. – 63p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-bf7ec15599918099271b/preview.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1wDvkMGEsxIwLDCp-uoX6tXq9BOkuAWzP/view",
+  "scanPreview": "additions/book-drive-bf7ec15599918099271b/preview.jpg",
+  "coverAlt": {
+    "en": "Scan of Abécédaire des enfants",
+    "ru": "Скан издания «Abécédaire des enfants»"
+  }
+}

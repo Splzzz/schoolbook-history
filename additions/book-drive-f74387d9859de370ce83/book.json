@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-f74387d9859de370ce83",
+  "title": "Nowy elementarz polski",
+  "authors": [
+    "Słowacki A."
+  ],
+  "year": "1930",
+  "country": {
+    "ru": "Польша",
+    "en": "Poland"
+  },
+  "languages": [
+    {
+      "ru": "Польский",
+      "en": "Polish"
+    }
+  ],
+  "place": "Wrocławiu, Opolu",
+  "publisher": "Nakładem księgarni Priebatscha",
+  "bibliography": "Słowacki A. Nowy elementarz polski z obrazkami / napisał dr. Antoni Słowacki. – Wyd. 1. – Wrocławiu, Opolu: Nakładem księgarni Priebatscha, 1930. – 93 S.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-f74387d9859de370ce83/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1y5utkjzrqBLjSRrgMeXmfH1TJSGYpcxy/view",
+  "scanPreview": "additions/book-drive-f74387d9859de370ce83/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Nowy elementarz polski",
+    "ru": "Скан издания «Nowy elementarz polski»"
+  }
+}

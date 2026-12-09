@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-8eb84cca8a84b89ed909",
+  "title": "Букварь взрослых",
+  "authors": [],
+  "year": "1920",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Оханск",
+  "publisher": "Отд. нар. просвещения",
+  "bibliography": "Букварь взрослых: для обучения чтению и письму без слияния звуков. – Оханск: Отд. нар. просвещения,1920. – 17 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-8eb84cca8a84b89ed909/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1OgLXRKAQSGvv6sNRvrtxLW5o7wJ5lLCb/view",
+  "scanPreview": "additions/book-drive-8eb84cca8a84b89ed909/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь взрослых",
+    "ru": "Скан издания «Букварь взрослых»"
+  }
+}

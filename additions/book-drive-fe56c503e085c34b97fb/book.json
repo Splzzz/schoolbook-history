@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-fe56c503e085c34b97fb",
+  "title": "Gebrauchsanleitung zum ersten Lesebuch für Elementarschüler",
+  "authors": [
+    "J. Th. Scherr"
+  ],
+  "year": "1833",
+  "country": {
+    "ru": "Чехия",
+    "en": "Czechia"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Zürich",
+  "publisher": "Orell, Füßli und Compagnie",
+  "bibliography": "Scherr J . Th. Gebrauchsanleitung zum ersten Lesebuch für Elementarschüler / J. Th.Scherr. – Zürich: Orell, Füßli und Compagnie, 1833. – 40 s.",
+  "keywords": [],
+  "pdf": "",
+  "cloudUrl": "https://drive.google.com/file/d/1uVIe6G9-KNEmqRuuzbx-E86H5ksnY_e_/view",
+  "cover": "additions/book-drive-fe56c503e085c34b97fb/copy.jpg",
+  "scanPreview": "additions/book-drive-fe56c503e085c34b97fb/copy.jpg",
+  "coverAlt": {
+    "ru": "Изображение издания «Gebrauchsanleitung zum ersten Lesebuch für Elementarschüler»",
+    "en": "Image from Gebrauchsanleitung zum ersten Lesebuch für Elementarschüler"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-f6ad2cd032b3a2d5f572",
+  "title": "Das erste Bildungsbuch des Kindes",
+  "authors": [
+    "Schmidt J. H. Ch."
+  ],
+  "year": "1864",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Braunschweig",
+  "publisher": "Verlag der Vosbuchhandlung von Eduard Leibrock",
+  "bibliography": "Schmidt J.H.Ch. Das erste Bildungsbuch des Kindes. Zugleich ein hülfsmittel zur Erteilung des reinen Schreibleseunterrichtes. – Braunschweig: Verlag der Vosbuchhandlung von Eduard Leibrock, 1864. – 45 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-f6ad2cd032b3a2d5f572/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1FOAPQfpQ_9QzdVoZUtyQ-BlSwdrJyW8n/view",
+  "scanPreview": "additions/book-drive-f6ad2cd032b3a2d5f572/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Das erste Bildungsbuch des Kindes",
+    "ru": "Скан издания «Das erste Bildungsbuch des Kindes»"
+  }
+}

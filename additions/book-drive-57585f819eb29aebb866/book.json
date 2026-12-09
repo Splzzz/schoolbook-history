@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-57585f819eb29aebb866",
+  "title": "Abécédaire géographique. Deuxième édition",
+  "authors": [],
+  "year": "1822",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "Paris",
+  "publisher": "Librairie d’éducation d’Alexis Eymery",
+  "bibliography": "ABECEDAIRE geographique, orné de jolies gravures, représentent les principauxpeuples de la terre, et les animaux qui appartiennnent aux differentsclimats. Deuxième edition. – Paris: A la librairie d'éducation d'Alexis Eymery, 1822. – 48 p.",
+  "keywords": [],
+  "pdf": "",
+  "cloudUrl": "https://drive.google.com/file/d/1XynYQvVF6ai1lXCiqrRbAMVHKJ5Ikb5l/view",
+  "cover": "additions/book-drive-57585f819eb29aebb866/copy.jpg",
+  "scanPreview": "additions/book-drive-57585f819eb29aebb866/copy.jpg",
+  "coverAlt": {
+    "ru": "Изображение издания «Abécédaire géographique. Deuxième édition»",
+    "en": "Image from Abécédaire géographique. Deuxième édition"
+  }
+}

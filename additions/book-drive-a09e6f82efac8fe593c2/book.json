@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-a09e6f82efac8fe593c2",
+  "title": "Букварь, или русская азбука",
+  "authors": [
+    "Дядя Трофим"
+  ],
+  "year": "1879",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "А. В. Морозов",
+  "bibliography": "Букварь, или Русская азбука с картинками / сост. дядя Трофим. – Москва: А. В. Морозов, 1879. – 36 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-a09e6f82efac8fe593c2/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/16NGXpxrhQNxnJ39lsr9OS_ZSprunL3tE/view",
+  "scanPreview": "additions/book-drive-a09e6f82efac8fe593c2/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь, или русская азбука",
+    "ru": "Скан издания «Букварь, или русская азбука»"
+  }
+}

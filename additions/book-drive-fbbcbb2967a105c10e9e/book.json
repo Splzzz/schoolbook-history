@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-fbbcbb2967a105c10e9e",
+  "title": "Букварь крестьянина",
+  "authors": [
+    "Голант Е. Я."
+  ],
+  "year": "1922",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Петербург",
+  "publisher": "Госиздат",
+  "bibliography": "Голант Е. Я. Букварь крестьянина / Е. Я. Голант. – Петербург: Госиздат, 1922. – 32 с. (Главполитпросвет. Серия ликвидации безграмотности; № 20).",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-fbbcbb2967a105c10e9e/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/13-Xlvfm8jZYnz7BsFxNz0EWOnvnwCmAE/view",
+  "scanPreview": "additions/book-drive-fbbcbb2967a105c10e9e/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь крестьянина",
+    "ru": "Скан издания «Букварь крестьянина»"
+  }
+}

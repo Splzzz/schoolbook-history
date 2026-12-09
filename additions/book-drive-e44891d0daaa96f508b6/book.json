@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-e44891d0daaa96f508b6",
+  "title": "Цветная азбука",
+  "authors": [],
+  "year": "1909",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Братство во имя царицы небесной",
+  "bibliography": "Цветная азбука: книга для обучения грамоте с подвиж. азбукой и картинами для наклейки. – Санкт-Петербург: Братство во имя царицы небесной, 1909. – 98 с.: ил., 2 с. обл.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-e44891d0daaa96f508b6/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1NQ9VUrPg7qGV7o8Uk21TPkFwROaG4M3m/preview",
+  "scanPreview": "additions/book-drive-e44891d0daaa96f508b6/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Цветная азбука",
+    "ru": "Скан издания «Цветная азбука»"
+  }
+}

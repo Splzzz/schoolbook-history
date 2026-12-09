@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-ab9de692445261458703",
+  "title": "Mein Buch",
+  "authors": [
+    "Brückl H."
+  ],
+  "year": "1925",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "München; Berlin",
+  "publisher": "Druck & Verlag von R. Oldenbourg",
+  "bibliography": "Brückl H. Mein Buch zum Anschauen Zeichnen Schreiben Lesen und Zählen / Hans Brückl. – 2 Auflage. – Münich; Berlin: Druck & Verlag von R. Oldenbourg, [1925]. – 148 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-ab9de692445261458703/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/18bPm1AAFVsFm9fR69dyiOYgo90CByvQ-/view",
+  "scanPreview": "additions/book-drive-ab9de692445261458703/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Mein Buch",
+    "ru": "Скан издания «Mein Buch»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-7289d5bffa89ae1a98d3",
+  "title": "Друг детей",
+  "authors": [
+    "Максимович П. П."
+  ],
+  "year": "1878",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "типография Императорской Академии наук",
+  "bibliography": "Максимович П.П. Друг детей, книга для первоначального чтения / Павел Петрович Максимович. – Изд. 13-е, пересмотр. и доп. – Санкт-Петербург: типография Императорской Академии наук, 1878. – 313 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-7289d5bffa89ae1a98d3/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/15aTrut6c7mHH2jclEBUT_gmnUi1k0x5u/preview",
+  "scanPreview": "additions/book-drive-7289d5bffa89ae1a98d3/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Друг детей",
+    "ru": "Скан издания «Друг детей»"
+  }
+}

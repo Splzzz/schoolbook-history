@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-8fd8cae05019a8164c58",
+  "title": "Детский день",
+  "authors": [
+    "Крупская Е. В."
+  ],
+  "year": "1874",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Варшава",
+  "publisher": "лит. Валькевича",
+  "bibliography": "Крупская Е. В. Детский день: Подарок детям, в стихах, с 12 картинками / Е. Крупская. – Варшава: лит. Валькевича, 1874. – 13 л.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-8fd8cae05019a8164c58/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1nsMSWbbY2yMjR4LzrAFGQ57u08OHd8xg/view",
+  "scanPreview": "additions/book-drive-8fd8cae05019a8164c58/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Детский день",
+    "ru": "Скан издания «Детский день»"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-061d5bfc8566195b44e7",
+  "title": "Разговоры нянюшки с детьми",
+  "authors": [],
+  "year": "1840",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "тип. Университетская типография",
+  "bibliography": "Разговоры нянюшки с детьми. – Москва: тип. Университетская типография, 1840. – 16 с., 12 л. ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-061d5bfc8566195b44e7/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1JLZDVrPjaJWmZt0ig5AOs9IEvujp0HuV/view",
+  "scanPreview": "additions/book-drive-061d5bfc8566195b44e7/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Разговоры нянюшки с детьми",
+    "ru": "Скан издания «Разговоры нянюшки с детьми»"
+  }
+}

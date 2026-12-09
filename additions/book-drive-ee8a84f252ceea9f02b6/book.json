@@ -1,0 +1,32 @@
+{
+  "id": "book-drive-ee8a84f252ceea9f02b6",
+  "title": "Slovensko-nemski Abecednik",
+  "authors": [],
+  "year": "1862",
+  "country": {
+    "ru": "Австрия",
+    "en": "Austria"
+  },
+  "languages": [
+    {
+      "ru": "Словенский",
+      "en": "Slovenian"
+    },
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Slovensko-nemski Abecednik. Slovenisch-deusche Fibel. – V Beču, 1862. – 112 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-ee8a84f252ceea9f02b6/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1fzXMomPKxOSIUX0gLfueFf39pwRD0tuI/view",
+  "scanPreview": "additions/book-drive-ee8a84f252ceea9f02b6/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Slovensko-nemski Abecednik",
+    "ru": "Скан издания «Slovensko-nemski Abecednik»"
+  }
+}

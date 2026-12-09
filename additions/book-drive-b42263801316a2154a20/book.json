@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-b42263801316a2154a20",
+  "title": "Methode amusante ou abecedaire resreati",
+  "authors": [],
+  "year": "1833",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "Avignon",
+  "publisher": "Pierre chaillot Jeune, place du Palais",
+  "bibliography": "Methode amusante ou abecedaire resreati, orne de vingt-sept jolies, propres a piquer lz curiosite des Enfants et a hater leur instruction. – Avignon: Pierre chaillot Jeune, place du Palais, 1833. – 83 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-b42263801316a2154a20/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1j7W1G4eFZ3dKWZ-Pi5gRrq8PokGEejs_/view",
+  "scanPreview": "additions/book-drive-b42263801316a2154a20/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Methode amusante ou abecedaire resreati",
+    "ru": "Скан издания «Methode amusante ou abecedaire resreati»"
+  }
+}

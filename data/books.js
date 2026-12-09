@@ -139,7 +139,7 @@ window.BOOKS = [
     "title": "A Primer for the use of the Mohawk children, to acquire the spelling and reading of their own, as well as to get acquainted with the English tongue",
     "shortTitle": "A Primer for the use of the Mohawk children",
     "authors": [
-      "Daniel Clause"
+      "Daniel Claus"
     ],
     "year": "1786",
     "country": {
@@ -162,7 +162,7 @@ window.BOOKS = [
     },
     "place": "London",
     "publisher": "printed by C. Buckton, Great Pultney-Street",
-    "bibliography": "Clause D. A Primer for the use of the Mohawk children, to acquire the spelling and reading of their own, as well as to get acquainted with the English tongue / Daniel Clause. – London: printed by C. Buckton, Great Pultney-Street, 1786. – 98 p.",
+    "bibliography": "Claus D. A Primer for the use of the Mohawk children, to acquire the spelling and reading of their own, as well as to get acquainted with the English tongue / Daniel Claus. – London: printed by C. Buckton, Great Pultney-Street, 1786. – 98 p.",
     "keywords": [
       "букварь",
       "мохокский",
@@ -264,6 +264,147 @@ window.BOOKS = [
     "cover": "assets/books/nachalnoe-bez-goda.webp",
     "scanPreview": "assets/books/nachalnoe-bez-goda-scan.png",
     "pdf": "assets/books/nachalnoe-bez-goda.pdf",
+    "cloudUrl": ""
+  },
+  {
+    "id": "royal-readers-1898",
+    "title": "The Royal Readers. First Series",
+    "authors": [],
+    "year": "1898",
+    "country": {
+      "ru": "Великобритания",
+      "en": "Great Britain"
+    },
+    "languages": [
+      {
+        "ru": "Английский",
+        "en": "English"
+      }
+    ],
+    "place": "London",
+    "publisher": "T. Nelson and sons",
+    "bibliography": "The royal readers. First series. – London: T. Nelson and sons, Paternoster Row, 1898. – 88 p., 4 il.",
+    "keywords": [
+      "Лондон",
+      "книга для чтения",
+      "school reader"
+    ],
+    "coverAlt": {
+      "ru": "Переплёт книги The Royal Readers",
+      "en": "Binding of The Royal Readers"
+    },
+    "previewPage": 1,
+    "cover": "assets/books/royal-readers-1898-cover.jpg",
+    "pdf": "assets/books/royal-readers-1898.pdf",
+    "cloudUrl": ""
+  },
+  {
+    "id": "dale-readers-1907",
+    "title": "The Dale Readers. Book 2",
+    "authors": [
+      "Nellie Dale"
+    ],
+    "year": "1907",
+    "country": {
+      "ru": "Великобритания",
+      "en": "Great Britain"
+    },
+    "languages": [
+      {
+        "ru": "Английский",
+        "en": "English"
+      }
+    ],
+    "place": "London",
+    "publisher": "George Philip and Son",
+    "bibliography": "Dale N. The Dale readers. Book 2. Written by Nellie Dale, with new pictures by Walter Crane. – London: George Philip and Son, 1907. – 128 p.",
+    "keywords": [
+      "Нелли Дейл",
+      "Уолтер Крейн",
+      "Walter Crane",
+      "Лондон",
+      "книга для чтения",
+      "school reader"
+    ],
+    "coverAlt": {
+      "ru": "Обложка второго тома The Dale Readers",
+      "en": "Front cover of The Dale Readers, Book 2"
+    },
+    "previewPage": 1,
+    "cover": "assets/books/dale-readers-1907-cover.jpg",
+    "pdf": "assets/books/dale-readers-1907.pdf",
+    "cloudUrl": ""
+  },
+  {
+    "id": "azbuka-1874-2",
+    "title": "Азбука с картинками для прилежных детей: № 2",
+    "authors": [],
+    "year": "1874",
+    "country": {
+      "ru": "Россия",
+      "en": "Russia"
+    },
+    "languages": [
+      {
+        "ru": "Русский",
+        "en": "Russian"
+      }
+    ],
+    "place": "СПб.",
+    "publisher": "М.О. Вольф",
+    "bibliography": "Азбука с картинками для прилежных детей: № 2. – СПб.: М.О. Вольф, 1874. – 36 с., 14 с. ил.",
+    "keywords": [
+      "Санкт-Петербург",
+      "Saint Petersburg",
+      "азбука",
+      "primer",
+      "alphabet"
+    ],
+    "coverAlt": {
+      "ru": "Мраморный переплёт второго выпуска азбуки",
+      "en": "Marbled binding of the second issue of the alphabet book"
+    },
+    "previewPage": 1,
+    "cover": "assets/books/azbuka-1874-2-cover.jpg",
+    "pdf": "assets/books/azbuka-1874-2.pdf",
+    "cloudUrl": ""
+  },
+  {
+    "id": "drug-1940",
+    "title": "Друг: Азбука и первое чтение после азбуки",
+    "authors": [
+      "О. Х. Озолина",
+      "Э. П. Озолин"
+    ],
+    "year": "1940",
+    "country": {
+      "ru": "Россия",
+      "en": "Russia"
+    },
+    "languages": [
+      {
+        "ru": "Русский",
+        "en": "Russian"
+      }
+    ],
+    "place": "Рига",
+    "publisher": "Педгиз Латвийской ССР",
+    "bibliography": "Друг: Азбука и первое чтение после азбуки / Сост. О. Х. Озолина, Э. П. Озолин. – Рига: Педгиз Латвийской ССР, 1940. – 152 с.",
+    "keywords": [
+      "Riga",
+      "Латвийская ССР",
+      "азбука",
+      "букварь",
+      "primer",
+      "school reader"
+    ],
+    "coverAlt": {
+      "ru": "Титульная страница азбуки «Друг»",
+      "en": "Title page of the primer Drug"
+    },
+    "previewPage": 1,
+    "cover": "assets/books/drug-1940-cover.jpg",
+    "pdf": "assets/books/drug-1940.pdf",
     "cloudUrl": ""
   }
 ];

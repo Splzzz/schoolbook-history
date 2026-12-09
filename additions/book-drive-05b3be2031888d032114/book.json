@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-05b3be2031888d032114",
+  "title": "Книга для чтения (фрагмент)",
+  "authors": [
+    "Паульсон И."
+  ],
+  "year": "1860",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Тип. Э. Веймара",
+  "bibliography": "Паульсон И. Книга для чтения и практических упражнений в русском языке: учебное пособие для народных училищ / И. Паульсон. – Санкт-Петербург: Тип. Э. Веймара, 1860. – 392 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-05b3be2031888d032114/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/14VnqNGibrXAJwshsxGaSrJU6znZQwr84/view",
+  "scanPreview": "additions/book-drive-05b3be2031888d032114/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Книга для чтения (фрагмент)",
+    "ru": "Скан издания «Книга для чтения (фрагмент)»"
+  }
+}

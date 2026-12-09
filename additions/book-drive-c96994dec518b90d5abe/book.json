@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-c96994dec518b90d5abe",
+  "title": "Fibel. Erstes Sprachbüchlein für Schweizerische Elementarschulen",
+  "authors": [
+    "H. R. Rüegg"
+  ],
+  "year": "1881",
+  "country": {
+    "ru": "Чехия",
+    "en": "Czechia"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Zürich, Bern",
+  "publisher": "Orell Füßli & Co.",
+  "bibliography": "Rüegg H. R. Fibel. Erstes Sprachbüchlein für Schweizerische Elementarschulen / H. R. Rüegg. – Zürich, Bern: Verlag von Orell Füßli & Co, 1881. – 44 s.",
+  "keywords": [],
+  "pdf": "",
+  "cloudUrl": "https://drive.google.com/file/d/1aTW1xQEX9tGTHzC6Whz-htde65FR5tYd/view",
+  "cover": "additions/book-drive-c96994dec518b90d5abe/copy.jpg",
+  "scanPreview": "additions/book-drive-c96994dec518b90d5abe/copy.jpg",
+  "coverAlt": {
+    "ru": "Изображение издания «Fibel. Erstes Sprachbüchlein für Schweizerische Elementarschulen»",
+    "en": "Image from Fibel. Erstes Sprachbüchlein für Schweizerische Elementarschulen"
+  }
+}

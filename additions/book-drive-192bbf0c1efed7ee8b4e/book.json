@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-192bbf0c1efed7ee8b4e",
+  "title": "Пчела. Сборник чтения",
+  "authors": [
+    "Щербина Н. Ф."
+  ],
+  "year": "1882",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Щербина Н. Ф. Пчела: сборник для народного чтения и для употребления при народном обучении / сост. Щербина Н. Ф. – Санкт-Петербург, типография Глазунова, 1882. – [2], X, 651 [7]с. : ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-192bbf0c1efed7ee8b4e/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1tQkXM8E1sDHZnwRzkjMBZyiomDjytLOq/view",
+  "scanPreview": "additions/book-drive-192bbf0c1efed7ee8b4e/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Пчела. Сборник чтения",
+    "ru": "Скан издания «Пчела. Сборник чтения»"
+  }
+}

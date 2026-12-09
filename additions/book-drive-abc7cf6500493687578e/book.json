@@ -1,0 +1,32 @@
+{
+  "id": "book-drive-abc7cf6500493687578e",
+  "title": "Новейшая детская энциклопедия",
+  "authors": [],
+  "year": "1816",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    },
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "В Губернской типографии у А. Решетникова",
+  "bibliography": "Новейшая детская энциклопедия, или Понятие о всех науках: Nouvelle encyclopedie des enfans ou Abrégé de toutes les sciences. Nouvelle edition à l`usage de la jeunesse En six partie, avec figures et cartes geographigue. – Вновь изданная для употребления юношества. С гравированными картинами и ландкартами. – Москва: В Губернской типографии у А. Решетникова, 1816. – Т. 2. Ч. VII-VIII. – 669 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-abc7cf6500493687578e/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1tDmQnT_FFB7Rp9R46HqBwkRkXBP3re08/view",
+  "scanPreview": "additions/book-drive-abc7cf6500493687578e/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Новейшая детская энциклопедия",
+    "ru": "Скан издания «Новейшая детская энциклопедия»"
+  }
+}

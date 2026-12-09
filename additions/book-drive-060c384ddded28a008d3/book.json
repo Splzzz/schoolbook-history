@@ -1,0 +1,31 @@
+{
+  "id": "book-drive-060c384ddded28a008d3",
+  "title": "Good English. Book One",
+  "authors": [
+    "Elson W. H.",
+    "Runkel L. E."
+  ],
+  "year": "1920",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "Chicago",
+  "publisher": "Scott, Foresman and Co",
+  "bibliography": "Elson W. H., Runkel L. E. Good English, oral and written. Book One / William H. Elson, Lura E. Runkel. – Chicago: Scott, Foresman and Co, 1920. – XV, 304 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-060c384ddded28a008d3/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1JCKJYtUOgXXWRtWEMTl4qpxhGWROFN1T/view",
+  "scanPreview": "additions/book-drive-060c384ddded28a008d3/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Good English. Book One",
+    "ru": "Скан издания «Good English. Book One»"
+  }
+}

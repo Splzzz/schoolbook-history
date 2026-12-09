@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-edf10153e265bfacba37",
+  "title": "Fibel für den ersten Schreib-, Lese- und Sprachunterricht",
+  "authors": [],
+  "year": "1875",
+  "country": {
+    "ru": "Чехия",
+    "en": "Czechia"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Basel",
+  "publisher": "Felip Schneider",
+  "bibliography": "Fibel für den ersten Schreib-, Lese-, und Sprachunterricht. – Basel: Verlag von Felip Schneider, 1875. – 80 s.",
+  "keywords": [],
+  "pdf": "",
+  "cloudUrl": "https://drive.google.com/file/d/1T6Stno2xUIAxvsdodUXBzCdIT3NkToTp/view",
+  "cover": "additions/book-drive-edf10153e265bfacba37/copy.jpg",
+  "scanPreview": "additions/book-drive-edf10153e265bfacba37/copy.jpg",
+  "coverAlt": {
+    "ru": "Изображение издания «Fibel für den ersten Schreib-, Lese- und Sprachunterricht»",
+    "en": "Image from Fibel für den ersten Schreib-, Lese- und Sprachunterricht"
+  }
+}

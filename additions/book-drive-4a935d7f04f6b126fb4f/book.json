@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-4a935d7f04f6b126fb4f",
+  "title": "Abécédaire instructif et intéressant",
+  "authors": [],
+  "year": "1838",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "Paris",
+  "publisher": "imprimerie et librairie classiques de Jules Delalain et Cie",
+  "bibliography": "Abécédaire instructif et intéressant, orné de gravures propres a captiver l'attention des enfants, par un ami de l'enfance. À l'usage des écoles primaires. – Paris: imprimerie et librairie classiques de Jules Delalain et Cie, 1838. – 36 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-4a935d7f04f6b126fb4f/preview.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1guxGtJ1gTW5ya0Np2BABqfzKWV1bvgU8/view",
+  "scanPreview": "additions/book-drive-4a935d7f04f6b126fb4f/preview.jpg",
+  "coverAlt": {
+    "en": "Scan of Abécédaire instructif et intéressant",
+    "ru": "Скан издания «Abécédaire instructif et intéressant»"
+  }
+}

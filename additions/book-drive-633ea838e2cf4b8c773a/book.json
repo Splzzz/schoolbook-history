@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-633ea838e2cf4b8c773a",
+  "title": "Свет в малом виде",
+  "authors": [
+    "Масселен Ж. Г."
+  ],
+  "year": "1821",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "В типографии Августа Семена",
+  "bibliography": "Масселен Ж. Г. Свет в малом виде, или Жизнь человеческая в противоположных отношениях. / Соч. г. Масселеня; С двадцатью гравированными картинами; Перевод с французскаго; Иждив. В. Логинова. – Москва: В типографии Августа Семена, 1821. – [2], 211, II с., [19] л. ил",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-633ea838e2cf4b8c773a/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1Ur_CRSQNO9NC7ZWxlqQZm3rGs0CwHoPo/view",
+  "scanPreview": "additions/book-drive-633ea838e2cf4b8c773a/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Свет в малом виде",
+    "ru": "Скан издания «Свет в малом виде»"
+  }
+}

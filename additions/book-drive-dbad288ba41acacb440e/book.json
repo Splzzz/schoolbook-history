@@ -1,0 +1,34 @@
+{
+  "id": "book-drive-dbad288ba41acacb440e",
+  "title": "Bildertafeln",
+  "authors": [
+    "Goldschmidt T."
+  ],
+  "year": "1917",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    },
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Leipzig",
+  "publisher": "Ferdinand Hirt & Sohn",
+  "bibliography": "Goldschmidt T. Bildertafeln fuer den Unterricht im Franzoesischen / Thora Goldschmidt. – Leipzig: Ferdinand Hirt & Sohn, 1917. – 80 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-dbad288ba41acacb440e/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1y8GCJfyWECfois-9g1ZB_OnCLHrF-PCr/view",
+  "scanPreview": "additions/book-drive-dbad288ba41acacb440e/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Bildertafeln",
+    "ru": "Скан издания «Bildertafeln»"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-ee1f6ddba227e1dd9b7c",
+  "title": "Комическая азбука. Сцены из жизни животных",
+  "authors": [],
+  "year": "1884",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Издание Шарапова",
+  "bibliography": "Комическая азбука. Сцены из жизни животных. С 24 хромолитографированными картинками. – Москва: издание Шарапова, 1884.",
+  "keywords": [],
+  "pdf": "",
+  "cloudUrl": "https://drive.google.com/file/d/1zrgnTEWdyCI6U0jT2rLD5LJFMPvck_Ga/view",
+  "cover": "additions/book-drive-ee1f6ddba227e1dd9b7c/copy.jpg",
+  "scanPreview": "additions/book-drive-ee1f6ddba227e1dd9b7c/copy.jpg",
+  "coverAlt": {
+    "ru": "Изображение издания «Комическая азбука. Сцены из жизни животных»",
+    "en": "Image from Комическая азбука. Сцены из жизни животных"
+  }
+}

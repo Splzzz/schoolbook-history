@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-dfd3688c767a9f423f05",
+  "title": "Erstes Lesebuch für die Schulen des Kantons Thurgau",
+  "authors": [],
+  "year": "1831",
+  "country": {
+    "ru": "Чехия",
+    "en": "Czechia"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Bern",
+  "publisher": "Frauenfel dimVerlage des evangelischen Admlnistratlonsraths",
+  "bibliography": "Erstes Lesebuch für die Schulen des Kantons Thurgau. – Bern: Frauenfel dimVerlage des evangelischen Admlnistratlonsraths, 1831. – 144 s.",
+  "keywords": [],
+  "pdf": "",
+  "cloudUrl": "https://drive.google.com/file/d/1O3Gtc9_KLpiS7JdA4oYHn5XlecKSmCMY/view",
+  "cover": "additions/book-drive-dfd3688c767a9f423f05/copy.jpg",
+  "scanPreview": "additions/book-drive-dfd3688c767a9f423f05/copy.jpg",
+  "coverAlt": {
+    "ru": "Изображение издания «Erstes Lesebuch für die Schulen des Kantons Thurgau»",
+    "en": "Image from Erstes Lesebuch für die Schulen des Kantons Thurgau"
+  }
+}

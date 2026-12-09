@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-90a8a690b0db3d829d84",
+  "title": "Элифбе",
+  "authors": [
+    "Къарабаш А."
+  ],
+  "year": "1938",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Крымскотатарский",
+      "en": "Crimean Tatar"
+    }
+  ],
+  "place": "[Акъмесджит]",
+  "publisher": "Къырым АССР Девлет нешрияты",
+  "bibliography": "Къарабаш А. Элифбе / А. Къарабаш. – [Акъмесджит]: Къырым АССР Девлет нешрияты, 1938. – 96 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-90a8a690b0db3d829d84/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1ikRZiYJMR8NFL_5QID2wHSlecqsdjD3N/view",
+  "scanPreview": "additions/book-drive-90a8a690b0db3d829d84/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Элифбе",
+    "ru": "Скан издания «Элифбе»"
+  }
+}

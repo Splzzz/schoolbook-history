@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-c86bc6eee2efd7b4be6d",
+  "title": "Новый букварь для обучения письму и чтению",
+  "authors": [
+    "Вахтеров В. П."
+  ],
+  "year": "1923",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Орел",
+  "publisher": "Красная книга",
+  "bibliography": "Вахтеров В.П. Новый русский букварь для обучения письму и чтению / В. П. Вахтеров. – Испр. изд. – Орел: Красная книга, 1923. – 60, [4] с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-c86bc6eee2efd7b4be6d/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1GSETfrWETBV9yuxY9NEmqJQTBV51tGwz/view",
+  "scanPreview": "additions/book-drive-c86bc6eee2efd7b4be6d/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Новый букварь для обучения письму и чтению",
+    "ru": "Скан издания «Новый букварь для обучения письму и чтению»"
+  }
+}

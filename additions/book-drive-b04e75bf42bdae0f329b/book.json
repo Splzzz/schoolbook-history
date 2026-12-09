@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-b04e75bf42bdae0f329b",
+  "title": "Букварь для городских школ",
+  "authors": [
+    "Мучник И. П."
+  ],
+  "year": "1932",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва, Ленинград",
+  "publisher": "Учпедгиз",
+  "bibliography": "Мучник И. П. Букварь для городских школ грамоты Московской области / И. П. Мучник, Н. Феофилактов. – Москва, Ленинград: Учпедгиз, 1932. – 64 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-b04e75bf42bdae0f329b/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1G_Nnrn2ygxqwqKP9dkM5HBar9Ob3pyvy/view",
+  "scanPreview": "additions/book-drive-b04e75bf42bdae0f329b/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь для городских школ",
+    "ru": "Скан издания «Букварь для городских школ»"
+  }
+}

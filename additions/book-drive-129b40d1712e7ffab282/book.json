@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-129b40d1712e7ffab282",
+  "title": "Букварь",
+  "authors": [
+    "Панов В. Н."
+  ],
+  "year": "1909",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Издание Т-ва И. Д. Сытина",
+  "bibliography": "Панов В. Н. Букварь. Охота пуще неволи: почти самоучитель: новый легчайший путь к обучению грамоте и к общему развитию (самодеятельности, наблюдательности, творчеству)… / В. Н. Панов и Н. И. Соколов. – Москва: Издание Т-ва И. Д. Сытина, 1909. – 72 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-129b40d1712e7ffab282/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/150bwSDU8pRO7yvki7iLAWdl7pOpPuWnj/view",
+  "scanPreview": "additions/book-drive-129b40d1712e7ffab282/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь",
+    "ru": "Скан издания «Букварь»"
+  }
+}

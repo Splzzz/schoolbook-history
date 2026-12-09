@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-a75ffd074f846d8a0972",
+  "title": "Fibel. Deutsches Kinderbüchlein (Fragment. Faksimile, 1992)",
+  "authors": [
+    "Eisenlohr M. F."
+  ],
+  "year": "1927",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Donauwörth",
+  "publisher": "Ludwig Auer",
+  "bibliography": "Eisenlohr M. F. Fibel: Deutsches Kinderbüchlein / M. F. Eisenlohr. – Donauwörth: Ludwig Auer,1927. – 76 s. (Fragment. Faksimile-Ausgabe schrieb Adelheid Auf'm Kolk, 1992)",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-a75ffd074f846d8a0972/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1A7QmS2AzpgB5_gPWe2xdG7Tf19K_1I9Q/view",
+  "scanPreview": "additions/book-drive-a75ffd074f846d8a0972/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Fibel. Deutsches Kinderbüchlein (Fragment. Faksimile, 1992)",
+    "ru": "Скан издания «Fibel. Deutsches Kinderbüchlein (Fragment. Faksimile, 1992)»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-2f859d2abc43bb0e2e5e",
+  "title": "Всеобщей географии учебная книга",
+  "authors": [
+    "Ободовский А. Г."
+  ],
+  "year": "1874",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Типография И. И. Глазунова",
+  "bibliography": "Ободовский А. Г. Всеобщей географии учебная книга / А.Г. Ободовский. – Санкт-Петербург: Типография И. И. Глазунова,1874. – 434 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-2f859d2abc43bb0e2e5e/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/13I97YbetPS0Zm_utYj6dsUmGShoUT5Pk/preview",
+  "scanPreview": "additions/book-drive-2f859d2abc43bb0e2e5e/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Всеобщей географии учебная книга",
+    "ru": "Скан издания «Всеобщей географии учебная книга»"
+  }
+}

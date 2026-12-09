@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-3f2a79e353e9f7931943",
+  "title": "McGuffey’s New First Eclectic Reader for Young Learners",
+  "authors": [
+    "William Holmes McGuffey"
+  ],
+  "year": "© 1863",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "Cincinnati; New York",
+  "publisher": "Wilson, Hinkle & Co.",
+  "bibliography": "McGuffey’s New First Eclectic Reader for Young Learners / Wm. H. McGuffey. – Cincinnati; New York: Wilson, Hinkle & Co., © 1863.",
+  "keywords": [],
+  "pdf": "",
+  "cloudUrl": "https://drive.google.com/file/d/1GW08LmqNY0E411A5D5Ni690bXF4uJOTu/view",
+  "cover": "additions/book-drive-3f2a79e353e9f7931943/copy.jpg",
+  "scanPreview": "additions/book-drive-3f2a79e353e9f7931943/copy.jpg",
+  "coverAlt": {
+    "ru": "Изображение издания «McGuffey’s New First Eclectic Reader for Young Learners»",
+    "en": "Image from McGuffey’s New First Eclectic Reader for Young Learners"
+  }
+}

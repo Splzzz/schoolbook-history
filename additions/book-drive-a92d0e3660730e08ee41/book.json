@@ -1,0 +1,34 @@
+{
+  "id": "book-drive-a92d0e3660730e08ee41",
+  "title": "Frisch ans Werk",
+  "authors": [
+    "Prischiber Paedkollektiv"
+  ],
+  "year": "1928",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Харьков",
+  "publisher": "Zentralverlag der Völker der UdSSR, Allukrainische Abteilung",
+  "bibliography": "Frisch ans Werk: Fibel und erstes Lesebuch für die deutschen Arbeitsschulen der Ukraine / ausgearbeitet von einem Ausschuss des Lehrkörpers des Prischiber deutschen Pädtechnikums. – Dritte, durchgesehene Auflage. – Charkow: Zentralverlag der Völker der UdSSR, Allukrainische Abteilung, 1928. – 127 S.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-a92d0e3660730e08ee41/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1X9DadEFrbgiFNqfW5DCvgXKYocweLqeN/view",
+  "scanPreview": "additions/book-drive-a92d0e3660730e08ee41/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Frisch ans Werk",
+    "ru": "Скан издания «Frisch ans Werk»"
+  },
+  "authorNote": {
+    "ru": "Коллектив преподавателей Пришибского немецкого педагогического техникума",
+    "en": "Teaching staff of the Prischib German Pedagogical Technical School"
+  }
+}

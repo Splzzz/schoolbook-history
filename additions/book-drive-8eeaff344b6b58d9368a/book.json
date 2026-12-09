@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-8eeaff344b6b58d9368a",
+  "title": "The English reader",
+  "authors": [
+    "Lindley Murray"
+  ],
+  "year": "1812",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "New York",
+  "publisher": "Collins & C°",
+  "bibliography": "Murray Lindley The English reader: or Pieces in prose and verse : selected from the best writers. – New York: Collins & C°, 1812. – 262 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-8eeaff344b6b58d9368a/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1mw3yclcbs4LFlhsRSpKoMMtWd771APaG/view",
+  "scanPreview": "additions/book-drive-8eeaff344b6b58d9368a/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The English reader",
+    "ru": "Скан издания «The English reader»"
+  }
+}

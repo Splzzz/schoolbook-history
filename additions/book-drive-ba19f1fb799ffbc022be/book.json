@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-ba19f1fb799ffbc022be",
+  "title": "Petit Abécédaire d'histoire naturelle",
+  "authors": [],
+  "year": "1839",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "Châtillon-sur-Seine",
+  "publisher": "C. Cornillac",
+  "bibliography": "Petit Abécédaire d'histoire naturelle. – Châtillon-sur-Seine: C. Cornillac, 1839. – 34, I p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-ba19f1fb799ffbc022be/preview.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1g2tP7RWyjN64GcdGkBn8yW7dH0gbXEiq/view",
+  "scanPreview": "additions/book-drive-ba19f1fb799ffbc022be/preview.jpg",
+  "coverAlt": {
+    "en": "Scan of Petit Abécédaire d'histoire naturelle",
+    "ru": "Скан издания «Petit Abécédaire d'histoire naturelle»"
+  }
+}

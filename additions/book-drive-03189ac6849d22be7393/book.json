@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-03189ac6849d22be7393",
+  "title": "Свой мирок. Среди людей и природы",
+  "authors": [
+    "Видеман Н."
+  ],
+  "year": "1910",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "А.Э. Винеке",
+  "bibliography": "Видеман Н. Свой мирок. Среди людей и природы: [Первая после азбуки книга для чтения] / Н. Видеман. – Санкт-Петербург: А.Э. Винеке, 1910. – [2], 46, 110 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-03189ac6849d22be7393/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1N57n1okY8hxkF5nSliKQr1zjGL_uuOcY/view",
+  "scanPreview": "additions/book-drive-03189ac6849d22be7393/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Свой мирок. Среди людей и природы",
+    "ru": "Скан издания «Свой мирок. Среди людей и природы»"
+  }
+}

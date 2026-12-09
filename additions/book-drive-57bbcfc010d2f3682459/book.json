@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-57bbcfc010d2f3682459",
+  "title": "Татар теленең фонетик әлифбасы",
+  "authors": [
+    "Корбангалиев М."
+  ],
+  "year": "1936",
+  "country": {
+    "ru": "Япония",
+    "en": "Japan"
+  },
+  "languages": [
+    {
+      "ru": "Татарский",
+      "en": "Tatar"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Корбангалиев М. Татар теленең фонетик әлифбасы. Токия: Исламия мəтбугəтендə, 1936. – 73 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-57bbcfc010d2f3682459/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1sUzlERvAmXpC2iBKMqjEIHJ4r3Ej6XWi/view",
+  "scanPreview": "additions/book-drive-57bbcfc010d2f3682459/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Татар теленең фонетик әлифбасы",
+    "ru": "Скан издания «Татар теленең фонетик әлифбасы»"
+  }
+}

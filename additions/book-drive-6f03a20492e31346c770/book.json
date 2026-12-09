@@ -1,0 +1,34 @@
+{
+  "id": "book-drive-6f03a20492e31346c770",
+  "title": "Азбука немецкая",
+  "authors": [
+    "Васильев П."
+  ],
+  "year": "1809",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    },
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "В типографии Ф. Дрехслера",
+  "bibliography": "Васильев П. Азбука немецкая новейшая, или Букварь, по которому скоро и легко можно научиться правильно читать и говорить по немецки, : Deutsches ABC-Buch, nach welchem man leicht und richtig Deutsch lesen und sprechen lernen kann, nebst den Anfangs-Buchstaben, nach ihrer richtigen Aussprache, und einem Anhange von Sittenlehren, Beispielen, kurzen Geschichten, Fabeln und einer Sprachlehre. / Von P. Wasilief. : Содержащий в себе начало букв и их произношение, примеры для чтения, нравоучение, грамматику или правила немецкой этимологии, разговоры, краткия повести и басни. / Вновь сочиненная П.Васильевым. – Санкт-Петербург: В типографии Ф. Дрехслера, 1809. – 1-40, [2], 41-104 с.: табл.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-6f03a20492e31346c770/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1CYJRjzxHq8Y3C3CdguYYcEcyLrTRfxsd/view",
+  "scanPreview": "additions/book-drive-6f03a20492e31346c770/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Азбука немецкая",
+    "ru": "Скан издания «Азбука немецкая»"
+  }
+}

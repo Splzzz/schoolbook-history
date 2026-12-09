@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-e522de329e304d80ef58",
+  "title": "New national first reader",
+  "authors": [],
+  "year": "1884",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "New York, Chicago",
+  "publisher": "A. S. Barnes & Company",
+  "bibliography": "New national first reader. – New York, Chicago: A. S. Barnes & Company, 1884. – 95 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-e522de329e304d80ef58/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1ZiS8GpsyOL9RzyrEprb6DhasTTcAAMFG/view",
+  "scanPreview": "additions/book-drive-e522de329e304d80ef58/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of New national first reader",
+    "ru": "Скан издания «New national first reader»"
+  }
+}

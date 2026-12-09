@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-18edb8050e26c2e27d5d",
+  "title": "Zarte Jugendblüthen",
+  "authors": [
+    "Dewora V. J."
+  ],
+  "year": "1833",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Сoblenz",
+  "publisher": "Rudolph Friedrich Christian Hergt",
+  "bibliography": "Dewora V. J. Zarte Jugendblüthen, ein Lesebuch für kleine Mädchen in katholischen Elementarschulen / Victor Josef Dewora. – Сoblenz: Rudolph Friedrich Christian Hergt, 1833. – 192 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-18edb8050e26c2e27d5d/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/17OvdkygmsKyMNiZXZdPx8P1K_TdLgwh5/preview",
+  "scanPreview": "additions/book-drive-18edb8050e26c2e27d5d/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Zarte Jugendblüthen",
+    "ru": "Скан издания «Zarte Jugendblüthen»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-4e1af7a3acfad7e7c877",
+  "title": "Новый наглядный букварь",
+  "authors": [
+    "Кружок преподавателей"
+  ],
+  "year": "1917",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Сытин",
+  "bibliography": "Новый наглядный букварь «Детский мир»: естеств. метод обучения чтению: с художеств. раскраш. картинами, рис., прописями, сист. рисованием и рукопис. чтением: Учен. Ком. М-ва Нар. Просвещения допущен к клас. употреблению в нач. нар. училищах/сост. \"Кружком преподавателей\"; под ред. Ал. Стеблева. – 5-е изд. – Москва: Сытин, 1917. – 72 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-4e1af7a3acfad7e7c877/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1NwlmjcJjP-S2DZlyqt4fcNyOiyFxM0vl/view",
+  "scanPreview": "additions/book-drive-4e1af7a3acfad7e7c877/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Новый наглядный букварь",
+    "ru": "Скан издания «Новый наглядный букварь»"
+  }
+}

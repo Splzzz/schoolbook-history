@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-449d374bfdf8b6f1ba29",
+  "title": "The young American",
+  "authors": [
+    "Judson H. P."
+  ],
+  "year": "1901",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "New York",
+  "publisher": "Maynard Merrill & Co",
+  "bibliography": "Judson H.P. The young American. Civil reader / Harry Pratt Judson. – New York: Maynard Merrill & Co, 1901. – 244 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-449d374bfdf8b6f1ba29/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1IGcGW-f3wL_CLLwa8klh0uL821_xC_7w/view",
+  "scanPreview": "additions/book-drive-449d374bfdf8b6f1ba29/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The young American",
+    "ru": "Скан издания «The young American»"
+  }
+}

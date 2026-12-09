@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-90ce826f96e7750b7785",
+  "title": "Behrnu draugs",
+  "authors": [
+    "Judinsch R."
+  ],
+  "year": "1902",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Латышский",
+      "en": "Latvian"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Judinsch R. Behrnu draugs. Grahmata mahju mahƺibai. Latweeschu pareistiƺigeem behrneem. – Riga, 1902. – 88c.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-90ce826f96e7750b7785/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/14pJfuAqymNcwsF2QOWB3pvQQBwll2J-y/view",
+  "scanPreview": "additions/book-drive-90ce826f96e7750b7785/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Behrnu draugs",
+    "ru": "Скан издания «Behrnu draugs»"
+  }
+}

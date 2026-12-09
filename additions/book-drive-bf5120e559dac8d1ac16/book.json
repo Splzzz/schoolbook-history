@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-bf5120e559dac8d1ac16",
+  "title": "Азбука гражданская с нравоучениями",
+  "authors": [],
+  "year": "1710",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "[Азбука гражданская с нравоучениями]. – [М., янв. 1710]. – 19 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-bf5120e559dac8d1ac16/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1eLJSVJyoTT9dLqE8v5b8-S941J33TKbP/view",
+  "scanPreview": "additions/book-drive-bf5120e559dac8d1ac16/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Азбука гражданская с нравоучениями",
+    "ru": "Скан издания «Азбука гражданская с нравоучениями»"
+  }
+}

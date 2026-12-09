@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-bd46d2f04d2682e7bf7d",
+  "title": "Русская грамота",
+  "authors": [
+    "Соловьева Е. Е."
+  ],
+  "year": "1905",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Т-во Р. Голике и А. Вильборг",
+  "bibliography": "Соловьева Е. Е. Русская грамота: азбука и чтение после азбуки: (система амер. шк.) / сост. Е. Е. Соловьевой, Е. И. и Л. И. Тихеевыми; рис. Н. Ф. Роота и А. Ф. Г., картинами. худож.: Васнецова, Левитана, Нестерова, и др. и автотип. со скульптуры кн. П. Трубецкого. – Санкт-Петербург: Т-во Р. Голике и А. Вильборг, 1905. – 100, [2, IV] с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-bd46d2f04d2682e7bf7d/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1J1DN9hHgNMWEd6e7CGbOeaei33Npky-b/view",
+  "scanPreview": "additions/book-drive-bd46d2f04d2682e7bf7d/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Русская грамота",
+    "ru": "Скан издания «Русская грамота»"
+  }
+}

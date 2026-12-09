@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-c8bec241f02cb4da4fbb",
+  "title": "Друг детей",
+  "authors": [
+    "Неелова А. Н."
+  ],
+  "year": "1908",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "В.И. Губинский",
+  "bibliography": "Неелова А.Н. Друг детей: Сборник рассказов и сказок, собр. и обработ. нем. дет. Писателям А.Н. Нееловой / С 82 рис. Худ. Г. Каульбаха, Кеплера, О. Плетча и др. – Санкт-Петербург: В.И. Губинский, [1908]. – 216 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-c8bec241f02cb4da4fbb/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1Ug7bJbJrdm-4LZQFA9i2DdK-_smVCIMx/view",
+  "scanPreview": "additions/book-drive-c8bec241f02cb4da4fbb/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Друг детей",
+    "ru": "Скан издания «Друг детей»"
+  }
+}

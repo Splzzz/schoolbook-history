@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-f91d2eaf685fcd3e53f2",
+  "title": "Стенной букварь",
+  "authors": [
+    "Абрамов Я. В."
+  ],
+  "year": "1889",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Абрамов Я. В. Стенной букварь (XII таблиц), приспособленный к «Русскому начальному слову для низших классов народных училищ» / Я. В. Абрамов. – Рига; Дерпт: Шнакенбург: Лито и тип. Шнакенбурга в Риге, 1889. – 24 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-f91d2eaf685fcd3e53f2/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1_Rzr998dBRiAo4IncrMdwuFtW5NmvmyP/view",
+  "scanPreview": "additions/book-drive-f91d2eaf685fcd3e53f2/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Стенной букварь",
+    "ru": "Скан издания «Стенной букварь»"
+  }
+}

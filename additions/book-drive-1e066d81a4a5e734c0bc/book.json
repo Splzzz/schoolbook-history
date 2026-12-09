@@ -1,0 +1,32 @@
+{
+  "id": "book-drive-1e066d81a4a5e734c0bc",
+  "title": "Veliko Berilo za slovensco-nemške šole",
+  "authors": [],
+  "year": "1858",
+  "country": {
+    "ru": "Австрия",
+    "en": "Austria"
+  },
+  "languages": [
+    {
+      "ru": "Словенский",
+      "en": "Slovenian"
+    },
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Na Dunaju",
+  "publisher": "V c. k. založbi šolskih bukev",
+  "bibliography": "Veliko Berilo za slovensco-nemške šole / Ed. Anton Martin Slomšek. – Na Dunaju: V c. k. založbi šolskih bukev, 1858. – 437 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-1e066d81a4a5e734c0bc/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/15mHqOD5_klcCvrMH1qzT_yrtcJp0gG06/preview",
+  "scanPreview": "additions/book-drive-1e066d81a4a5e734c0bc/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Veliko Berilo za slovensco-nemške šole",
+    "ru": "Скан издания «Veliko Berilo za slovensco-nemške šole»"
+  }
+}

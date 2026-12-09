@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-042c9ca5b616ec33dd18",
+  "title": "Дедушкина азбука (фрагмент)",
+  "authors": [],
+  "year": "1858",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Тип. Э. Веймара",
+  "bibliography": "Дедушкина азбука с рассказами для первоначального чтения. – Санкт-Петербург: Тип. Э. Веймара, 1858. – 92 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-042c9ca5b616ec33dd18/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1jxZlL9Sv_gZfceqOFYjiJBGpVvPJjqvN/view",
+  "scanPreview": "additions/book-drive-042c9ca5b616ec33dd18/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Дедушкина азбука (фрагмент)",
+    "ru": "Скан издания «Дедушкина азбука (фрагмент)»"
+  }
+}

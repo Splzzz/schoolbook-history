@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-ea3fd89f6c99ae59d15f",
+  "title": "Neue Fibel (fragment)",
+  "authors": [
+    "Tollert A."
+  ],
+  "year": "[1911]",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Berlin",
+  "publisher": "L. Oehmigke' s Verlag (R. Appelius)",
+  "bibliography": "Tollert A. Neue Fibel für Vorschulen höherer Lehranstalten, höhere für Mädchenschulen und Mittelschulen / A. Tollert. – Berlin: L. Oehmigke' s Verlag (R. Appelius), [1911]. – 126 s. (fragment)",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-ea3fd89f6c99ae59d15f/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1dQvpinmQ9V4ynzg_vQO9-3YDCfeOOlSZ/view",
+  "scanPreview": "additions/book-drive-ea3fd89f6c99ae59d15f/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Neue Fibel (fragment)",
+    "ru": "Скан издания «Neue Fibel (fragment)»"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "book-drive-84b8021f12af7af82ddf",
+  "title": "Lerne lesen",
+  "authors": [
+    "Bach F."
+  ],
+  "year": "1925",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    },
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Центральное издательство народов СССР, немецкая секция",
+  "bibliography": "Bach F. Lerne lessen. Erste Lesebuch für die deutschen Kinder des Bundes der Räterepubliken von F. Bach. – Москва: Центральное издательство народов СССР, немецкая секция, 1925. – 89 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-84b8021f12af7af82ddf/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1Rqs-E120K1W222pGPBisrvkwm_6W6SDW/view",
+  "scanPreview": "additions/book-drive-84b8021f12af7af82ddf/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Lerne lesen",
+    "ru": "Скан издания «Lerne lesen»"
+  }
+}

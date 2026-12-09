@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-114c6920d320dfe1135e",
+  "title": "Русская история",
+  "authors": [
+    "Турцевич Ар."
+  ],
+  "year": "1894",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Турцевич Ар. Русская история в связи с историей великого княжества Литовского / курс 3 класса гимназий и реальных училищ / Турцевич Ар., преподаватель Виленской 1 гимназии. – Вильна. Тип А. Г. Сыркина, 1894. – 157 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-114c6920d320dfe1135e/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/10FujPiZlP_Z_V3OepjcdHI0cRhLeNUXF/view",
+  "scanPreview": "additions/book-drive-114c6920d320dfe1135e/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Русская история",
+    "ru": "Скан издания «Русская история»"
+  }
+}

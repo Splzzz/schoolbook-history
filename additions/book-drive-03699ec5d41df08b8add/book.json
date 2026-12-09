@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-03699ec5d41df08b8add",
+  "title": "Ein Abc-Druckaus der Werkstatt des Jakob Köbel in Oppenheim.",
+  "authors": [
+    "Härtwig H."
+  ],
+  "year": "1515",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Oppenheim",
+  "publisher": "Jakob Köbel",
+  "bibliography": "Härtwig H. Ein Abc-Druckaus der Werkstatt des Jakob Köbel in Oppenheim / Hildegard Härtwig. – Oppenheim: Jakob Köbel, 1515. – 6 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-03699ec5d41df08b8add/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1GploohKfade1XhTD0lV0hPnFOybdHR7Q/view",
+  "scanPreview": "additions/book-drive-03699ec5d41df08b8add/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Ein Abc-Druckaus der Werkstatt des Jakob Köbel in Oppenheim.",
+    "ru": "Скан издания «Ein Abc-Druckaus der Werkstatt des Jakob Köbel in Oppenheim.»"
+  }
+}

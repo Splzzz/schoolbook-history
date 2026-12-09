@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-b848d46f149ebd84b7a9",
+  "title": "Fibel, oder Nahmenbuch, darauß man lernetrecht lessen",
+  "authors": [
+    "Lambeck H."
+  ],
+  "year": "1632",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Hamburg",
+  "publisher": "Heinrich Wikmier",
+  "bibliography": "Lambeck H. Fibel, oder Nahmenbuch, darauß man lernetrecht lessen / Heino Lambeck. – Hamburg: Heinrich Wikmier, 1632. – 24 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-b848d46f149ebd84b7a9/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1l4H2gBUjVW7lN1FcmNNE3Un3x_PQtKTF/view",
+  "scanPreview": "additions/book-drive-b848d46f149ebd84b7a9/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Fibel, oder Nahmenbuch, darauß man lernetrecht lessen",
+    "ru": "Скан издания «Fibel, oder Nahmenbuch, darauß man lernetrecht lessen»"
+  }
+}

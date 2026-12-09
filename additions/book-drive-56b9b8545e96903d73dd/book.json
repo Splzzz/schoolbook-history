@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-56b9b8545e96903d73dd",
+  "title": "Lautir- und Lesebuch",
+  "authors": [
+    "Hermann J."
+  ],
+  "year": "1850",
+  "country": {
+    "ru": "Австрия",
+    "en": "Austria"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Wien",
+  "publisher": "Beil. W. Seidel",
+  "bibliography": "Hermann J. Lautir- und Lesebuch, oder das Lesenlernen nach dem Laute der Buchstaben, nebst einer Sammlung kindlicher Lesestücke / Johann Hermann. – Wien: Beil. W. Seidel, 1850. – 173 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-56b9b8545e96903d73dd/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1s0ivgi7dzO0V5qUcgWe19NO7UrsKhg2I/view",
+  "scanPreview": "additions/book-drive-56b9b8545e96903d73dd/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Lautir- und Lesebuch",
+    "ru": "Скан издания «Lautir- und Lesebuch»"
+  }
+}

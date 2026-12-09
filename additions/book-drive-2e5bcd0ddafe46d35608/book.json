@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-2e5bcd0ddafe46d35608",
+  "title": "Leur ABC",
+  "authors": [],
+  "year": "1928",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "Paris",
+  "publisher": "Imp. de Vaugirard",
+  "bibliography": "Leur ABC. – Paris: Imp. de Vaugirard, 1928. – 15 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-2e5bcd0ddafe46d35608/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/17J3BamLfiwIK6Hhsmil5yOYsd59gFICC/view",
+  "scanPreview": "additions/book-drive-2e5bcd0ddafe46d35608/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Leur ABC",
+    "ru": "Скан издания «Leur ABC»"
+  }
+}

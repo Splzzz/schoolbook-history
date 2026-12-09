@@ -1,0 +1,31 @@
+{
+  "id": "book-drive-1afc39fd6b2d8225b36d",
+  "title": "Kleine Deutsche Fibel",
+  "authors": [
+    "Baumgart Jr.",
+    "Wohsche Ed."
+  ],
+  "year": "1853",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Frankfurt a / O.",
+  "publisher": "Verlag der Hofbuchdruckerei von Growitzsch & Sohn",
+  "bibliography": "Baumgart Jr. und Wohsche Ed. Kleine Deutsche Fibel für den verbundenen Lese-, Schreib- und Rechtschreibe-Unterricht. – Frankfurt a / O.: Verlag der Hofbuchdruckerei von Growitzsch & Sohn, 1853. – 54 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-1afc39fd6b2d8225b36d/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1Gpc8j2q5VV73o3TVvQkociWq6LkTj_OT/view",
+  "scanPreview": "additions/book-drive-1afc39fd6b2d8225b36d/copy.jpg",
+  "coverAlt": {
+    "en": "Title-page spread of Kleine Deutsche Fibel",
+    "ru": "Титульный разворот Kleine Deutsche Fibel"
+  }
+}

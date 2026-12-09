@@ -1,0 +1,25 @@
+{
+  "id": "book-drive-bfc5b5f23720ec8b0c12",
+  "title": "Международная азбука",
+  "authors": [
+    "Езерский Ф. В."
+  ],
+  "year": "1908",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [],
+  "place": "Москва",
+  "publisher": "тип. торг. д. «Мошкина и Ге»",
+  "bibliography": "Езерский Ф. В. Международная азбука (одни и те же буквы, как и цифры для языков всех народов и племен), предлагаемая Ф.В. Езерским / Ф. В. Езерский. – Москва: тип. торг. д. «Мошкина и Ге», 1908. – XII, 31 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-bfc5b5f23720ec8b0c12/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/13HLKIMxLq_Vh46g3pkh7SkNqXJzhi1KL/view",
+  "scanPreview": "additions/book-drive-bfc5b5f23720ec8b0c12/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Международная азбука",
+    "ru": "Скан издания «Международная азбука»"
+  }
+}

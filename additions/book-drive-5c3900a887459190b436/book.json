@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-5c3900a887459190b436",
+  "title": "Практическая грамматика",
+  "authors": [
+    "Зачиняев А. В."
+  ],
+  "year": "1911",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "«Новая школа»",
+  "bibliography": "Зачиняев А. В. Практическая грамматика (орфографическая пропись). Часть 1 / А. В. Зачиняев. – Санкт-Петербург: «Новая школа», 1911. – 112с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-5c3900a887459190b436/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1pVMD-Lu3w_sM12wE7qf4sIoU-mhXXHmu/view",
+  "scanPreview": "additions/book-drive-5c3900a887459190b436/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Практическая грамматика",
+    "ru": "Скан издания «Практическая грамматика»"
+  }
+}

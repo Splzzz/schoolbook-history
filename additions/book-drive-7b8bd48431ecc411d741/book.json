@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-7b8bd48431ecc411d741",
+  "title": "Хочу читать!",
+  "authors": [
+    "Акинфиева Е."
+  ],
+  "year": "1922",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Берлин",
+  "publisher": "Отто Кирхнер и К°",
+  "bibliography": "Акинфиева Е. Хочу читать!: Новый наглядный русский букварь / Е. Акинфиева; С 300 оригин. рис. худ. А. Штирена. – 2-е изд. – Берлин: Отто Кирхнер и К°, 1922. – 62 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-7b8bd48431ecc411d741/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1A6o1GAcTAvEZK31GzM16rwOBAZZz7h6i/view",
+  "scanPreview": "additions/book-drive-7b8bd48431ecc411d741/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Хочу читать!",
+    "ru": "Скан издания «Хочу читать!»"
+  }
+}

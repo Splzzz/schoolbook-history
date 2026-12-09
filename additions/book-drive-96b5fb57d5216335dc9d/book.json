@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-96b5fb57d5216335dc9d",
+  "title": "Первая учебная книжка",
+  "authors": [
+    "Паульсон И. И."
+  ],
+  "year": "1868",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Тип. В. Безобразова и К",
+  "bibliography": "Паульсон И. И. Первая учебная книжка. Классное пособие при обучении письму, чтению и началам родного языка / И. И. Паульсон. – Санкт-Петербург: Тип. В. Безобразова и К, 1868. – 170, [6] с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-96b5fb57d5216335dc9d/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1t6HInOPDvhizqlm9HZBY2JQBXi35CUmI/view",
+  "scanPreview": "additions/book-drive-96b5fb57d5216335dc9d/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Первая учебная книжка",
+    "ru": "Скан издания «Первая учебная книжка»"
+  }
+}

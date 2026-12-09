@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-c568ffa296087f241aaa",
+  "title": "Друга читанка",
+  "authors": [
+    "Крушельницький А."
+  ],
+  "year": "1922",
+  "country": {
+    "ru": "Украина",
+    "en": "Ukraine"
+  },
+  "languages": [
+    {
+      "ru": "Украинский",
+      "en": "Ukrainian"
+    }
+  ],
+  "place": "Kиiв, Вiдень, Львiв",
+  "publisher": "«Чайка» Украiнське Акцiйне Видавниче Товариство (Printed in Austria)",
+  "bibliography": "Крушельницький А. Друга читанка для другого року науки в Єдiнiй школi; для другої кляси молодшої основної школи; для другої кляси народної школи / Антiн Крушельницький. Малюнки: Юрка Вовка, Олени Кульчицькоi, Франца Пляхи i Юрка Русова. – Kиiв, Вiдень, Львiв: «Чайка» Украiнське Акцiйне Видавниче Товариство (Printed in Austria), 1922. – 140 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-c568ffa296087f241aaa/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1pW-TIT_O_cXaemZCK0I-EeIX0xZ0Dhgg/view",
+  "scanPreview": "additions/book-drive-c568ffa296087f241aaa/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Друга читанка",
+    "ru": "Скан издания «Друга читанка»"
+  }
+}

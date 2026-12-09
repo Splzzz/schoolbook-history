@@ -1,0 +1,32 @@
+{
+  "id": "book-drive-08c148a0eecbf9dec41a",
+  "title": "Книги для чтения Толстого",
+  "authors": [],
+  "year": "1912",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    },
+    {
+      "ru": "Чувашский",
+      "en": "Chuvash"
+    }
+  ],
+  "place": "Симбирск",
+  "publisher": "Типолитогр. Губернского правления",
+  "bibliography": "Первая и вторая книги для чтения графа Л. Н.Толстого. На чувашском языке. – Изд. 3-е. – Симбирск: Типолитогр. Губернского правления, 1912. – 106 с. На тит. л.: Школта вуламалли кĕнеке.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-08c148a0eecbf9dec41a/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1lXxEUadPSYwSSMlbxY1nCL2jgetyPYYG/view",
+  "scanPreview": "additions/book-drive-08c148a0eecbf9dec41a/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Книги для чтения Толстого",
+    "ru": "Скан издания «Книги для чтения Толстого»"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-50807713778aa07df819",
+  "title": "Азбука для начального учения",
+  "authors": [],
+  "year": "1912",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Тип. при Преображен. богадел. доме",
+  "bibliography": "Азбука для начального учения. – Москва: Тип. при Преображен. богадел. доме, 1912. – 48 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-50807713778aa07df819/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1BIcEMkXrpU-xTDT1FoedNMq3pkDUg-or/view",
+  "scanPreview": "additions/book-drive-50807713778aa07df819/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Азбука для начального учения",
+    "ru": "Скан издания «Азбука для начального учения»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-05dc9c50b4c6aea952be",
+  "title": "Third Eclectic Reader",
+  "authors": [
+    "McGuffey W. H."
+  ],
+  "year": "1920",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "New York",
+  "publisher": "John Wiley & Sons",
+  "bibliography": "McGuffey W.H. Third Eclectic Reader. Revised Edition / W.H. McGuffey. – New York: John Wiley & Sons, 1920. – 208 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-05dc9c50b4c6aea952be/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1nTJRxsfV7ohQja95OmyeHhqoMb78TDv-/view",
+  "scanPreview": "additions/book-drive-05dc9c50b4c6aea952be/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Third Eclectic Reader",
+    "ru": "Скан издания «Third Eclectic Reader»"
+  }
+}

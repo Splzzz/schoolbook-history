@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-380b44d0072e1e38f792",
+  "title": "Учись! (фрагмент)",
+  "authors": [
+    "Апин К."
+  ],
+  "year": "1910",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Рига",
+  "publisher": "Э Платес",
+  "bibliography": "Апин К. Учись! / сост. К. Апин. – 3-е испр. изд. «Б» с косым почерком. – Рига: Э Платес, 1910. – 127 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-380b44d0072e1e38f792/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1lNAdJrLW0NQaD7wctO8S89uCsD88BZ5w/view",
+  "scanPreview": "additions/book-drive-380b44d0072e1e38f792/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Учись! (фрагмент)",
+    "ru": "Скан издания «Учись! (фрагмент)»"
+  }
+}

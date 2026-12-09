@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-a1fdf361cc16769d1728",
+  "title": "Перша читанка",
+  "authors": [
+    "А. Воронець"
+  ],
+  "year": "1921",
+  "country": {
+    "ru": "Украина",
+    "en": "Ukraine"
+  },
+  "languages": [
+    {
+      "ru": "Украинский",
+      "en": "Ukrainian"
+    }
+  ],
+  "place": "Катеринослав, Кам’янець, Вiдень, Ляйпцiг",
+  "publisher": "Українське видавництво в Катеринославi, збiрка Iвана Лучкова",
+  "bibliography": "Перша читанка / Склав А. Воронець. З малюнками Ю. Магалевьского. – Катеринослав, Кам’янець, Вiдень, Ляйпцiг: Українське видавництво в Катеринославi, збiрка Iвана Лучкова, 1921. – 72 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-a1fdf361cc16769d1728/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1-Dz5SZ0oVyVrJzEaILzR24l9qtlI0Ndk/view",
+  "scanPreview": "additions/book-drive-a1fdf361cc16769d1728/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Перша читанка",
+    "ru": "Скан издания «Перша читанка»"
+  }
+}

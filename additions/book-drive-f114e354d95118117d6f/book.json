@@ -1,0 +1,31 @@
+{
+  "id": "book-drive-f114e354d95118117d6f",
+  "title": "Berilo za obče ljudske šole. II. del (s slovniškim dodatkom). Drugo šolsko leto",
+  "authors": [
+    "Fr. Gabršek",
+    "A. Razinger"
+  ],
+  "year": "1908",
+  "country": {
+    "ru": "Словения",
+    "en": "Slovenia"
+  },
+  "languages": [
+    {
+      "ru": "Словенский",
+      "en": "Slovenian"
+    }
+  ],
+  "place": "Ljubljana",
+  "publisher": "Ig. pl. Kleinmayr & Fed. Bamberg",
+  "bibliography": "Berilo za obče ljudske šole. II. del (s slovniškim dodatkom). Drugo šolsko leto / sestavila Fr. Gabršek in A. Razinger. – V Ljubljani: Ig. pl. Kleinmayr & Fed. Bamberg, 1908.",
+  "keywords": [],
+  "pdf": "",
+  "cloudUrl": "https://drive.google.com/file/d/1zLVW_vQ1T22Xi4-geAyS_XK03sXa3pvc/view",
+  "cover": "additions/book-drive-f114e354d95118117d6f/copy.jpg",
+  "scanPreview": "additions/book-drive-f114e354d95118117d6f/copy.jpg",
+  "coverAlt": {
+    "ru": "Изображение издания «Berilo za obče ljudske šole. II. del (s slovniškim dodatkom). Drugo šolsko leto»",
+    "en": "Image from Berilo za obče ljudske šole. II. del (s slovniškim dodatkom). Drugo šolsko leto"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "book-drive-3e093f6ca1cfaf68ee7b",
+  "title": "Славянская грамматика",
+  "authors": [
+    "Пенинский И. С."
+  ],
+  "year": "1825",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [],
+  "place": "Санкт-Петербург",
+  "publisher": "в типографии Департамента народного просвещения",
+  "bibliography": "Пенинский И. С. Славянская грамматика, заимствованная преимущественно из Грамматики г. Добровского старшим учителем Санкт-Петербургской гимназии Иваном Пенинским. – Санкт-Петербург: в типографии Департамента народного просвещения, 1825. – [6], XX, [3], 219 с., 2 л. табл.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-3e093f6ca1cfaf68ee7b/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1pCSbzRtl3t0R9RvzzkXai305vyj5bLKz/view",
+  "scanPreview": "additions/book-drive-3e093f6ca1cfaf68ee7b/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Славянская грамматика",
+    "ru": "Скан издания «Славянская грамматика»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-c19bc643271f1247051b",
+  "title": "Əlippe",
+  "authors": [
+    "Dauqaraev N."
+  ],
+  "year": "1939",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Каракалпакский",
+      "en": "Karakalpak"
+    }
+  ],
+  "place": "Moscva",
+  "publisher": "Uşpedgiz",
+  "bibliography": "Dauqaraev N. Əlippe / N. Dauqaraev. – Moscva: Uşpedgiz, 1939. – 83 s. [Давкараев Н. Букварь для начальной школы на кара-калпакском языке / Отв. ред. К. Убайдуллаев. Москва: Учпедгиз, 1939].",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-c19bc643271f1247051b/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1O5LMskWDLK3Emncimop-nShH-JakbYyH/view",
+  "scanPreview": "additions/book-drive-c19bc643271f1247051b/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Əlippe",
+    "ru": "Скан издания «Əlippe»"
+  }
+}

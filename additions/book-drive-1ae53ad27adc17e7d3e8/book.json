@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-1ae53ad27adc17e7d3e8",
+  "title": "Abécédaire haïtien à l’usage de la jeunesse",
+  "authors": [],
+  "year": "1859",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "Paris",
+  "publisher": "Imprimerie d’Aubusson et Kugelmann",
+  "bibliography": "Abécédaire Haïtien a l'usage de la jeunesse suivi d'un précis historique chronologique et géographique sur L'île d'Haïti jusqu'en 1859. – Paris: imprimerie d'Aubusson et Kugelmann, 1859. – 48 p., 1 il.",
+  "keywords": [],
+  "pdf": "",
+  "cloudUrl": "https://drive.google.com/file/d/18SizVTjaLIYP-Dx3fZaIjTA9odLrb0wP/view",
+  "cover": "additions/book-drive-1ae53ad27adc17e7d3e8/copy.jpg",
+  "scanPreview": "additions/book-drive-1ae53ad27adc17e7d3e8/copy.jpg",
+  "coverAlt": {
+    "ru": "Изображение издания «Abécédaire haïtien à l’usage de la jeunesse»",
+    "en": "Image from Abécédaire haïtien à l’usage de la jeunesse"
+  }
+}

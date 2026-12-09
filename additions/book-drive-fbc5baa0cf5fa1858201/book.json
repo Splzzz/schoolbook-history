@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-fbc5baa0cf5fa1858201",
+  "title": "Бесценный подарок (фрагмент)",
+  "authors": [
+    "Кузнецов А."
+  ],
+  "year": "1844",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "тип. И. Смирнова",
+  "bibliography": "Кузнецов А. Бесценный подарок, или Новая российская азбука, заключающая в себе: постепенное изучение чтения и нужнейшие познания для малолетних детей / А. К. – Москва: тип. И. Смирнова, 1844 (обл. 1843). – 110 с.,1 л. фронт. (ил.)",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-fbc5baa0cf5fa1858201/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1ZuG40R_BuuVBBCnm01nJsAGdDh9AGU6C/view",
+  "scanPreview": "additions/book-drive-fbc5baa0cf5fa1858201/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Бесценный подарок (фрагмент)",
+    "ru": "Скан издания «Бесценный подарок (фрагмент)»"
+  }
+}

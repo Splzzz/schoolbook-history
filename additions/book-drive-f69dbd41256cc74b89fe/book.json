@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-f69dbd41256cc74b89fe",
+  "title": "Русский букварь для обучения письму и чтению",
+  "authors": [
+    "Вахтеров В. П."
+  ],
+  "year": "1922",
+  "country": {
+    "ru": "Чехия",
+    "en": "Czechia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Прага",
+  "publisher": "The YMCA PRESS Ltd.",
+  "bibliography": "Вахтеров В. П. Русский букварь для обучения письму и чтению русскому и церковно-славянскому. По новому правописанию и с новыми ил. / В. П. Вахтеров. – Прага: The YMCA PRESS Ltd., 1922. – 64 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-f69dbd41256cc74b89fe/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/18ui4EAFe4wHUzUu5I-i0vRP3yofFwH3d/view",
+  "scanPreview": "additions/book-drive-f69dbd41256cc74b89fe/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Русский букварь для обучения письму и чтению",
+    "ru": "Скан издания «Русский букварь для обучения письму и чтению»"
+  }
+}

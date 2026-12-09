@@ -1,0 +1,34 @@
+{
+  "id": "book-drive-a4e0bf014436f401b231",
+  "title": "Anfänge der russischen Sprache",
+  "authors": [
+    "Haag C."
+  ],
+  "year": "1872",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    },
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Reval",
+  "publisher": "Verlag von Franz Kluge",
+  "bibliography": "Haag C. Die Anfänge der russischen Sprache. Erstes lese und cprachbuch für Clementarfchulen / Carl Haag. – Reval: Verlag von Franz Kluge, 1872. – 158 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-a4e0bf014436f401b231/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1TxVsbSTOo8TZBYKkh598NZH23dem7OMK/view",
+  "scanPreview": "additions/book-drive-a4e0bf014436f401b231/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Anfänge der russischen Sprache",
+    "ru": "Скан издания «Anfänge der russischen Sprache»"
+  }
+}

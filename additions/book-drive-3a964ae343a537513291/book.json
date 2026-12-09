@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-3a964ae343a537513291",
+  "title": "The Cyr Readers",
+  "authors": [
+    "Cyr E. M."
+  ],
+  "year": "1901",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "Boston, New York, Chicago, London",
+  "publisher": "published by Ginn and Co",
+  "bibliography": "Cyr E. M. The Cyr Readers: Arranged by Grades, Book one / Ellen M. Cyr. – Boston, New York, Chicago, London: published by Ginn and Co, 1901. – 151 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-3a964ae343a537513291/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1EhTTe0Oj8-4bXVWULfh-Di8X49zVZfQu/view",
+  "scanPreview": "additions/book-drive-3a964ae343a537513291/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The Cyr Readers",
+    "ru": "Скан издания «The Cyr Readers»"
+  }
+}

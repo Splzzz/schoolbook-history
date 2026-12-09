@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-fcf7aa24390738ac767c",
+  "title": "Подросток",
+  "authors": [
+    "Орлова М. Г."
+  ],
+  "year": "1930",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Ростов на Дону",
+  "publisher": "Сев. Кавказ",
+  "bibliography": "Орлова М. Г. Подросток. Букварь для подростков / М. Г. Орлова. – Ростов на Дону: Сев. Кавказ,1930. – 72 с.: ил., портр., диагр.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-fcf7aa24390738ac767c/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1f2g5TZoZuLpX85S7iCk95VQtZO09p6Ly/view",
+  "scanPreview": "additions/book-drive-fcf7aa24390738ac767c/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Подросток",
+    "ru": "Скан издания «Подросток»"
+  }
+}

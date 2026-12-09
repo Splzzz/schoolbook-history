@@ -1,0 +1,31 @@
+{
+  "id": "book-drive-cd472f3e7dc273190ab1",
+  "title": "Наглядное обучение русскому языку",
+  "authors": [
+    "Фрейфельд Д. Л.",
+    "Лавров Н. О."
+  ],
+  "year": "1890",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Фрейфельд Д.Л., Лавров Н.О. Наглядное обучение русскому языку, для употребления в приготовительных и младших классах средних учебных заведений Дерптского учебного округа / сост. Н. О. Лавров. – Изд.2-е –Ревель: изд.Ф. Клуге,1890. – 61 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-cd472f3e7dc273190ab1/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1UPx44bgCY0wEcf6Wqqipx4m2zbKeC0_K/preview",
+  "scanPreview": "additions/book-drive-cd472f3e7dc273190ab1/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Наглядное обучение русскому языку",
+    "ru": "Скан издания «Наглядное обучение русскому языку»"
+  }
+}

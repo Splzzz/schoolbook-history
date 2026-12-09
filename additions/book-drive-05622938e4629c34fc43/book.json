@@ -1,0 +1,25 @@
+{
+  "id": "book-drive-05622938e4629c34fc43",
+  "title": "Рабочее-крестьянский букварь",
+  "authors": [
+    "Алчевский Н. А."
+  ],
+  "year": "1919",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [],
+  "place": "Киев",
+  "publisher": "Внешкольный отдел Народного комиссариата просвещения УССР",
+  "bibliography": "Алчевский Н. А. Рабоче-крестьянский букварь для школ взрослых / Н. А. Алчевский. – Киев, 1919. – 18 с. – (Внешкольный отдел народного комиссариата просвещения УССР).",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-05622938e4629c34fc43/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1O4nQMEwfxcpC4k5zq8HAAw-pzLtj7SF-/view",
+  "scanPreview": "additions/book-drive-05622938e4629c34fc43/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Рабочее-крестьянский букварь",
+    "ru": "Скан издания «Рабочее-крестьянский букварь»"
+  }
+}

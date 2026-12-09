@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-ee676f7be00ff107bc88",
+  "title": "Le premier livre des petit enfants",
+  "authors": [],
+  "year": "1865",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "Paris",
+  "publisher": "éditeur Théodore Le fèvre, successeur de J. Langlumé",
+  "bibliography": "Le premier livre des petit enfant sou petites leçons de lecture très-faciles suivies de petites histories intéressantes pour le premier age. – Paris: éditeur Théodore Le fèvre, successeur de J. Langlumé, 1865. – 180 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-ee676f7be00ff107bc88/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1VAf_9Q8a0V0bdmKRfW50Yfh7i5Spvo2H/view",
+  "scanPreview": "additions/book-drive-ee676f7be00ff107bc88/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Le premier livre des petit enfants",
+    "ru": "Скан издания «Le premier livre des petit enfants»"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-c5362088c09bea84942e",
+  "title": "Pervo Berilo za slovenske šole",
+  "authors": [],
+  "year": "1862",
+  "country": {
+    "ru": "Австрия",
+    "en": "Austria"
+  },
+  "languages": [
+    {
+      "ru": "Словенский",
+      "en": "Slovenian"
+    }
+  ],
+  "place": "Na Dunaju",
+  "publisher": "Ces. kralj. založba šolskih bukev",
+  "bibliography": "Pervo Berilo za slovenske šole v c. k. avstrijanskih deželah. – Na Dunaju: Ces. kralj. založba šolskih bukev, 1862. – 156 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-c5362088c09bea84942e/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1f_IZY0p_24lQYIIprvtyugF5Spko640H/view",
+  "scanPreview": "additions/book-drive-c5362088c09bea84942e/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Pervo Berilo za slovenske šole",
+    "ru": "Скан издания «Pervo Berilo za slovenske šole»"
+  }
+}

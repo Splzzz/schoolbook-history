@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-b90f381ec6e10f2155c3",
+  "title": "Hand-fibel für den Lese- und Schreib- Unterricht",
+  "authors": [],
+  "year": "1866",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Berlin",
+  "publisher": "Verlag von Justus Albert Wohlgemuth",
+  "bibliography": "Hand-fibel für den Lese- und Schreib- Unterricht. – Berlin: Verlag von Justus Albert Wohlgemuth, 1866. – 52 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-b90f381ec6e10f2155c3/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/19iP35ic2cnSxCtloMmf6XEx5XGApUJuO/view",
+  "scanPreview": "additions/book-drive-b90f381ec6e10f2155c3/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Hand-fibel für den Lese- und Schreib- Unterricht",
+    "ru": "Скан издания «Hand-fibel für den Lese- und Schreib- Unterricht»"
+  }
+}

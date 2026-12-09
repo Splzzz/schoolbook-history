@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-098dbcc8a306cd9f3b5d",
+  "title": "Букварь для школы и семьи",
+  "authors": [
+    "Борин Я."
+  ],
+  "year": "1922",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Краснодар",
+  "publisher": "Буревестник",
+  "bibliography": "Борин Я. Букварь «Смотри на картинку и читай»: для шк. и семьи / Я. Борин [псевд.]. – Краснодар: Буревестник, 1922. – 47 с.: ил. – Фамилия авт. – Борисов Я. В.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-098dbcc8a306cd9f3b5d/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1sFcXyfzIR0uyR81BHhxsDVo2kNwBMo1C/view",
+  "scanPreview": "additions/book-drive-098dbcc8a306cd9f3b5d/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь для школы и семьи",
+    "ru": "Скан издания «Букварь для школы и семьи»"
+  }
+}

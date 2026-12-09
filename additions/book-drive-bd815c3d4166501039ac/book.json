@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-bd815c3d4166501039ac",
+  "title": "Букварь для совместного обучения",
+  "authors": [
+    "Брайковский А. А."
+  ],
+  "year": "",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Брайковский А. А. Букварь для совместного обучения русскому языку и церковнославянскому чтению и письму: С прил. «Подвижной азбуки» / А. А. Брайковский. – Берлин: Ладыжников, [191-]. – 79 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-bd815c3d4166501039ac/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1Xc-H88SVqdZy5Pp0Kwvi_i5MHb_TIzAz/view",
+  "scanPreview": "additions/book-drive-bd815c3d4166501039ac/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь для совместного обучения",
+    "ru": "Скан издания «Букварь для совместного обучения»"
+  }
+}

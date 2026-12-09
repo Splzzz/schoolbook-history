@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-cd58f8987f5af92262db",
+  "title": "Краткая азбука",
+  "authors": [
+    "Толстой Л. Н."
+  ],
+  "year": "1911",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Посредник",
+  "bibliography": "Толстой Л. Н. Краткая азбука: сокр. по «Новой азбуке» / сост. Л. Н.Толстой. – Москва: Посредник, 1911. – 79 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-cd58f8987f5af92262db/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1KaY2Q5ahfghCDQLgs2GXH_0PNy46b2ZJ/preview",
+  "scanPreview": "additions/book-drive-cd58f8987f5af92262db/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Краткая азбука",
+    "ru": "Скан издания «Краткая азбука»"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-4a4d5f25b907a2e7aad7",
+  "title": "Bilder-Alphabet",
+  "authors": [],
+  "year": "1835",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Nürnberg",
+  "publisher": "verlag der Kunstind Buchhandlung G.N. Renner & Comp.",
+  "bibliography": "Bilder-Alphabet in Darstellungen der Völker und Bewohner der Erde: Ein ABC und Lesebuchürgute und fleissige Kinder, Mit 30 fein illuminierten Abbildungen. – Nürnberg: verlag der Kunstind Buchhandlung G.N. Renner & Comp., 1835. – 56 s., 30 abbildungen.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-4a4d5f25b907a2e7aad7/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1tLcOQ4LiwICnhc4aXyhmkLM7pV7Mp8JD/view",
+  "scanPreview": "additions/book-drive-4a4d5f25b907a2e7aad7/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Bilder-Alphabet",
+    "ru": "Скан издания «Bilder-Alphabet»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-6e396ba4a2239f4c7cf6",
+  "title": "Эпизодический курс",
+  "authors": [
+    "Преображенский Г. Н."
+  ],
+  "year": "1905",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Ярославль",
+  "publisher": "типо-лит. насл. Э.Г. Фальк",
+  "bibliography": "Преображенский Г. Н. Эпизодический курс отечественной истории / Сост. преп. Яросл. духов. семинарии ... Г. Преображенский. – 6-е изд., испр. и доп. – Ярославль: типо-лит. насл. Э.Г. Фальк, 1905. – [2], II, 157 с.; 23.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-6e396ba4a2239f4c7cf6/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1PYpqP1HHyeaFKVUNExHfn7J2iXqmBNyh/view",
+  "scanPreview": "additions/book-drive-6e396ba4a2239f4c7cf6/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Эпизодический курс",
+    "ru": "Скан издания «Эпизодический курс»"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-ea89b9d0293f95456fa2",
+  "title": "Erstes Schul- und Lesebuch Graubunden",
+  "authors": [],
+  "year": "1831",
+  "country": {
+    "ru": "Чехия",
+    "en": "Czechia"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Chur",
+  "publisher": "S. Benedict",
+  "bibliography": "Erstes Schul- und Lesebuch Graubunden Herausgegeben vomVereinzur Verbeßrung der Volksschulen in Graubünden. – Chur: Druk und Verlag von S. Benedict, 1831. – 332 s.",
+  "keywords": [],
+  "pdf": "",
+  "cloudUrl": "https://drive.google.com/file/d/13yY_jFV47DgHaQjnfpQzpJYk-J-7729S/preview",
+  "cover": "additions/book-drive-ea89b9d0293f95456fa2/copy.jpg",
+  "scanPreview": "additions/book-drive-ea89b9d0293f95456fa2/copy.jpg",
+  "coverAlt": {
+    "ru": "Изображение издания «Erstes Schul- und Lesebuch Graubunden»",
+    "en": "Image from Erstes Schul- und Lesebuch Graubunden"
+  }
+}

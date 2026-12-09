@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-219ee671e320d7216521",
+  "title": "Урожай. Букварь",
+  "authors": [
+    "Казмин-Вьюгов Н. В."
+  ],
+  "year": "1918",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Петроград",
+  "publisher": "Начатки знаний",
+  "bibliography": "Казмин-Вьюгов Н.В. Урожай: Букварь для обучения чтению и письму / Н. В. Казмин-Вьюгов. – Петроград: Начатки знаний, 1918. – 48 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-219ee671e320d7216521/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1-h6u1kAt6myQsIsx_SnLIiu6DsLGkwcr/view",
+  "scanPreview": "additions/book-drive-219ee671e320d7216521/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Урожай. Букварь",
+    "ru": "Скан издания «Урожай. Букварь»"
+  }
+}

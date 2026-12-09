@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-e4bc0cbc43720b04531f",
+  "title": "La Tevletta",
+  "authors": [
+    "Artur Caflisch"
+  ],
+  "year": "1932",
+  "country": {
+    "ru": "Чехия",
+    "en": "Czechia"
+  },
+  "languages": [
+    {
+      "ru": "Ретороманский",
+      "en": "Romansh"
+    }
+  ],
+  "place": "Cuoira",
+  "publisher": "Execuziun Engadin Press Co",
+  "bibliography": "Caflisch A. La Tevletta illustreda da Filip Arlen / Artur Caflisch. – Cuoira: Execuziun Engadin Press Co, 1932. – 80 p.",
+  "keywords": [],
+  "pdf": "",
+  "cloudUrl": "https://drive.google.com/file/d/12JRc5Iu1fIhIRSnoxHVDp8eBpdMpLINg/view",
+  "cover": "additions/book-drive-e4bc0cbc43720b04531f/copy.jpg",
+  "scanPreview": "additions/book-drive-e4bc0cbc43720b04531f/copy.jpg",
+  "coverAlt": {
+    "ru": "Изображение издания «La Tevletta»",
+    "en": "Image from La Tevletta"
+  }
+}

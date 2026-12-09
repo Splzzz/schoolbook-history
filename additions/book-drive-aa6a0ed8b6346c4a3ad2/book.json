@@ -1,0 +1,32 @@
+{
+  "id": "book-drive-aa6a0ed8b6346c4a3ad2",
+  "title": "Male Povésti",
+  "authors": [],
+  "year": "1826",
+  "country": {
+    "ru": "Словения",
+    "en": "Slovenia"
+  },
+  "languages": [
+    {
+      "ru": "Словенский",
+      "en": "Slovenian"
+    },
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "V’ Ljublani",
+  "publisher": "na prodaj v’ bukvárnizi sa ludſke ſhole Lublanſkiga poglavarſtva, v’ ſholah",
+  "bibliography": "Male Povésti sa Şhole na Kmétih po zeſarſkih kraljévih Deshélah / [Urednik, prevajalec Matevž Ravnikar, Janez Debevec]. – V’ Ljublani: na prodaj v’ bukvárnizi sa ludſke ſhole Lublanſkiga poglavarſtva, v’ ſholah, 1826. – 143 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-aa6a0ed8b6346c4a3ad2/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1-vTrfIzT4DgHofAGS7aNXQahMKbonpLj/view",
+  "scanPreview": "additions/book-drive-aa6a0ed8b6346c4a3ad2/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Male Povésti",
+    "ru": "Скан издания «Male Povésti»"
+  }
+}

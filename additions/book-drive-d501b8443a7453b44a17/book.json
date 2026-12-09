@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-d501b8443a7453b44a17",
+  "title": "Физическая география",
+  "authors": [
+    "Александр Ободовский"
+  ],
+  "year": "1838",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Типография И. Глазунова и К°",
+  "bibliography": "Физическая география Александра Ободовского. – Санкт-Петербург: типография И. Глазунова и К°, 1838.",
+  "keywords": [],
+  "pdf": "",
+  "cloudUrl": "https://drive.google.com/file/d/10Iaz92XQx8-ww3FTjAmu36baKdwE6Vwg/view",
+  "cover": "additions/book-drive-d501b8443a7453b44a17/copy.jpg",
+  "scanPreview": "additions/book-drive-d501b8443a7453b44a17/copy.jpg",
+  "coverAlt": {
+    "ru": "Изображение издания «Физическая география»",
+    "en": "Image from Физическая география"
+  }
+}

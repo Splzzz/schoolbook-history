@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-bc35cf767e3f845772b4",
+  "title": "Руководство к изучению русской литературы",
+  "authors": [
+    "Бураковский С."
+  ],
+  "year": "1873",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "изд. Я. А. Исакова, тип. Скарятина",
+  "bibliography": "Бураковский С. Руководство к изучению русской литературы (допетровский период) с приложением хрестоматии и словаря / Сост. М. Бураковский. – Санкт-Петербург: изд. Я. А. Исакова, тип. Скарятина, 1873. – 322с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-bc35cf767e3f845772b4/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1sPJRJNC6CfTxjmBB8ecv5oU9QmLHVKXM/preview",
+  "scanPreview": "additions/book-drive-bc35cf767e3f845772b4/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Руководство к изучению русской литературы",
+    "ru": "Скан издания «Руководство к изучению русской литературы»"
+  }
+}

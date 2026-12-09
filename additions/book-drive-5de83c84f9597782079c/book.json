@@ -1,0 +1,31 @@
+{
+  "id": "book-drive-5de83c84f9597782079c",
+  "title": "Berilo za obče ljudske šole. Abecednik",
+  "authors": [
+    "Gabršek F.",
+    "Razinger A."
+  ],
+  "year": "1906",
+  "country": {
+    "ru": "Словения",
+    "en": "Slovenia"
+  },
+  "languages": [
+    {
+      "ru": "Словенский",
+      "en": "Slovenian"
+    }
+  ],
+  "place": "V Ljubljani",
+  "publisher": "Ig. pl. Kleinmayr & Fed. Bamberg",
+  "bibliography": "Gabršek F., Razinger A. Berilo za obče ljudske šole. I. del: Abecednik. Prvo šolsko leto / Fran Gabršek, Anton Razinger. – V Ljubljani: Ig. pl. Kleinmayr & Fed. Bamberg, 1906. – 94 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-5de83c84f9597782079c/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1GdguIMpNbIJF_wVkR5H-UMA-Fa1xWYiP/view",
+  "scanPreview": "additions/book-drive-5de83c84f9597782079c/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Berilo za obče ljudske šole. Abecednik",
+    "ru": "Скан издания «Berilo za obče ljudske šole. Abecednik»"
+  }
+}

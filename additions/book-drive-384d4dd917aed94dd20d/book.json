@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-384d4dd917aed94dd20d",
+  "title": "Abecedaire francais",
+  "authors": [],
+  "year": "1846",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "Riveauville",
+  "publisher": "noviciat des soeurs de la providence",
+  "bibliography": "Abecedaire francais. – Riveauville: noviciat des soeurs de la providence, 1846. – 36 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-384d4dd917aed94dd20d/preview.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1rldRkKUYXKcU_qShMVSjI4JlccLtdOdw/view",
+  "scanPreview": "additions/book-drive-384d4dd917aed94dd20d/preview.jpg",
+  "coverAlt": {
+    "en": "Scan of Abecedaire francais",
+    "ru": "Скан издания «Abecedaire francais»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-a7ab9bd70635f05abec7",
+  "title": "Букварь",
+  "authors": [
+    "Янковская А. В."
+  ],
+  "year": "1939",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Учпедгиз",
+  "bibliography": "Янковская А. В. Букварь: учеб. рус. яз. для 2-го кл. горно-марийс. нач. шк. : утв. Наркомпросом РСФСР / А. В. Янковская, Е. Г. Карлсен. – Изд. 2-е. – Москва: Учпедгиз, 1939. – 96 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-a7ab9bd70635f05abec7/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1X6RPozWtTSqI5Elmg6gAzPn0Vdg-QL4H/view",
+  "scanPreview": "additions/book-drive-a7ab9bd70635f05abec7/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь",
+    "ru": "Скан издания «Букварь»"
+  }
+}

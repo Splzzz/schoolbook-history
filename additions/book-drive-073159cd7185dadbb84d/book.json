@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-073159cd7185dadbb84d",
+  "title": "Букварь для взрослых",
+  "authors": [
+    "Ладыженский Вл."
+  ],
+  "year": "1917",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Изд. О-ва полит. просвещения армии и широких слоев населения",
+  "bibliography": "Ладыженский Вл. Букварь для взрослых / сост. Вл. Ладыженский. – Москва: Изд. О-ва полит. просвещения армии и широких слоев населения, 1917. – 12 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-073159cd7185dadbb84d/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1yGJ-uZEMxEUaxgHTUa17LC5pdcEMgS_x/view",
+  "scanPreview": "additions/book-drive-073159cd7185dadbb84d/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь для взрослых",
+    "ru": "Скан издания «Букварь для взрослых»"
+  }
+}

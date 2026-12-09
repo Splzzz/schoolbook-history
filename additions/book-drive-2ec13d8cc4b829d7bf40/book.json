@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-2ec13d8cc4b829d7bf40",
+  "title": "Самоучитель или полная российская азбука",
+  "authors": [
+    "Гутт М."
+  ],
+  "year": "1831",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Тип. С. Селивановскаго",
+  "bibliography": "Гутт М. Самоучитель, или полная российская азбука, составленная по новейшей методе и с новыми, до сих пор неизвестными облегчениями к изучению чтения / М. Гутт. – Москва: Тип. С. Селивановскаго, 1831. – 162 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-2ec13d8cc4b829d7bf40/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1qsO6N_S9zaXxpg6bJgsjLJ9Ii2KdHVdF/view",
+  "scanPreview": "additions/book-drive-2ec13d8cc4b829d7bf40/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Самоучитель или полная российская азбука",
+    "ru": "Скан издания «Самоучитель или полная российская азбука»"
+  }
+}

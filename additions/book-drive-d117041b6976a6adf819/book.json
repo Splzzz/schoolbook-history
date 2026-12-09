@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-d117041b6976a6adf819",
+  "title": "Alphabet illustré",
+  "authors": [],
+  "year": "1851",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "Paris",
+  "publisher": "impr. de W. Remquet et Cie",
+  "bibliography": "Alphabet illustré des jeux de l'enfance: contenant des exercices de lecture, l'explication des jeux de l'enfance les plus intéressants, un choix de fables en prose et en vers vignettes. – Paris: impr. de W. Remquet et Cie, 1851. – 104 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-d117041b6976a6adf819/preview.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1ABum1kF0NeSHlB_M8P7DYDB1Py2yifL1/view",
+  "scanPreview": "additions/book-drive-d117041b6976a6adf819/preview.jpg",
+  "coverAlt": {
+    "en": "Scan of Alphabet illustré",
+    "ru": "Скан издания «Alphabet illustré»"
+  }
+}

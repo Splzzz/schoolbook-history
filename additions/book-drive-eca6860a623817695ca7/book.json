@@ -1,0 +1,32 @@
+{
+  "id": "book-drive-eca6860a623817695ca7",
+  "title": "Malo Berilo za slovensko-nemške šole",
+  "authors": [],
+  "year": "1860",
+  "country": {
+    "ru": "Австрия",
+    "en": "Austria"
+  },
+  "languages": [
+    {
+      "ru": "Словенский",
+      "en": "Slovenian"
+    },
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Na Dunaju",
+  "publisher": "v c. k. založbi šolskih bukev",
+  "bibliography": "Malo Berilo za slovensko-nemške šole. – Na Dunaju: v c. k. založbi šolskih bukev, 1860. – 239 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-eca6860a623817695ca7/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/10cCqvCURyKy90HKok-D9D59CDcC7mGOr/view",
+  "scanPreview": "additions/book-drive-eca6860a623817695ca7/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Malo Berilo za slovensko-nemške šole",
+    "ru": "Скан издания «Malo Berilo za slovensko-nemške šole»"
+  }
+}

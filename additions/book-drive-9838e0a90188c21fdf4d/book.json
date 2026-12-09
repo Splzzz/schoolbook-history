@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-9838e0a90188c21fdf4d",
+  "title": "Товарищ",
+  "authors": [
+    "Зюкова П. А."
+  ],
+  "year": "1906",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Тип. т-ва И. Д. Сытина",
+  "bibliography": "Зюкова П. А. Товарищ: азбука / [сост. П. А. Зюкова]. – Изд. 3-е., печ. без изм. со второго изд., допущено Учен. Ком. М-ва Нар. Просвещения для клас. употребления в нар. училищах (Журн. М-ва Нар. Просвещения, 1904 г., сент.) и одобр. Гл. штабом к обращению в войсках (циркуляр от 6-го февр. 1905 г., № 45).] – Москва: Тип. т-ва И. Д. Сытина, 1906. – 52 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-9838e0a90188c21fdf4d/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1VBJc_FN1yQreyXBsx4ZXn33Nhy89Hmp7/view",
+  "scanPreview": "additions/book-drive-9838e0a90188c21fdf4d/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Товарищ",
+    "ru": "Скан издания «Товарищ»"
+  }
+}

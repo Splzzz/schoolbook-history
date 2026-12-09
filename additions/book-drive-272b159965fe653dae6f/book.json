@@ -1,0 +1,31 @@
+{
+  "id": "book-drive-272b159965fe653dae6f",
+  "title": "Analytical Second Reader",
+  "authors": [
+    "Edwards R.",
+    "Webb J. R."
+  ],
+  "year": "1866",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "New York",
+  "publisher": "Taintor & Co.",
+  "bibliography": "Edwards R., Webb J. R. Analytical Second Reader / Richard Edwards, J. Russell Webb. – New York: Taintor & Co., 1866. – 160 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-272b159965fe653dae6f/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1f8Fs9aVD_icaz5wTVC5YRKda1xQIcfh6/view",
+  "scanPreview": "additions/book-drive-272b159965fe653dae6f/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Analytical Second Reader",
+    "ru": "Скан издания «Analytical Second Reader»"
+  }
+}

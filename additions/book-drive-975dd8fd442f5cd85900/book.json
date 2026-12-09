@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-975dd8fd442f5cd85900",
+  "title": "Учебная книга по русской истории",
+  "authors": [
+    "Боргман А. И."
+  ],
+  "year": "1913",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Боргман А. И. Учебная книга по русской истории: (Руководство для ст. кл. сред. учеб. заведений). Ч. 1-2 / А.И. Боргман. – Санкт-Петербург: Т-во А.С. Суворина – Новое время, 1912-1913. – Ч. 2. 1913. – 259 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-975dd8fd442f5cd85900/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1bEp33N14dqJakru6UdK1JJU71epA2_N6/view",
+  "scanPreview": "additions/book-drive-975dd8fd442f5cd85900/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Учебная книга по русской истории",
+    "ru": "Скан издания «Учебная книга по русской истории»"
+  }
+}

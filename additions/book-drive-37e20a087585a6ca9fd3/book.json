@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-37e20a087585a6ca9fd3",
+  "title": "Книга для чтения ч. 2",
+  "authors": [
+    "Фортунатова Е. Я."
+  ],
+  "year": "1938",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Учпедгиз",
+  "bibliography": "Фортунатова Е. Я. Книга для чтения. Ч. 2: 2-й год обучения / Е. Я. Фортунатова, Н. С. Поздняков; пер.: В. Баюскин; ил.: В. Бордиченко, А. Комаров и др. – Изд. 6-е. – Москва: Учпедгиз, 1938. – 112 с. : ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-37e20a087585a6ca9fd3/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/15IkzMZrr0UH8owST716KtfFt95l14NS8/view",
+  "scanPreview": "additions/book-drive-37e20a087585a6ca9fd3/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Книга для чтения ч. 2",
+    "ru": "Скан издания «Книга для чтения ч. 2»"
+  }
+}

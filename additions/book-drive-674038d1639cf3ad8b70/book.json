@@ -1,0 +1,31 @@
+{
+  "id": "book-drive-674038d1639cf3ad8b70",
+  "title": "Drugo berilo in slovnica za drugi razred ljudskih šol",
+  "authors": [
+    "Kleinmayr F.",
+    "Medič H."
+  ],
+  "year": "1923",
+  "country": {
+    "ru": "Италия",
+    "en": "Italy"
+  },
+  "languages": [
+    {
+      "ru": "Словенский",
+      "en": "Slovenian"
+    }
+  ],
+  "place": "Trieste",
+  "publisher": "La editorial libraria",
+  "bibliography": "Kleinmayr F., Medič H. Samec, Janko, Drugo berilo in slovnica za drugi razred ljudskih šol / Ferdo Kleinmayr, Hinko Medič; urednic Janko Samec. – Trieste: La editorial libraria, 1923. – 142 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-674038d1639cf3ad8b70/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1_Z0JxF5C3KrnfcBdGQJcnPJJXRHaXric/view",
+  "scanPreview": "additions/book-drive-674038d1639cf3ad8b70/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Drugo berilo in slovnica za drugi razred ljudskih šol",
+    "ru": "Скан издания «Drugo berilo in slovnica za drugi razred ljudskih šol»"
+  }
+}

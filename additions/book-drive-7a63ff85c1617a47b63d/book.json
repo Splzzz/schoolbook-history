@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-7a63ff85c1617a47b63d",
+  "title": "Münchener Fibel (fragment)",
+  "authors": [],
+  "year": "1906",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "München",
+  "publisher": "Verlag von Carl Schnell",
+  "bibliography": "Münchener Fibel. Erstes Lesebuch für die Volksschulen Münchens. Herausgegeben im Auftrage der Lokaschulkommisson. – München: Verlag von Carl Schnell, 1906. – 78 s. (fragment)",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-7a63ff85c1617a47b63d/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1jdUZUAH4iUVxXcnZE-9f5Id2ni3Q7BLE/view",
+  "scanPreview": "additions/book-drive-7a63ff85c1617a47b63d/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Münchener Fibel (fragment)",
+    "ru": "Скан издания «Münchener Fibel (fragment)»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-37c68b5c8e352faded56",
+  "title": "Berlenburger Fibel",
+  "authors": [
+    "Aurbacher L."
+  ],
+  "year": "1830",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "München",
+  "publisher": "Giel",
+  "bibliography": "Aurbacher L. Berlenburger Fibel Oder Literarische Leiden und Freuden des Schulmeisters Mägerl / Ludwig Aurbacher. – München: Giel, 1830. – 72 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-37c68b5c8e352faded56/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1h5pBLC3yYPVyIgROTZu0OfxhXQ6f069E/view",
+  "scanPreview": "additions/book-drive-37c68b5c8e352faded56/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Berlenburger Fibel",
+    "ru": "Скан издания «Berlenburger Fibel»"
+  }
+}

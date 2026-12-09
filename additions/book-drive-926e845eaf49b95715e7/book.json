@@ -1,0 +1,25 @@
+{
+  "id": "book-drive-926e845eaf49b95715e7",
+  "title": "Технология",
+  "authors": [
+    "Федор Поликарпов"
+  ],
+  "year": "1725",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Поликарпов Федор Технология то есть художное собеседование о грамматическом художестве собранное вопросоответами по алфавиту числителному в пользу люботщателства отроческаго в лето 1725 (Птрб. РНБ, ф. НРСК 1921. 60)",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-926e845eaf49b95715e7/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1gNDgD7surnDPDs9331TonoExkUWRlxGx/view",
+  "scanPreview": "additions/book-drive-926e845eaf49b95715e7/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Технология",
+    "ru": "Скан издания «Технология»"
+  }
+}

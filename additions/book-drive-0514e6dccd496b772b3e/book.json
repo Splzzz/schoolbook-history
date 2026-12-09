@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-0514e6dccd496b772b3e",
+  "title": "Друг детей",
+  "authors": [
+    "Максимович П. П."
+  ],
+  "year": "1839",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "тип. Императорская Академия наук",
+  "bibliography": "Максимович П. П. Друг детей: Книга для первоначального чтения. – Санкт-Петербург: тип. Императорская Академия наук, 1839. – 345 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-0514e6dccd496b772b3e/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1iDGumuQU4uD_kOgL3aZMA6Igb54bxE7f/preview",
+  "scanPreview": "additions/book-drive-0514e6dccd496b772b3e/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Друг детей",
+    "ru": "Скан издания «Друг детей»"
+  }
+}

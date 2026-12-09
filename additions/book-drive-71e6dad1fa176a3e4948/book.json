@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-71e6dad1fa176a3e4948",
+  "title": "Analytical Fourth Reader",
+  "authors": [
+    "Edwards R."
+  ],
+  "year": "1867",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "New York",
+  "publisher": "Mason Brothers",
+  "bibliography": "Edwards R. Analytical Fourth Reader / Richard Edwards. – New York: Mason Brothers, 1867. – 264 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-71e6dad1fa176a3e4948/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1iaJPdsH82xAzZyQAqFjFxAd5HKlCj-VD/view",
+  "scanPreview": "additions/book-drive-71e6dad1fa176a3e4948/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Analytical Fourth Reader",
+    "ru": "Скан издания «Analytical Fourth Reader»"
+  }
+}

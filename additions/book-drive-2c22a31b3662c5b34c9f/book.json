@@ -1,0 +1,32 @@
+{
+  "id": "book-drive-2c22a31b3662c5b34c9f",
+  "title": "Букварь для чуваш",
+  "authors": [],
+  "year": "1917",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    },
+    {
+      "ru": "Чувашский",
+      "en": "Chuvash"
+    }
+  ],
+  "place": "Симбирск",
+  "publisher": "Типолитогр. Губернского исполнительного ком.",
+  "bibliography": "Букварь для чуваш с присоединением русской азбуки для совместнаго обучения чтению и письму: с рисунками и образцами письма. – Симбирск: Типолитогр. Губернского исполнительного ком., 1917. – 39 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-2c22a31b3662c5b34c9f/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1MQPfaFKQJBfl7US3m7UP11LqVaUFo0t6/view",
+  "scanPreview": "additions/book-drive-2c22a31b3662c5b34c9f/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь для чуваш",
+    "ru": "Скан издания «Букварь для чуваш»"
+  }
+}

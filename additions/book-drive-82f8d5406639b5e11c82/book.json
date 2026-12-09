@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-82f8d5406639b5e11c82",
+  "title": "Abécédaire instructif des arts et métiers",
+  "authors": [],
+  "year": "1848",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Abécédaire instructif des arts et métiers: ouvrage dans lequel un enfant, en s'amusant peut s'instruire des arts les plus utiles à la société, orné de 26 jolies gravures. – Paris, Langlumé et Peltier Libraires, 1848. – 105 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-82f8d5406639b5e11c82/preview.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1V78bLGUiG4oYxym9AsdNdERG8s7v3D7F/view",
+  "scanPreview": "additions/book-drive-82f8d5406639b5e11c82/preview.jpg",
+  "coverAlt": {
+    "en": "Scan of Abécédaire instructif des arts et métiers",
+    "ru": "Скан издания «Abécédaire instructif des arts et métiers»"
+  }
+}

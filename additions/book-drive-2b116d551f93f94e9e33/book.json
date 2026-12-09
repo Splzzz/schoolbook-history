@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-2b116d551f93f94e9e33",
+  "title": "Третя читанка",
+  "authors": [
+    "Крушельницький А."
+  ],
+  "year": "1922",
+  "country": {
+    "ru": "Украина",
+    "en": "Ukraine"
+  },
+  "languages": [
+    {
+      "ru": "Украинский",
+      "en": "Ukrainian"
+    }
+  ],
+  "place": "Kиiв, Вiдень, Львiв",
+  "publisher": "«Чайка» Украiнське Акцiйне Видавниче Товариство (Printed in Austria)",
+  "bibliography": "Крушельницький А. Третя читанка для третього року науки в Єдiнiй школi; для третьої кляси молодшої основної школи; для третьої кляси народної школи / Антiн Крушельницький. Малюнки: Юрка Вовка, Олени Кульчицькоi, Франца Пляхи i Юрка Русова. – Kиiв, Вiдень, Львiв: «Чайка» Украiнське Акцiйне Видавниче Товариство (Printed in Austria), 1922. – 199с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-2b116d551f93f94e9e33/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1F-yKgfk3dmAj-Mf0Ii7aGtkNVasV10Qr/view",
+  "scanPreview": "additions/book-drive-2b116d551f93f94e9e33/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Третя читанка",
+    "ru": "Скан издания «Третя читанка»"
+  }
+}

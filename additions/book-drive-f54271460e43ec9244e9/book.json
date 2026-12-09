@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-f54271460e43ec9244e9",
+  "title": "Русская грамота",
+  "authors": [
+    "Ананьев М."
+  ],
+  "year": "1908",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Ананьев М.Русская грамота: уроки чтения и письма. Ч. 1. Первый год обучения / сост. М. Ананьев. – Самарканд, 1908. – 30 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-f54271460e43ec9244e9/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1MRzbkGO6BP2hBkz7ShFP3v8TOc7sA8od/view",
+  "scanPreview": "additions/book-drive-f54271460e43ec9244e9/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Русская грамота",
+    "ru": "Скан издания «Русская грамота»"
+  }
+}

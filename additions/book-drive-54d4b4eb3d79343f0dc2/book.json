@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-54d4b4eb3d79343f0dc2",
+  "title": "ABC Buch oder kurze Anweisung",
+  "authors": [],
+  "year": "1803",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Stuttgart",
+  "publisher": "im Gebrüder Mantlerischen Berlage",
+  "bibliography": "ABC Buch oder kurze Anweisung für die Deutschen Schulen in dem Churfürstenthum Wirtemberg. – Stuttgart: im Gebrüder Mantlerischen Berlage, 1803. – 32 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-54d4b4eb3d79343f0dc2/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1LdwGPyYaqPKArtsrIxY-p7IgLYD50VEq/view",
+  "scanPreview": "additions/book-drive-54d4b4eb3d79343f0dc2/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of ABC Buch oder kurze Anweisung",
+    "ru": "Скан издания «ABC Buch oder kurze Anweisung»"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-8a768b963520ea41e5b4",
+  "title": "Le guide de l'enfance",
+  "authors": [],
+  "year": "1892",
+  "country": {
+    "ru": "Канада",
+    "en": "Canada"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "Lévis [Québec]",
+  "publisher": "Imprimerie Mercier & Cie",
+  "bibliography": "Le guide de l'enfance ou premier livre de lecture courante a l'usage des écoles primaries. – Treizieme edition. – Lévis [Québec]: Imprimerie Mercier & Cie, 1892. – 312 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-8a768b963520ea41e5b4/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1Oa6SRfNEWRTGex6f3oQLNPS3_q9HfNIZ/view",
+  "scanPreview": "additions/book-drive-8a768b963520ea41e5b4/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Le guide de l'enfance",
+    "ru": "Скан издания «Le guide de l'enfance»"
+  }
+}

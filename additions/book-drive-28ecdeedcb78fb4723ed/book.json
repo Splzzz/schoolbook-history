@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-28ecdeedcb78fb4723ed",
+  "title": "Азбука правописания Ч. 1-2",
+  "authors": [
+    "Тихомиров Д."
+  ],
+  "year": "1873",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Тихомиров Д. Азбука правописания. Сборник примеров и статей на главные правила правописания для диктовки и списывания / Д. Тихомиров. – 2 изд. исправленное и дополненное – Москва. 1873. – 71 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-28ecdeedcb78fb4723ed/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1X6ugH8ADd9hKcVDJZ749vf00yKlDSbxz/preview",
+  "scanPreview": "additions/book-drive-28ecdeedcb78fb4723ed/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Азбука правописания Ч. 1-2",
+    "ru": "Скан издания «Азбука правописания Ч. 1-2»"
+  }
+}

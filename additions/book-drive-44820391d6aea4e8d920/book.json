@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-44820391d6aea4e8d920",
+  "title": "Детский мир",
+  "authors": [
+    "Ушинский К. Д."
+  ],
+  "year": "1904",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Ушинский К. Д. Детский мир и хрестоматия: кн. для клас. чтения, приспособл. к постепен. умств. упражнениям и нагляд. знакомству с предметами природы : в 2-х ч. / сост. К. Д. Ушинский. Ч.1. – Изд. 39-е, пересмотр. Я. Н. Наумовым. – Санкт-Петербург, 1904. – 206 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-44820391d6aea4e8d920/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1IyED1Pulvba_ik5vA9gvZLlYZaQa_b1Q/view",
+  "scanPreview": "additions/book-drive-44820391d6aea4e8d920/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Детский мир",
+    "ru": "Скан издания «Детский мир»"
+  }
+}

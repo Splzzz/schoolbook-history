@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-c58425412015758af146",
+  "title": "Neu-eingerichtetes ABC Buchstabir",
+  "authors": [],
+  "year": "1739",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Jena",
+  "publisher": "Johann Christoph Cröcker",
+  "bibliography": "1739 Neu-eingerichtetes ABC Buchstabir- und Lese-Büchlein, Nachwelchem das Lesenauch der Zartesten Jugend Leicht und gründlich kan beygebracht warden. – Jena: Johann Christoph Cröcker, 1739. – 64 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-c58425412015758af146/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1v_XegJ3vwoucxIpJEhO5-xJQneq9bb2m/view",
+  "scanPreview": "additions/book-drive-c58425412015758af146/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Neu-eingerichtetes ABC Buchstabir",
+    "ru": "Скан издания «Neu-eingerichtetes ABC Buchstabir»"
+  }
+}

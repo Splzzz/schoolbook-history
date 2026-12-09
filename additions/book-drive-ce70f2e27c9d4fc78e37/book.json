@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-ce70f2e27c9d4fc78e37",
+  "title": "Краткое начертание русской истории",
+  "authors": [
+    "Погодин М. П."
+  ],
+  "year": "1838",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "тип. Н. Степанова",
+  "bibliography": "Погодин М. П. Краткое начертание русской истории: Сокращение гимназического курса / М. П. Погодин. – Москва: тип. Н. Степанова, 1838. – 114 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-ce70f2e27c9d4fc78e37/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1VhGDJ6uOBwnBiAXw8qYGB5lyBW84fopL/preview",
+  "scanPreview": "additions/book-drive-ce70f2e27c9d4fc78e37/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Краткое начертание русской истории",
+    "ru": "Скан издания «Краткое начертание русской истории»"
+  }
+}

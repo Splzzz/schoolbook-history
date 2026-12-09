@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-354e69012a42e362861c",
+  "title": "Курс скорописания",
+  "authors": [
+    "Половцов В."
+  ],
+  "year": "1847",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "в типографии военно-учебных заведений",
+  "bibliography": "Половцов В. Курс скорописания. – 2-е изд. – Санкт-Петербург: в типографии военно-учебных заведений, 1847. – 27 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-354e69012a42e362861c/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/19ld8RWQdlazJX1a5jwDY7I2XTYAbcBF0/preview",
+  "scanPreview": "additions/book-drive-354e69012a42e362861c/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Курс скорописания",
+    "ru": "Скан издания «Курс скорописания»"
+  }
+}

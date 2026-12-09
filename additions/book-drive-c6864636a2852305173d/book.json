@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-c6864636a2852305173d",
+  "title": "The illustrated primer",
+  "authors": [],
+  "year": "1856",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "Charlestown",
+  "publisher": "O. W. Hobbs., Mass",
+  "bibliography": "The illustrated primer. – Charlestown: O. W. Hobbs., Mass, 1856. – 16 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-c6864636a2852305173d/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1-gXTkRjeU0eNwra9WdYVbFj6RXlDm458/view",
+  "scanPreview": "additions/book-drive-c6864636a2852305173d/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The illustrated primer",
+    "ru": "Скан издания «The illustrated primer»"
+  }
+}

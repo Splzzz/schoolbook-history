@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-89637d3ab8bd52bb07f9",
+  "title": "Красный пахарь 19-е изд.",
+  "authors": [
+    "Кайданова О. В."
+  ],
+  "year": "1930",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва; Ленинград",
+  "publisher": "Госиздат",
+  "bibliography": "Кайданова О. В. Красный пахарь. Деревенский букварь для взрослых / сост. О. В. Кайданова, М. Поршнева при участии В. С. Костроминой, В. В. Чичибабиной, Е. П. Богословской и др.; под ред. А. Е. Азарова. – Изд. 19-е, стереопит. – Москва; Ленинград: Госиздат, 1930. – 48 с.: ил., портр.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-89637d3ab8bd52bb07f9/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/16jC0qAPyb0fZlZ3yxpu5O9KlGTqXUEGa/view",
+  "scanPreview": "additions/book-drive-89637d3ab8bd52bb07f9/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Красный пахарь 19-е изд.",
+    "ru": "Скан издания «Красный пахарь 19-е изд.»"
+  }
+}

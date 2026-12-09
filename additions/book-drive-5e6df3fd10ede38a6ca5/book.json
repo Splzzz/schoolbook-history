@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-5e6df3fd10ede38a6ca5",
+  "title": "Букварь для взрослых",
+  "authors": [
+    "Каминский Гр."
+  ],
+  "year": "1918",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Тула",
+  "publisher": "Типография Коммуна",
+  "bibliography": "Каминский Гр. Букварь для взрослых / Тульский отд. нар. образования; Григорий Каминский. – Тула: Типография Коммуна, 1918. – 50 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-5e6df3fd10ede38a6ca5/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/12aS7dh3WmOU2Krsmw5OwxSX6IDMezoMA/view",
+  "scanPreview": "additions/book-drive-5e6df3fd10ede38a6ca5/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь для взрослых",
+    "ru": "Скан издания «Букварь для взрослых»"
+  }
+}

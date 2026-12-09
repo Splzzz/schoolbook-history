@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-bc5b98e6747ee155acd1",
+  "title": "Neu eröffnetes, in Hundert Sprachen bestehendes ABC-Buch",
+  "authors": [
+    "Johann Friedrich Fritz"
+  ],
+  "year": "1743",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Leipzig",
+  "publisher": "Christian Friedrich Geßner",
+  "bibliography": "1743 Fritz J. F. Neu eröffnetes, in Hundert Sprachen bestehendes ABC-Buch / Johann Friedrich Fritz. – Leipzig: Christian Friedrich Geßner, 1743. – 160 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-bc5b98e6747ee155acd1/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1V-y7xSYrn8EMpWy85gsX5yUavRzlPZvq/view",
+  "scanPreview": "additions/book-drive-bc5b98e6747ee155acd1/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Neu eröffnetes, in Hundert Sprachen bestehendes ABC-Buch",
+    "ru": "Скан издания «Neu eröffnetes, in Hundert Sprachen bestehendes ABC-Buch»"
+  }
+}

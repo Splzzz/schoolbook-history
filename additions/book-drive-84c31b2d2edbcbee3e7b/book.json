@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-84c31b2d2edbcbee3e7b",
+  "title": "Fibel für den Schreiblefeunterricht",
+  "authors": [],
+  "year": "1852",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Düsseldorf",
+  "publisher": "Verlag von W.H. Scheller",
+  "bibliography": "Fibel für den Schreiblefeunterricht. Bearbeitet von Joh. Ranke. – Düsseldorf: Verlag von W.H. Scheller, 1852. – 48 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-84c31b2d2edbcbee3e7b/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/16dqIzgqfZDK61iNFlmGn9fZdOpyQcWmG/view",
+  "scanPreview": "additions/book-drive-84c31b2d2edbcbee3e7b/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Fibel für den Schreiblefeunterricht",
+    "ru": "Скан издания «Fibel für den Schreiblefeunterricht»"
+  }
+}

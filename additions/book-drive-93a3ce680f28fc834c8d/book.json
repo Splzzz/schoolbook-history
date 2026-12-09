@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-93a3ce680f28fc834c8d",
+  "title": "Солнышко",
+  "authors": [
+    "Поляков В."
+  ],
+  "year": "1923",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва; Петроград",
+  "publisher": "Государственное издательство",
+  "bibliography": "Поляков В. Г.Солнышко. Букварь для обучения детей чтению и письму: С картинками для живых бесед и составления рассказов / В. Г. Поляков. – Москва; Петроград: Государственное издательство, 1923. – 72с. (Учебники и учебные пособия для школ I и II ступени).",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-93a3ce680f28fc834c8d/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1pPFWomK-lJeDlEcobMkmkoXgoiM8RQfj/view",
+  "scanPreview": "additions/book-drive-93a3ce680f28fc834c8d/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Солнышко",
+    "ru": "Скан издания «Солнышко»"
+  }
+}

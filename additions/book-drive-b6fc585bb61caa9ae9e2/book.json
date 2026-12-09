@@ -1,0 +1,31 @@
+{
+  "id": "book-drive-b6fc585bb61caa9ae9e2",
+  "title": "New Primer",
+  "authors": [
+    "Hervey W. L.",
+    "Hix M."
+  ],
+  "year": "1920",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "New York, Chicago, Boston, Toronto",
+  "publisher": "Longmans, Green & Co.",
+  "bibliography": "Hervey W. L., Hix M. New Primer. The Horace Mann Readers / Walter L. Hervey, Melvin Hix. – New York, Chicago, Boston, Toronto: Longmans, Green & Co., 1920. – 124 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-b6fc585bb61caa9ae9e2/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/15KGGSEoG0VMnV-UxTOJ-rm91RanevdOm/view",
+  "scanPreview": "additions/book-drive-b6fc585bb61caa9ae9e2/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of New Primer",
+    "ru": "Скан издания «New Primer»"
+  }
+}

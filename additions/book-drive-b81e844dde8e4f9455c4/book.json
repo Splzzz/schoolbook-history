@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-b81e844dde8e4f9455c4",
+  "title": "Главнейшие события русской истории. Т. 6-7",
+  "authors": [
+    "Попов А. Д."
+  ],
+  "year": "1905",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "тип. В. В. Комарова",
+  "bibliography": "Попов А. Д. Главнейшие события русской истории церковной и гражданской: сборник для народного и школьного чтения / сост. А. Попов; ред. В. И. Шемякин. – Санкт-Петербург: тип. В. В. Комарова, 1905. – Т. 6-7. – 159, [3] с. ; 190, [4] с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-b81e844dde8e4f9455c4/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1c5B8q760UDY34YLIIBKfyfVEJ7oil93x/preview",
+  "scanPreview": "additions/book-drive-b81e844dde8e4f9455c4/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Главнейшие события русской истории. Т. 6-7",
+    "ru": "Скан издания «Главнейшие события русской истории. Т. 6-7»"
+  }
+}

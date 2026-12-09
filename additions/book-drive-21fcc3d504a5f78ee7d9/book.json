@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-21fcc3d504a5f78ee7d9",
+  "title": "Начальные правила русской грамматики",
+  "authors": [
+    "Греч Н. И."
+  ],
+  "year": "1842",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "тип. издателя",
+  "bibliography": "Греч Н. И. Начальные правила русской грамматики, изданные Николаем Гречем. – 9-е изд. – Санкт-Петербург: тип. издателя, 1842. – [4], 144 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-21fcc3d504a5f78ee7d9/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1WMiGnz-OkWoGjA85ly3i7PdISwvu2USH/preview",
+  "scanPreview": "additions/book-drive-21fcc3d504a5f78ee7d9/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Начальные правила русской грамматики",
+    "ru": "Скан издания «Начальные правила русской грамматики»"
+  }
+}

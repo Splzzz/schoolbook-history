@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-4d1fbc852e7f660a8082",
+  "title": "Букварь для рабочих",
+  "authors": [],
+  "year": "1920",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Кременчуг",
+  "publisher": "Кременчугский отдел нар. образования",
+  "bibliography": "Букварь для рабочих. – Кременчуг: Кременчугский отдел нар. образования, 1920. – 16 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-4d1fbc852e7f660a8082/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1pL4QveB47Mx2avBACxjFJ3o1RqvREc17/view",
+  "scanPreview": "additions/book-drive-4d1fbc852e7f660a8082/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь для рабочих",
+    "ru": "Скан издания «Букварь для рабочих»"
+  }
+}

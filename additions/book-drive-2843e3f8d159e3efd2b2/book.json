@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-2843e3f8d159e3efd2b2",
+  "title": "В новой школе",
+  "authors": [
+    "Соловьева Е. Е."
+  ],
+  "year": "1929",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва; Ленинград",
+  "publisher": "Гос. изд-во",
+  "bibliography": "Соловьева Е.Е. и др. В новой школе: Книга для работы во второй группе городской школы / Е. Е. Соловьева, В. И. Волынская, А. М. Смирнова, А. А. Бурмакина, Н. Н. Щепетова, Л. П. Богоявленский. – Москва; Ленинград: Гос. изд-во, 1929. – 383 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-2843e3f8d159e3efd2b2/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1GYXDHzcqY2CeNQrVyqAoYo4MwgC_Te2d/preview",
+  "scanPreview": "additions/book-drive-2843e3f8d159e3efd2b2/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of В новой школе",
+    "ru": "Скан издания «В новой школе»"
+  }
+}

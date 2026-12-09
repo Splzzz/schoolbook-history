@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-4f0f639cb0b8b2f74ca6",
+  "title": "Nouvel abécédaire",
+  "authors": [],
+  "year": "1877",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "Limoges",
+  "publisher": "Eugene Ardant",
+  "bibliography": "Nouvel abécédaire des petits enfants avec gravures. – Limoges: Eugene Ardant, 1877. – 36 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-4f0f639cb0b8b2f74ca6/preview.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1SjMOaYk4-OwG3C4PwXAkHp1nto-mj5dY/view",
+  "scanPreview": "additions/book-drive-4f0f639cb0b8b2f74ca6/preview.jpg",
+  "coverAlt": {
+    "en": "Scan of Nouvel abécédaire",
+    "ru": "Скан издания «Nouvel abécédaire»"
+  }
+}

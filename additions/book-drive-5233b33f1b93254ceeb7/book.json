@@ -1,0 +1,34 @@
+{
+  "id": "book-drive-5233b33f1b93254ceeb7",
+  "title": "Букварь",
+  "authors": [
+    "Байбуртлы Я. Н. С."
+  ],
+  "year": "1926",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    },
+    {
+      "ru": "Крымскотатарский",
+      "en": "Crimean Tatar"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Байбуртлы Я. Н. С. Букварь / Я. Н. С. Бабуртлы. – Симферополь, 1926. – 32с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-5233b33f1b93254ceeb7/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1y0eXXD1wOWuR5aAOfnUTwMXnqGA-TMTO/view",
+  "scanPreview": "additions/book-drive-5233b33f1b93254ceeb7/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь",
+    "ru": "Скан издания «Букварь»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-a0c6dace7b5736130be8",
+  "title": "Новая русская азбука",
+  "authors": [
+    "Владимирова А. К."
+  ],
+  "year": "1880",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Тип. В. Ф. Демакова",
+  "bibliography": "Владимирова А. К. Новая русская азбука с картинками / сост. по раз. источникам А. К. Владимировой. – Санкт-Петербург: Тип. В. Ф. Демакова, 1880. – [4], 152 с. : ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-a0c6dace7b5736130be8/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1MAUg64sdidDqPCcHiZEFQonxOoRQuH4-/view",
+  "scanPreview": "additions/book-drive-a0c6dace7b5736130be8/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Новая русская азбука",
+    "ru": "Скан издания «Новая русская азбука»"
+  }
+}

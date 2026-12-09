@@ -1,0 +1,31 @@
+{
+  "id": "book-drive-277a671233d52e95ebee",
+  "title": "Good English. Book Two",
+  "authors": [
+    "Elson W. H.",
+    "Lynch C."
+  ],
+  "year": "1917",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "Chicago",
+  "publisher": "Scott, Foresman and Co",
+  "bibliography": "Elson W. H., Lynch C. Good English oral and written. Book Two / William H. Elson, Clara E. Lynch. – Chicago: Scott, Foresman and Co, 1917. – 336 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-277a671233d52e95ebee/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1AM4n2aBuPF02OsuxcBdZhDQ3_qYkL6rC/view",
+  "scanPreview": "additions/book-drive-277a671233d52e95ebee/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Good English. Book Two",
+    "ru": "Скан издания «Good English. Book Two»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-3b869409cde462556c21",
+  "title": "Пропись, показывающая красоту российского письма",
+  "authors": [
+    "Решетников А. Г."
+  ],
+  "year": "1796",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Иждивен. Х. Ридигера и Хр. Клаудия",
+  "bibliography": "Решетников А. Г. Пропись, показывающая красоту российского письма / А. Г. Решетников. – Москва: Иждивен. Х. Ридигера и Хр. Клаудия, 1796. – 38 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-3b869409cde462556c21/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1yQCDCWTqufW_cJVqXBOAGQSnsL7Gu8jJ/view",
+  "scanPreview": "additions/book-drive-3b869409cde462556c21/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Пропись, показывающая красоту российского письма",
+    "ru": "Скан издания «Пропись, показывающая красоту российского письма»"
+  }
+}

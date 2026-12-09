@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-e9599ec93c4ffb78703c",
+  "title": "Viertes Lesebüchlein",
+  "authors": [],
+  "year": "1858",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Strassburg",
+  "publisher": "bei Wittwe Berger- Levrault und Sohn",
+  "bibliography": "Viertes Lesebüchlein. – Strassburg: bei Wittwe Berger- Levrault und Sohn, 1858. – 158 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-e9599ec93c4ffb78703c/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1IwJlXH5sFlN2RejZENNw2hPPvbHCG6dn/view",
+  "scanPreview": "additions/book-drive-e9599ec93c4ffb78703c/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Viertes Lesebüchlein",
+    "ru": "Скан издания «Viertes Lesebüchlein»"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "book-drive-b11b2315e676dee4b880",
+  "title": "К свету. Букварь для взрослых",
+  "authors": [
+    "Зеленко В. А.",
+    "Г. Тумим"
+  ],
+  "year": "1919",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Петроград",
+  "publisher": "Начатки знаний",
+  "bibliography": "Зеленко В. А. К свету. Букварь для взрослых / В. А. Зеленко, Г. Тумим. – Петроград: Начатки знаний, 1919. – 31 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-b11b2315e676dee4b880/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1Hkm_DHqaYkxdDjDCqmGNPMuD3du1_pxX/view",
+  "scanPreview": "additions/book-drive-b11b2315e676dee4b880/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of К свету. Букварь для взрослых",
+    "ru": "Скан издания «К свету. Букварь для взрослых»"
+  }
+}

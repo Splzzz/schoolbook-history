@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-9dfb957e4078b61e5c52",
+  "title": "Catechismus",
+  "authors": [
+    "[Trubar Primož (Truber Primus)]"
+  ],
+  "year": "1555",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Словенский",
+      "en": "Slovenian"
+    }
+  ],
+  "place": "Tübingen",
+  "publisher": "[Ulrich Morhart]",
+  "bibliography": "Catechismus: v slouenskim iesiku sano kratko sastopno islago. inu ene molytue tar nauuki boshy. vseti is zhistiga suetiga pisma / [Trubar Primož (Truber Primus)]. – Tübingen: [Ulrich Morhart], 1555. – [218] s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-9dfb957e4078b61e5c52/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1tWDjUyzDAbZeJo2A7Ew_XJ9RIl2nP82h/view",
+  "scanPreview": "additions/book-drive-9dfb957e4078b61e5c52/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Catechismus",
+    "ru": "Скан издания «Catechismus»"
+  }
+}

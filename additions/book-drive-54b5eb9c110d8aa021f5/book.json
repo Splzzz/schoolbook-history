@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-54b5eb9c110d8aa021f5",
+  "title": "The Children’s Primer",
+  "authors": [
+    "Cyr E. M."
+  ],
+  "year": "1905",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "Sacramento",
+  "publisher": "W.W. Shannon, Superintendent State Printing",
+  "bibliography": "Cyr E. M. The Children’s Primer. Compiled by the State Text-Book Committee and Approved by the State Board of Education / Ellen M. Cyr. – Sacramento: W.W. Shannon, Superintendent State Printing, 1905. – 108 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-54b5eb9c110d8aa021f5/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1hlkxCdKnY11aM7VhdC41XxApmXhG_dmI/view",
+  "scanPreview": "additions/book-drive-54b5eb9c110d8aa021f5/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The Children’s Primer",
+    "ru": "Скан издания «The Children’s Primer»"
+  }
+}

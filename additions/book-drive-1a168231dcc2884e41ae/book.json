@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-1a168231dcc2884e41ae",
+  "title": "Азбучка-незабудочка",
+  "authors": [],
+  "year": "1866",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "[Б. м.]",
+  "publisher": "Литогр. П. Душенкова",
+  "bibliography": "Азбучка-незабудочка. Забава и польза для детей. – [Б. м.]: Литогр. П. Душенкова, 1866. – 2 открытых л.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-1a168231dcc2884e41ae/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1TmnKZQsjvek6_to757sFu1CCl_4qczyh/view",
+  "scanPreview": "additions/book-drive-1a168231dcc2884e41ae/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Азбучка-незабудочка",
+    "ru": "Скан издания «Азбучка-незабудочка»"
+  }
+}

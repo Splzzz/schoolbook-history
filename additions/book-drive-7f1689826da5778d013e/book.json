@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-7f1689826da5778d013e",
+  "title": "Abecedika ali Plateltof",
+  "authors": [
+    "Pohlin M."
+  ],
+  "year": "1813",
+  "country": {
+    "ru": "Словения",
+    "en": "Slovenia"
+  },
+  "languages": [
+    {
+      "ru": "Словенский",
+      "en": "Slovenian"
+    }
+  ],
+  "place": "V’ Ljublani",
+  "publisher": "Adam Heinrich Hohn",
+  "bibliography": "Pohlin M. Abecedika ali Plateltof sa taiste, katiri se otte Krajnsku brati navuzhiti / Marko Pohlin. – V’ Ljublani: Adam Heinrich Hohn, 1813. – 32 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-7f1689826da5778d013e/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1ZFNYZp3wAPxUf7v_mRCm1fDGAwgZ5YT9/view",
+  "scanPreview": "additions/book-drive-7f1689826da5778d013e/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Abecedika ali Plateltof",
+    "ru": "Скан издания «Abecedika ali Plateltof»"
+  }
+}

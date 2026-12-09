@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-21598f8f4001e94d69bf",
+  "title": "Краткая всеобщая география",
+  "authors": [
+    "Ободовский А."
+  ],
+  "year": "1852",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "в типографии Императорской Академии Наук",
+  "bibliography": "Ободовский А. Краткая всеобщая география. – изд. 2-е. – Санкт-Петербург: в типографии Императорской Академии Наук, 1852. – 242 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-21598f8f4001e94d69bf/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/18_2-8So_fycl-MwezdFfPrS8DWsOVGU_/view",
+  "scanPreview": "additions/book-drive-21598f8f4001e94d69bf/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Краткая всеобщая география",
+    "ru": "Скан издания «Краткая всеобщая география»"
+  }
+}

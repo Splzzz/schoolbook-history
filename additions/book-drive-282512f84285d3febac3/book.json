@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-282512f84285d3febac3",
+  "title": "Пионер",
+  "authors": [
+    "Сверчков И."
+  ],
+  "year": "1924",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Ленинград",
+  "publisher": "Госиздат",
+  "bibliography": "Сверчков И. Пионер. Детский букварь: со 130 рис. / И. Сверчков; худож. Симаков. – Ленинград: Госиздат, 1924. – 86 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-282512f84285d3febac3/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1XacLvEupgvwAGqdBiYXczp8E9uSPw0Rq/view",
+  "scanPreview": "additions/book-drive-282512f84285d3febac3/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Пионер",
+    "ru": "Скан издания «Пионер»"
+  }
+}

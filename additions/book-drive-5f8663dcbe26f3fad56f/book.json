@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-5f8663dcbe26f3fad56f",
+  "title": "Новейшая российская азбука",
+  "authors": [
+    "Васин"
+  ],
+  "year": "1917",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Тип. т-ва И. Д. Сытина",
+  "bibliography": "Васин. Новейшая российская азбука с картинами / сост. [учитель] Васин. – Москва: Тип. т-ва И. Д. Сытина, 1917. – 40 с. – На обл.: Азбука золотая.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-5f8663dcbe26f3fad56f/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1GgZUU6fl-1PmWQneWfUoMY4Q-rNOHjoM/view",
+  "scanPreview": "additions/book-drive-5f8663dcbe26f3fad56f/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Новейшая российская азбука",
+    "ru": "Скан издания «Новейшая российская азбука»"
+  }
+}

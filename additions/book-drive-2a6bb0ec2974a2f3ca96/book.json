@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-2a6bb0ec2974a2f3ca96",
+  "title": "Звуковой букварь",
+  "authors": [
+    "Глинка С. В."
+  ],
+  "year": "1896",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "т-во скоропеч. А.А. Левенсон",
+  "bibliography": "Глинка С.В. Звуковой букварь / С.В. Глинка. – Москва: т-во скоропеч. А.А. Левенсон, 1896. – 22 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-2a6bb0ec2974a2f3ca96/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1qSojoGn8CymnWmB4YLy-EAWTt-kTvEi6/view",
+  "scanPreview": "additions/book-drive-2a6bb0ec2974a2f3ca96/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Звуковой букварь",
+    "ru": "Скан издания «Звуковой букварь»"
+  }
+}

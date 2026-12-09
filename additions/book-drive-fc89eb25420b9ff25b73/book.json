@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-fc89eb25420b9ff25b73",
+  "title": "Антирелигиозная азбука",
+  "authors": [],
+  "year": "1933",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва, Ленинград",
+  "publisher": "Утильбюро Изогиза",
+  "bibliography": "Антирелигиозная азбука / Ред. Ширяева. – Москва, Ленинград: Утильбюро Изогиза, 1933. – 12л.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-fc89eb25420b9ff25b73/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1zZ344ezNxVp1SAStr_hcRng9KrjPGper/view",
+  "scanPreview": "additions/book-drive-fc89eb25420b9ff25b73/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Антирелигиозная азбука",
+    "ru": "Скан издания «Антирелигиозная азбука»"
+  }
+}

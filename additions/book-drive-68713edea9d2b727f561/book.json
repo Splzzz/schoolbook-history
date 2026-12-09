@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-68713edea9d2b727f561",
+  "title": "Первая книжка",
+  "authors": [
+    "Соловьев-Несмелов Н. А."
+  ],
+  "year": "1875",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт- Петербург",
+  "publisher": "Типография А. М. Котомина",
+  "bibliography": "Соловьев-Несмелов Н. А. Первая книжка для детского пения / Н. А. Соловьев-Несмелов. – Санкт- Петербург: Типография А. М. Котомина, 1875. – 76 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-68713edea9d2b727f561/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1BmLqi4_lLbEHvmvvi4suB5JujV3arJ2z/preview",
+  "scanPreview": "additions/book-drive-68713edea9d2b727f561/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Первая книжка",
+    "ru": "Скан издания «Первая книжка»"
+  }
+}

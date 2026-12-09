@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-44b9265c473795b318a4",
+  "title": "Alphabet illustré de la Société des dictionnaires",
+  "authors": [
+    "Landais N."
+  ],
+  "year": "1837",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "Paris",
+  "publisher": "au bureau central des dictionnaires et imprimerie de D’Urtubie, Worms et Comp.",
+  "bibliography": "Landais N. Alphabet illustré de la Société des dictionnaires / Napoleon Landais. – Paris: au bureau central des dictionnaires et imprimerie de D’Urtubie, Worms et Comp.,1837. – 130 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-44b9265c473795b318a4/preview.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1sz46G6adknywLzThLy-SKnBjTICJnJid/view",
+  "scanPreview": "additions/book-drive-44b9265c473795b318a4/preview.jpg",
+  "coverAlt": {
+    "en": "Scan of Alphabet illustré de la Société des dictionnaires",
+    "ru": "Скан издания «Alphabet illustré de la Société des dictionnaires»"
+  }
+}

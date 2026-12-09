@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-2499cdca1015f132fc6a",
+  "title": "Abécédaire des arts et métiers orné de figures",
+  "authors": [],
+  "year": "1842",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "Paris",
+  "publisher": "publication Langlumé et Peltier, imprimerie de J.-B. Gros",
+  "bibliography": "Abécédaire des arts et métiers orné de figures. – Paris: publication Langlumé et Peltier, imprimerie de J.-B. Gros, 1842. – 48p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-2499cdca1015f132fc6a/preview.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1s4BVKDbXvepsxcWoJsVEbEf3l9P9Z9Ca/view",
+  "scanPreview": "additions/book-drive-2499cdca1015f132fc6a/preview.jpg",
+  "coverAlt": {
+    "en": "Scan of Abécédaire des arts et métiers orné de figures",
+    "ru": "Скан издания «Abécédaire des arts et métiers orné de figures»"
+  }
+}

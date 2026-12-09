@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-a4840b767745fdf56b01",
+  "title": "Букварь для взрослых",
+  "authors": [],
+  "year": "1920",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Омск",
+  "publisher": "изд. Сибирского отдела народного образования",
+  "bibliography": "Букварь для взрослых. – Омск: изд. Сибирского отдела народного образования, 1920. – 24 с. – (Серия В. Учебники и руководства; № 3).",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-a4840b767745fdf56b01/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1TyuFiDS3vTrjnXuUkJTBkUSYva2nfEF7/view",
+  "scanPreview": "additions/book-drive-a4840b767745fdf56b01/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь для взрослых",
+    "ru": "Скан издания «Букварь для взрослых»"
+  }
+}

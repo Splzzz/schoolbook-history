@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-94da8d0261d74b722963",
+  "title": "Bluemegärtli. Erstes Lesebuch",
+  "authors": [
+    "Lesebuch-Komission SHG"
+  ],
+  "year": "1939",
+  "country": {
+    "ru": "Чехия",
+    "en": "Czechia"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Zürich",
+  "publisher": "Zollikofer & Co.",
+  "bibliography": "Bluemegärtli. Erstes Lesebuch / Lesebuch-Komission SHG. – Zürich: Zollikofer & Co., Buchdruckerei, 1939. – 48 s.",
+  "keywords": [],
+  "pdf": "",
+  "cloudUrl": "https://drive.google.com/file/d/1ezWru2VP3paJOg5Rzv-FAJmKE3qL4O3-/view",
+  "cover": "additions/book-drive-94da8d0261d74b722963/copy.jpg",
+  "scanPreview": "additions/book-drive-94da8d0261d74b722963/copy.jpg",
+  "coverAlt": {
+    "ru": "Изображение издания «Bluemegärtli. Erstes Lesebuch»",
+    "en": "Image from Bluemegärtli. Erstes Lesebuch"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-a533c7220d434914a446",
+  "title": "Читай по картинкам",
+  "authors": [
+    "Борин Я. В."
+  ],
+  "year": "1916",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Т-во И. Д. Сытина",
+  "bibliography": "Борин Я. В. Читай по картинкам: букварь для обучения детей и взрослых нач. грамоте / cост. Я. В. Борин. – Москва: Т-во И. Д. Сытина, 1916. – 60, [3] с. : ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-a533c7220d434914a446/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1OwHQFuc0mM4cPwISUP8Q3dbe5B5jytmQ/view",
+  "scanPreview": "additions/book-drive-a533c7220d434914a446/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Читай по картинкам",
+    "ru": "Скан издания «Читай по картинкам»"
+  }
+}

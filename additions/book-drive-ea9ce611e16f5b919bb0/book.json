@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-ea9ce611e16f5b919bb0",
+  "title": "Друг детей",
+  "authors": [],
+  "year": "1874",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "[Стрельцов]",
+  "bibliography": "Друг детей. Русская азбука для обучения чтению и письму юношества. С картинами / рис. худож. В. П. Рыбинского. – Москва: [Стрельцов], 1874. – 128 с., 9 л. фронт., ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-ea9ce611e16f5b919bb0/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1bTDCl-eiIHfgQnFRHcUCAebVVRUq517k/view",
+  "scanPreview": "additions/book-drive-ea9ce611e16f5b919bb0/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Друг детей",
+    "ru": "Скан издания «Друг детей»"
+  }
+}

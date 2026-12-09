@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-21c73a74e36ed44c63a4",
+  "title": "Neue Silhouetten- fibel",
+  "authors": [],
+  "year": "1859",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Breslau",
+  "publisher": "Verlag von Eduard Grewendt",
+  "bibliography": "Neue Silhouetten- fibel für artige Kinder. Im original mit der Scheere geschnitzt von Barl Fröhlich. – Breslau: Verlag von Eduard Grewendt, 1859 (fragment).",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-21c73a74e36ed44c63a4/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1I5ZHQY3ymiAtkJF4FyAtwWGh20IFn5o1/view",
+  "scanPreview": "additions/book-drive-21c73a74e36ed44c63a4/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Neue Silhouetten- fibel",
+    "ru": "Скан издания «Neue Silhouetten- fibel»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-f78a6cacc819c3fd92fb",
+  "title": "Азбука в картинках",
+  "authors": [
+    "Тулупов Н. В."
+  ],
+  "year": "1918",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "изд. И.Д. Сытина",
+  "bibliography": "Тулупов Н.В. Азбука в картинках: Для домашнего обучения: Более 400 рис.: Чтение. Письмо. Картинки для бесед / Сост. Н.Тулупов. – 26-е изд. – Москва: изд. И.Д. Сытина, 1918. – 52 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-f78a6cacc819c3fd92fb/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/16OFGeriDpkmIEIIvJjuXsJJvkcCJt0k9/view",
+  "scanPreview": "additions/book-drive-f78a6cacc819c3fd92fb/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Азбука в картинках",
+    "ru": "Скан издания «Азбука в картинках»"
+  }
+}

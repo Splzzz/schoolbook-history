@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-a655ad6b26284c686211",
+  "title": "Abécédaire des petites demoiselles",
+  "authors": [],
+  "year": "1811",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "Paris",
+  "publisher": "P. Blanchard et Compie",
+  "bibliography": "Abécédaire des petites demoiselles, avec des leçons tirées de leurs jeux et de leurs occupations ordinaires, et orné de jolies figures. – Paris: P. Blanchard et Compie, 1811. – 72 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-a655ad6b26284c686211/preview.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1zmRhvWYxALECmzdXMS-sBAWeoTeW3-f-/view",
+  "scanPreview": "additions/book-drive-a655ad6b26284c686211/preview.jpg",
+  "coverAlt": {
+    "en": "Scan of Abécédaire des petites demoiselles",
+    "ru": "Скан издания «Abécédaire des petites demoiselles»"
+  }
+}

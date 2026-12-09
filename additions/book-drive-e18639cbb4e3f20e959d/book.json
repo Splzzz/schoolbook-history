@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-e18639cbb4e3f20e959d",
+  "title": "Deutsches Lesebuch",
+  "authors": [],
+  "year": "1918",
+  "country": {
+    "ru": "Австрия",
+    "en": "Austria"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Wien",
+  "publisher": "Pichlers Witwe & Sohn",
+  "bibliography": "Deutsches Lesebuch für allgemeine österreichische Volksschulen. 1. Fibel. – Wien: Pichlers Witwe & Sohn, 1918. – 103 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-e18639cbb4e3f20e959d/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1MWruWZRw0Lib9P8-53Ytn09a3wAtHxsU/view",
+  "scanPreview": "additions/book-drive-e18639cbb4e3f20e959d/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Deutsches Lesebuch",
+    "ru": "Скан издания «Deutsches Lesebuch»"
+  }
+}

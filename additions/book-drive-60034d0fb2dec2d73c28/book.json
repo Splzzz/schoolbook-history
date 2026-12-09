@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-60034d0fb2dec2d73c28",
+  "title": "The American Primary Spelling book",
+  "authors": [
+    "Samuel Thomas Worcester"
+  ],
+  "year": "1833",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "Boston",
+  "publisher": "Lilly, Wait, Colman, and Holden",
+  "bibliography": "Worcester Samuel Thomas The American Primary Spelling book. – Boston: Lilly, Wait, Colman, and Holden, 1833 – 102 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-60034d0fb2dec2d73c28/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1H8FICFF9pZR5jXjfBUr6SSP3DrgyC-Dr/view",
+  "scanPreview": "additions/book-drive-60034d0fb2dec2d73c28/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The American Primary Spelling book",
+    "ru": "Скан издания «The American Primary Spelling book»"
+  }
+}

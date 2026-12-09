@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-35265ac928d62bad9a36",
+  "title": "Азбука для малолетних детей",
+  "authors": [],
+  "year": "1828",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Тип. Глазунова",
+  "bibliography": "Азбука для малолетних детей с молитвами, нравоучениями, правилами о соблюдении здоровья и стихотворениями. – Санкт-Петербург: Тип. Глазунова, 1828. – 48 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-35265ac928d62bad9a36/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1sZU83xkQq6kbatYetwMPifLp-Ztgz2ED/view",
+  "scanPreview": "additions/book-drive-35265ac928d62bad9a36/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Азбука для малолетних детей",
+    "ru": "Скан издания «Азбука для малолетних детей»"
+  }
+}

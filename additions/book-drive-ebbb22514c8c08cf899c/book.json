@@ -1,0 +1,32 @@
+{
+  "id": "book-drive-ebbb22514c8c08cf899c",
+  "title": "Сокращенный букварь для чуваш",
+  "authors": [],
+  "year": "1911",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    },
+    {
+      "ru": "Чувашский",
+      "en": "Chuvash"
+    }
+  ],
+  "place": "Симбирск",
+  "publisher": "типо-лит. Губернского правления",
+  "bibliography": "Сокращенный букварь для чуваш с присоединением русской азбуки. – изд. 21-е – Симбирск: типо-лит. Губернского правления, 1911. – 32с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-ebbb22514c8c08cf899c/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1GmnWq8fAxXCctx7UMaqh6sSLhZ1PiTTY/view",
+  "scanPreview": "additions/book-drive-ebbb22514c8c08cf899c/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Сокращенный букварь для чуваш",
+    "ru": "Скан издания «Сокращенный букварь для чуваш»"
+  }
+}

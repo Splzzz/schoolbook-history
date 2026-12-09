@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-7ef9dae6e48a27112417",
+  "title": "Руска читанка",
+  "authors": [
+    "Ковальскїй В."
+  ],
+  "year": "1852",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Украинский",
+      "en": "Ukrainian"
+    }
+  ],
+  "place": "Вена",
+  "publisher": "Тископечетано накладом правительства",
+  "bibliography": "Ковальскїй В. Руска читанка для нижшой гимназїи. Часть первая / Василїй Ковальскїй. – в Вѣдии: Тископечетано накладом правительства, 1852. – 368 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-7ef9dae6e48a27112417/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1wcUwmEFaSZdmXPE15IHXNWy-E-h3ic-A/view",
+  "scanPreview": "additions/book-drive-7ef9dae6e48a27112417/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Руска читанка",
+    "ru": "Скан издания «Руска читанка»"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-2e5af4706e57b0a2c64a",
+  "title": "Graded literature readers. Sixth book",
+  "authors": [],
+  "year": "1901",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "New York",
+  "publisher": "Maynard Merrill & Co",
+  "bibliography": "Graded literature readers. Sixth book / Ed. H. P. Judson, I. C. Bender. – New York: Maynard Merrill & Co, 1901. – 256 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-2e5af4706e57b0a2c64a/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/13GMqlwGH0YERmyi08kjnhbrv9ZO6AC_B/view",
+  "scanPreview": "additions/book-drive-2e5af4706e57b0a2c64a/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Graded literature readers. Sixth book",
+    "ru": "Скан издания «Graded literature readers. Sixth book»"
+  }
+}

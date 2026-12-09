@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-55cdc42b2edfa096d0f7",
+  "title": "Cvetnik. Berilo za slovensko mladino. Pervi del.",
+  "authors": [
+    "Janežič A."
+  ],
+  "year": "1876",
+  "country": {
+    "ru": "Австрия",
+    "en": "Austria"
+  },
+  "languages": [
+    {
+      "ru": "Словенский",
+      "en": "Slovenian"
+    }
+  ],
+  "place": "V Celovcu",
+  "publisher": "Klagenfurt am Wörthersee: Družba sv. Mohora",
+  "bibliography": "Janežič A. Cvetnik. Berilo za slovensko mladino. Pervi del. / Anton Janežič. – V Celovcu: Klagenfurt am Wörthersee: Družba sv. Mohora, 1876. – 174 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-55cdc42b2edfa096d0f7/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1oxGyTLpcqZu9QcbIZqf2-ViVAjFCauiG/view",
+  "scanPreview": "additions/book-drive-55cdc42b2edfa096d0f7/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Cvetnik. Berilo za slovensko mladino. Pervi del.",
+    "ru": "Скан издания «Cvetnik. Berilo za slovensko mladino. Pervi del.»"
+  }
+}

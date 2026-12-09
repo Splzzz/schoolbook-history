@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-80e3743d5a1b2d1808b8",
+  "title": "The Cyr Readers. Book three",
+  "authors": [
+    "Cyr E. M."
+  ],
+  "year": "1901",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "Boston",
+  "publisher": "Ginn & Company",
+  "bibliography": "Cyr E. M. The Cyr Readers. Arranged by grades. Book three / Ellen M. Cyr. – Boston: Ginn & Company, 1901. – 206 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-80e3743d5a1b2d1808b8/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1CKPnanr2fkcDlOmo6piJdyW40cIBR4xb/view",
+  "scanPreview": "additions/book-drive-80e3743d5a1b2d1808b8/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The Cyr Readers. Book three",
+    "ru": "Скан издания «The Cyr Readers. Book three»"
+  }
+}

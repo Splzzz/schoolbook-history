@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-7277601115ddcf8da01e",
+  "title": "Азбука в картинках",
+  "authors": [
+    "Литвиненко П. Е."
+  ],
+  "year": "1909",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "И. Кнебель",
+  "bibliography": "Литвиненко П. Е. Азбука в картинках по наглядно-звуковому методу / сост. П. Е. Литвиненко. – Москва: И. Кнебель, [1909]. – [15] с. : цв.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-7277601115ddcf8da01e/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/13aS4CUueMwnFKh_P3iGyIs_XUGNewkAU/view",
+  "scanPreview": "additions/book-drive-7277601115ddcf8da01e/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Азбука в картинках",
+    "ru": "Скан издания «Азбука в картинках»"
+  }
+}

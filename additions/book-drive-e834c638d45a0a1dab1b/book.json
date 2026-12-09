@@ -1,0 +1,31 @@
+{
+  "id": "book-drive-e834c638d45a0a1dab1b",
+  "title": "Unser Erstes Buch",
+  "authors": [
+    "Heeger J.",
+    "Legrün A."
+  ],
+  "year": "1924",
+  "country": {
+    "ru": "Австрия",
+    "en": "Austria"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Wien; Leipzig; New York",
+  "publisher": "Deutscher Verlag für Jugend und Volk",
+  "bibliography": "Heeger J., Legrün A. Unser Erstes Buch / [Johann] Heeger, [Alois] Legrün. – Wien; Leipzig; New York: Deutscher Verlag für Jugend und Volk, 1924. – 82 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-e834c638d45a0a1dab1b/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1HzEaYle4UqhG5pZLlkQWwOLf5IAf5cQQ/view",
+  "scanPreview": "additions/book-drive-e834c638d45a0a1dab1b/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Unser Erstes Buch",
+    "ru": "Скан издания «Unser Erstes Buch»"
+  }
+}

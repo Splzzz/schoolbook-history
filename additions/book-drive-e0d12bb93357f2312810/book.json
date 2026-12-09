@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-e0d12bb93357f2312810",
+  "title": "Ein Büchlein für die Jugend",
+  "authors": [
+    "Aurbacher L."
+  ],
+  "year": "1834",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "München",
+  "publisher": "verlag Johann Friedrich Cotta",
+  "bibliography": "Aurbacher L. Ein Büchlein für die Jugend: enthaltend die Legende von Placidus und seiner Familie, das Märchen von Marien-Kind, die Volkssagen vom Untersberg, nebst vielen andern erbaulichen und ergötzlichen Historien / Ludwig Aurbacher. – München: verlag Johann Friedrich Cotta, 1834. – IV, 314 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-e0d12bb93357f2312810/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1nWdB0JcRO1T_cR_LU3Q_QVWVI7aOMg7W/view",
+  "scanPreview": "additions/book-drive-e0d12bb93357f2312810/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Ein Büchlein für die Jugend",
+    "ru": "Скан издания «Ein Büchlein für die Jugend»"
+  }
+}

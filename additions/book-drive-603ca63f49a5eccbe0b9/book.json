@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-603ca63f49a5eccbe0b9",
+  "title": "Le petit Colin, ou Abécédaire des petits enfans du Bon Dieu",
+  "authors": [],
+  "year": "1838",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "Paris",
+  "publisher": "publication Bar-le-Duc et imprimerie de Laguerre-Nêve aîné",
+  "bibliography": "Le petit Colin, ou Abécédaire des petits enfans du Bon Dieu. – Paris: publication Bar-le-Duc et imprimerie de Laguerre-Nêve aîné, 1838. – 50 p., 2 p. ill.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-603ca63f49a5eccbe0b9/preview.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1UFMJjPa5EXdaOfdw-1Wmw6lgmLlK7AvN/view",
+  "scanPreview": "additions/book-drive-603ca63f49a5eccbe0b9/preview.jpg",
+  "coverAlt": {
+    "en": "Scan of Le petit Colin, ou Abécédaire des petits enfans du Bon Dieu",
+    "ru": "Скан издания «Le petit Colin, ou Abécédaire des petits enfans du Bon Dieu»"
+  }
+}

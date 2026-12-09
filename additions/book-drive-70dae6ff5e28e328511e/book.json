@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-70dae6ff5e28e328511e",
+  "title": "Lehrreiche kleine Erzählungen für Kinder",
+  "authors": [
+    "Schmid C."
+  ],
+  "year": "1833",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Rottweil",
+  "publisher": "Herder",
+  "bibliography": "Schmid C. Lehrreiche kleine Erzählungen für Kinder: Ein Lesebüchlein für Volksschulen / Christoph Schmid. – Rottweil: Herder, 1833. – 108 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-70dae6ff5e28e328511e/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1m1NplzP2HNbuCh5DpTaEVVuiBlF759so/view",
+  "scanPreview": "additions/book-drive-70dae6ff5e28e328511e/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Lehrreiche kleine Erzählungen für Kinder",
+    "ru": "Скан издания «Lehrreiche kleine Erzählungen für Kinder»"
+  }
+}

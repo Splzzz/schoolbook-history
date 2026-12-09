@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-4b472a100f14c159d59b",
+  "title": "Abécédaire des campagnes",
+  "authors": [],
+  "year": "1810",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "Paris",
+  "publisher": "P. Blanchard et Compie",
+  "bibliography": "Abécédaire des campagnes, à l'usage des petites écoles. – Paris: P. Blanchard et Compie, 1810. – 36 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-4b472a100f14c159d59b/preview.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1ijNdXyPv7N9c3yCyKKFuSDajVgjivj5a/view",
+  "scanPreview": "additions/book-drive-4b472a100f14c159d59b/preview.jpg",
+  "coverAlt": {
+    "en": "Scan of Abécédaire des campagnes",
+    "ru": "Скан издания «Abécédaire des campagnes»"
+  }
+}

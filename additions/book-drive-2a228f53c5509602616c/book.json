@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-2a228f53c5509602616c",
+  "title": "Русский букварь",
+  "authors": [
+    "Пашков И. И."
+  ],
+  "year": "1878",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Хромо-Литография И. И. Пашкова",
+  "bibliography": "Пашков И. И. Русский букварь. / И. И. Пашков. – Москва: Хромо-Литография И. И. Пашкова, 1878. – 46 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-2a228f53c5509602616c/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1UvApHKCAVG43BVtUyjOVY8ySDRqnPMz1/preview",
+  "scanPreview": "additions/book-drive-2a228f53c5509602616c/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Русский букварь",
+    "ru": "Скан издания «Русский букварь»"
+  }
+}

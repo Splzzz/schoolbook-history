@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-e8764f299b2607f9b008",
+  "title": "Азбука для начальных училищ",
+  "authors": [
+    "В. Ф. Люстрицкий"
+  ],
+  "year": "1890",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Казань",
+  "publisher": "Тип. В. М. Ключникова",
+  "bibliography": "ЛюстрицкийВ. Ф. Азбука для начальных училищ и домашнего обучения. Ч. 1 / В. Ф. Люстрицкий. – Казань: Тип. В. М. Ключникова, 1890. – 24 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-e8764f299b2607f9b008/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1RKdb6DqQRWgInLF_PLzeB13CKvssb5g8/view",
+  "scanPreview": "additions/book-drive-e8764f299b2607f9b008/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Азбука для начальных училищ",
+    "ru": "Скан издания «Азбука для начальных училищ»"
+  }
+}

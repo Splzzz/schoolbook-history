@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-53647a3211ad823d0579",
+  "title": "Abécédaire français",
+  "authors": [],
+  "year": "1830",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "A Altkirch",
+  "publisher": "Chez Joseph Goetschy",
+  "bibliography": "Abécédaire français, a l'usage des écoles primaires. – Seconde édition. – A Altkirch: Chez Joseph Goetschy, 1830. – 28 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-53647a3211ad823d0579/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/13VfjXZYHZI6dOQD_X9hBRQ4SaiNb9DqA/view",
+  "scanPreview": "additions/book-drive-53647a3211ad823d0579/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Abécédaire français",
+    "ru": "Скан издания «Abécédaire français»"
+  }
+}

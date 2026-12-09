@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-dbc893d93f8a6abd3587",
+  "title": "The English spelling-book",
+  "authors": [
+    "Mavor W. F."
+  ],
+  "year": "1825",
+  "country": {
+    "ru": "Великобритания",
+    "en": "Great Britain"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "London",
+  "publisher": "Longman",
+  "bibliography": "Mavor W. F. The English spelling-book, accompanied by a progressive series of easy and familiar lessons / William Fordyce Mavor. – London: Longman, 1825. – 168 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-dbc893d93f8a6abd3587/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1y6nmkMrKu2gm89eTqBlx-TuYfMxdeYkm/view",
+  "scanPreview": "additions/book-drive-dbc893d93f8a6abd3587/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The English spelling-book",
+    "ru": "Скан издания «The English spelling-book»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-af2aa98a48bb3a8f4db6",
+  "title": "Букварь",
+  "authors": [
+    "Бектабекян П."
+  ],
+  "year": "1940",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Ереван",
+  "publisher": "Армгиз",
+  "bibliography": "Бектабекян П. Букварь для II III классов нерусских школ / П. Бектабекян, Л.М. Коршунова, Н.Г. Алекян. – Изд-е 3-е – Ереван: Армгиз, 1940. – 95 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-af2aa98a48bb3a8f4db6/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1CZ0O-VUjb9oWiXbAdSmbRRWNpknFcN18/view",
+  "scanPreview": "additions/book-drive-af2aa98a48bb3a8f4db6/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь",
+    "ru": "Скан издания «Букварь»"
+  }
+}

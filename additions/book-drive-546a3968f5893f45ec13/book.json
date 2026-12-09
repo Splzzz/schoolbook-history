@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-546a3968f5893f45ec13",
+  "title": "Abécédaire des enfants illustré",
+  "authors": [
+    "Blanchard M. A."
+  ],
+  "year": "1849",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "Paris",
+  "publisher": "Fonteney et Peltier",
+  "bibliography": "Blanchard M. A. Abécédaire des enfants illustré / M. A. Blanchard. – Paris: Fonteney et Peltier, 1849. – 71 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-546a3968f5893f45ec13/preview.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1tivT5prMHI3hOxMc9LgK-dlQRmd0o2gi/view",
+  "scanPreview": "additions/book-drive-546a3968f5893f45ec13/preview.jpg",
+  "coverAlt": {
+    "en": "Scan of Abécédaire des enfants illustré",
+    "ru": "Скан издания «Abécédaire des enfants illustré»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-c00afa5cfb997619f2db",
+  "title": "Das Nürberg ABC",
+  "authors": [
+    "Kopetzky O."
+  ],
+  "year": "[1912]",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Straubing",
+  "publisher": "Attenkofersche Verlagsbuchhandlung",
+  "bibliography": "Kopetzky O. Das Nürberg ABC! / O. Kopetzky. – Straubing: Attenkofersche Verlagsbuchhandlung, [1912]. – 21 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-c00afa5cfb997619f2db/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1_4rMOK8yB2Pvx2l__4h1SWu8aiWdnivN/view",
+  "scanPreview": "additions/book-drive-c00afa5cfb997619f2db/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Das Nürberg ABC",
+    "ru": "Скан издания «Das Nürberg ABC»"
+  }
+}

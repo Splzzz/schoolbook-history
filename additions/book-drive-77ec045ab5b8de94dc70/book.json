@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-77ec045ab5b8de94dc70",
+  "title": "За коллективный труд",
+  "authors": [
+    "Биллер Ф. С."
+  ],
+  "year": "1929",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Ростов на Дону",
+  "publisher": "Сев. Кавказ",
+  "bibliography": "Биллер Ф. С. За коллективный труд. Рабочая книга для деревенских общеобразовательных школ взрослых (школ малограмотных) / Ф. С. Биллер, М. В. Петровский. – Изд. 2-е, перераб. и доп. – Ростов на Дону: Сев. Кавказ, [1929]. – 288 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-77ec045ab5b8de94dc70/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1cwLu3iWUOzAlWUtWNpsNsHkbgoNb41D2/view",
+  "scanPreview": "additions/book-drive-77ec045ab5b8de94dc70/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of За коллективный труд",
+    "ru": "Скан издания «За коллективный труд»"
+  }
+}

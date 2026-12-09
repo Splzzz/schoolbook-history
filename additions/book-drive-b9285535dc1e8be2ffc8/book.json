@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-b9285535dc1e8be2ffc8",
+  "title": "Я могу читать",
+  "authors": [
+    "Дудышкина А. В."
+  ],
+  "year": "1915",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "СПб",
+  "publisher": "Тип. М. И. Акинфиева",
+  "bibliography": "Дудышкина А. В. Я могу читать! : букварь, составленный по американской системе / А. Дудышкина. – Изд. 2-е, испр. – СПб: Тип. М. И. Акинфиева, 1915. – 88 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-b9285535dc1e8be2ffc8/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1THtyayHQnIM9Waz9sYGV97YD18meAFK8/view",
+  "scanPreview": "additions/book-drive-b9285535dc1e8be2ffc8/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Я могу читать",
+    "ru": "Скан издания «Я могу читать»"
+  }
+}

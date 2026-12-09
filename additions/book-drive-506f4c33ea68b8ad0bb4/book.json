@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-506f4c33ea68b8ad0bb4",
+  "title": "Ke kumu mua ano hou",
+  "authors": [
+    "Pula J."
+  ],
+  "year": "1862",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Гавайский",
+      "en": "Hawaiian"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Pula J. Ke kumu mua ano hou i hoonanila i na kii maikai. Boston: C.H. Whiting, 1862. – 48p. (in Hawaiian)",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-506f4c33ea68b8ad0bb4/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1XHhAXxi2xq5EhbDSs25jYXOY2te2ZpJN/view",
+  "scanPreview": "additions/book-drive-506f4c33ea68b8ad0bb4/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Ke kumu mua ano hou",
+    "ru": "Скан издания «Ke kumu mua ano hou»"
+  }
+}

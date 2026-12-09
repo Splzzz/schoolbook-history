@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-c77d74182df7c9c1a74a",
+  "title": "The «Royal Star» readers",
+  "authors": [],
+  "year": "1883",
+  "country": {
+    "ru": "Великобритания",
+    "en": "Great Britain"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "London, Edinburg, New York",
+  "publisher": "T. Nelson and Sons",
+  "bibliography": "The «Royal Star» readers for mixed schools. Standart I. – London, Edinburg, New York: T. Nelson and Sons, 1883. – 128 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-c77d74182df7c9c1a74a/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1pFH28eZIgWx2OSONsB2j9nCqSrrPAbzq/view",
+  "scanPreview": "additions/book-drive-c77d74182df7c9c1a74a/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The «Royal Star» readers",
+    "ru": "Скан издания «The «Royal Star» readers»"
+  }
+}

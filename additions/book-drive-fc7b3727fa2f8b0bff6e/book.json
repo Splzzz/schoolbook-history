@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-fc7b3727fa2f8b0bff6e",
+  "title": "Полная российская азбука (фрагмент)",
+  "authors": [
+    "Гутт М."
+  ],
+  "year": "1821",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Гутт",
+  "bibliography": "Гутт М. Полная российская азбука, по которой дитя может выучиться российской грамоте легко, приятно и в непродолжительном времени. [Ч. 1-2] / М. Гутт. – Москва: Гутт, 1821. – X, 84 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-fc7b3727fa2f8b0bff6e/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1StOAGpJKdtaG5RrMqm8PI7qt1L0Q-n5B/view",
+  "scanPreview": "additions/book-drive-fc7b3727fa2f8b0bff6e/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Полная российская азбука (фрагмент)",
+    "ru": "Скан издания «Полная российская азбука (фрагмент)»"
+  }
+}

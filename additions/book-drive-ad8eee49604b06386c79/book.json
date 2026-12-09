@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-ad8eee49604b06386c79",
+  "title": "Pervo Berilo",
+  "authors": [],
+  "year": "1865",
+  "country": {
+    "ru": "Австрия",
+    "en": "Austria"
+  },
+  "languages": [
+    {
+      "ru": "Словенский",
+      "en": "Slovenian"
+    }
+  ],
+  "place": "Na Dunaju",
+  "publisher": "V ces. kralj. Založbi šolskih bukev",
+  "bibliography": "Pervo Berilo za slovenske šole v c. k. avstrijanskih deželah (S pesemsko priloge.). – Na Dunaju: V ces. kralj. Založbi šolskih bukev, 1865. – 182 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-ad8eee49604b06386c79/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1fZWHqboPAKj_yTkNncGMuTYHDXBhpOiS/view",
+  "scanPreview": "additions/book-drive-ad8eee49604b06386c79/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Pervo Berilo",
+    "ru": "Скан издания «Pervo Berilo»"
+  }
+}

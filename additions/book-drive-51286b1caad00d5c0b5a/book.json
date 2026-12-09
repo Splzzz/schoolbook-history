@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-51286b1caad00d5c0b5a",
+  "title": "Elementarz",
+  "authors": [],
+  "year": "1785",
+  "country": {
+    "ru": "Польша",
+    "en": "Poland"
+  },
+  "languages": [
+    {
+      "ru": "Польский",
+      "en": "Polish"
+    }
+  ],
+  "place": "Kraków",
+  "publisher": "Szkoły Głównej Koronnej",
+  "bibliography": "Elementarz dla szkół parafialnych narodowych, zawierający I. Naukę pisania i czytania. II. Katechizm. III. Naukę obyczajową. IV. Naukę rachunków. – Wydrukowano w druk. – Kraków: Szkoły Głównej Koronnej, 1785. – 125 S.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-51286b1caad00d5c0b5a/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/15bxpCH6v9vugOGzgc6eup9kCFlTF2RoK/view",
+  "scanPreview": "additions/book-drive-51286b1caad00d5c0b5a/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Elementarz",
+    "ru": "Скан издания «Elementarz»"
+  }
+}

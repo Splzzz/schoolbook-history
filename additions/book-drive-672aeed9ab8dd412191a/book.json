@@ -1,0 +1,34 @@
+{
+  "id": "book-drive-672aeed9ab8dd412191a",
+  "title": "Slovenskoi-nemški Abecednik",
+  "authors": [
+    "Praprotnik A."
+  ],
+  "year": "1862",
+  "country": {
+    "ru": "Австрия",
+    "en": "Austria"
+  },
+  "languages": [
+    {
+      "ru": "Словенский",
+      "en": "Slovenian"
+    },
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "V Beču",
+  "publisher": "Prodajnica šolskih knjig",
+  "bibliography": "Praprotnik A. Slovenskoi-nemški Abecednik. Slovenisch-deutsche Fibel / Andrej Praprotnik. – V Beču: Prodajnica šolskih knjig, 1862. – 109 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-672aeed9ab8dd412191a/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1gQyA5WuvWtOEptfnVHCpsJ3h0R_-ABy5/view",
+  "scanPreview": "additions/book-drive-672aeed9ab8dd412191a/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Slovenskoi-nemški Abecednik",
+    "ru": "Скан издания «Slovenskoi-nemški Abecednik»"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "book-drive-2ba250bc5568a37e510f",
+  "title": "The Fifth Reader",
+  "authors": [
+    "Harris W. T.",
+    "Rickoff A. J.",
+    "Bailey M."
+  ],
+  "year": "1902",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "New York, Cincinnati, Chicago",
+  "publisher": "American Book Company",
+  "bibliography": "Harris, W. T., Rickoff, A. J., Bailey M. The Fifth Reader. Appletons’ School Readers / William T. Harris, Andrew J. Rickoff, Mark Bailey. – New York, Cincinnati, Chicago: American Book Company, 1902. – 471 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-2ba250bc5568a37e510f/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/11XMnTxtJtUTGN4Kf-UDP0qMaDUM_fewo/view",
+  "scanPreview": "additions/book-drive-2ba250bc5568a37e510f/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The Fifth Reader",
+    "ru": "Скан издания «The Fifth Reader»"
+  }
+}

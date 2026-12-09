@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-98b693bfe0f334d331e6",
+  "title": "История русской словесности",
+  "authors": [
+    "Галахов А. Д."
+  ],
+  "year": "1863",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Тип Глав. Упр. воен.-учеб. заведенiй",
+  "bibliography": "Галахов А. Д. История русской словесности, древней и новой. Т. 1. – Санкт-Петербург: Тип Глав. Упр. воен.-учеб. заведенiй, 1863. – 596 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-98b693bfe0f334d331e6/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/14nUMdqdm_Lp_Z2_YtWUAGoMdqegx6Nnh/preview",
+  "scanPreview": "additions/book-drive-98b693bfe0f334d331e6/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of История русской словесности",
+    "ru": "Скан издания «История русской словесности»"
+  }
+}

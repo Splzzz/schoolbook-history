@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-85206699b876d0227465",
+  "title": "Schnee-Glöckhen (fragment)",
+  "authors": [
+    "Hessel K."
+  ],
+  "year": "1911",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Bonn",
+  "publisher": "A. Marcus & A. Webers",
+  "bibliography": "Hessel K. Schnee-Glockhen. Fibel / Karl Hessel. – Bonn: A. Marcus & A. Webers, 1911. – 125 s. (fragment)",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-85206699b876d0227465/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1UMbtx4M2khBddh0iZo24FdxH6om3y3BO/view",
+  "scanPreview": "additions/book-drive-85206699b876d0227465/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Schnee-Glöckhen (fragment)",
+    "ru": "Скан издания «Schnee-Glöckhen (fragment)»"
+  }
+}

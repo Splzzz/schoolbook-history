@@ -1,0 +1,34 @@
+{
+  "id": "book-drive-203d3e14886cf9ea7ee8",
+  "title": "Азбука для обучения письму и чтению",
+  "authors": [
+    "Аугенберг И."
+  ],
+  "year": "1892",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    },
+    {
+      "ru": "Латышский",
+      "en": "Latvian"
+    }
+  ],
+  "place": "Либава",
+  "publisher": "М. В. Петерсен",
+  "bibliography": "Аугенберг И. Азбука для обучения письму и чтению / сост. И. Аугенберг, М. Соостэ. – Изд. 4-е. – Либава: М. В. Петерсен, 1892. – 26 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-203d3e14886cf9ea7ee8/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1eTwqUPIlkPfyY7lEBOgZZGVMvsnMnrQ2/view",
+  "scanPreview": "additions/book-drive-203d3e14886cf9ea7ee8/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Азбука для обучения письму и чтению",
+    "ru": "Скан издания «Азбука для обучения письму и чтению»"
+  }
+}

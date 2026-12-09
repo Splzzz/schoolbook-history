@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-807af2eae50a656c76cf",
+  "title": "Азбука для милых детей",
+  "authors": [
+    "Кузмичев Ф. С."
+  ],
+  "year": "1837",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "тип. И. Смирнова",
+  "bibliography": "Кузмичев Ф. С. Азбука для милых детей, или Легчайший способ обучать российскому чтению / Ф. С. Кузьмичев. – Москва: тип. И. Смирнова, 1837. – 84 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-807af2eae50a656c76cf/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1RQeVr8OCCiNN_teeGX1Jn0B7nh-dPNr6/preview",
+  "scanPreview": "additions/book-drive-807af2eae50a656c76cf/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Азбука для милых детей",
+    "ru": "Скан издания «Азбука для милых детей»"
+  }
+}

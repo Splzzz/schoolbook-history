@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-4ae2747adf2d9e57f079",
+  "title": "Abecedaire nouveau",
+  "authors": [],
+  "year": "1799",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "Paris",
+  "publisher": "Delion",
+  "bibliography": "Abecedaire nouveau, ou méthode amusante pour apprendre à lire aux enfants. – Paris: Delion, 1799. – 78 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-4ae2747adf2d9e57f079/preview.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1cNAHI4R9CMoF7xFcmHyxS6RiWQxRZe0J/view",
+  "scanPreview": "additions/book-drive-4ae2747adf2d9e57f079/preview.jpg",
+  "coverAlt": {
+    "en": "Scan of Abecedaire nouveau",
+    "ru": "Скан издания «Abecedaire nouveau»"
+  }
+}

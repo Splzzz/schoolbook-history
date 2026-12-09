@@ -1,0 +1,34 @@
+{
+  "id": "book-drive-9b67a9dd7518562f6156",
+  "title": "Русский букварь",
+  "authors": [
+    "Вахтеров В. П."
+  ],
+  "year": "1910",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    },
+    {
+      "ru": "Церковнославянский",
+      "en": "Church Slavonic"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Тип. т-ва И. Д. Сытина",
+  "bibliography": "Вахтеров В. П. Русский букварь для обучения письму и чтению, русскому и церковнославянскому / сост. В.П.Вахтеров. – 39-е изд. – Москва: Тип. т-ва И. Д. Сытина, 1910. – 62 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-9b67a9dd7518562f6156/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1Qmdx52h960-vIYZnmJJcFDcLLkJIcMTa/view",
+  "scanPreview": "additions/book-drive-9b67a9dd7518562f6156/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Русский букварь",
+    "ru": "Скан издания «Русский букварь»"
+  }
+}

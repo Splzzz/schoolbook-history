@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-10ffbda727a05c6cc0a0",
+  "title": "Deutsches Lesebuch",
+  "authors": [],
+  "year": "1877",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Breslau",
+  "publisher": "Ferdinand Hirt, Poulgliche Universität und Verlags Buchhandlung",
+  "bibliography": "Deutsches Lesebuch für die Bedürfnisse des Volksschul-Unterrichts in eutsprechender Stusenfolge bearbeitet. – Breslau: Ferdinand Hirt, Poulgliche Universität und Verlags Buchhandlung, 1877 (fragment).",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-10ffbda727a05c6cc0a0/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1H_x45Xh6dzsqbqMLNwL69qArTxCNHAqe/view",
+  "scanPreview": "additions/book-drive-10ffbda727a05c6cc0a0/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Deutsches Lesebuch",
+    "ru": "Скан издания «Deutsches Lesebuch»"
+  }
+}

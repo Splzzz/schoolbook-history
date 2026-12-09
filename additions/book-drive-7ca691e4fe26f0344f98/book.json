@@ -1,0 +1,32 @@
+{
+  "id": "book-drive-7ca691e4fe26f0344f98",
+  "title": "Male Povésti",
+  "authors": [],
+  "year": "1839",
+  "country": {
+    "ru": "Австрия",
+    "en": "Austria"
+  },
+  "languages": [
+    {
+      "ru": "Словенский",
+      "en": "Slovenian"
+    },
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Na Dunaji",
+  "publisher": "v' salógi zeſ. kralj. bukvárnize sa ſhólſke bukve per ſv. Ani v' Jánesovih ulizah",
+  "bibliography": "Male Povésti sa Şhole na Kmétih po zeſarſkih kraljévih Deshélah / Janez Debevec, bibliografski predhodnik, prevajalec; Matevž Ravnikar, urednik, prevajalec. – Na Dunaji: v' salógi zeſ. kralj. bukvárnize sa ſhólſke bukve per ſv. Ani v' Jánesovih ulizah, 1839. – 143 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-7ca691e4fe26f0344f98/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1kmhLFaLX3VMDwhMTKc3Lw7_Ev6MwVmsd/view",
+  "scanPreview": "additions/book-drive-7ca691e4fe26f0344f98/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Male Povésti",
+    "ru": "Скан издания «Male Povésti»"
+  }
+}

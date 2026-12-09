@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-c899b39b1a10c6ee2e39",
+  "title": "Самоучительная российская азбука",
+  "authors": [],
+  "year": "1832",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "тип. Департамента народного просвещения",
+  "bibliography": "Самоучительная российская азбука. – Санкт-Петербург: тип. Департамента народного просвещения, 1832. – 40 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-c899b39b1a10c6ee2e39/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1xH3ocadJSQHon7Xw5JPUtAV2WY1Z41FB/view",
+  "scanPreview": "additions/book-drive-c899b39b1a10c6ee2e39/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Самоучительная российская азбука",
+    "ru": "Скан издания «Самоучительная российская азбука»"
+  }
+}

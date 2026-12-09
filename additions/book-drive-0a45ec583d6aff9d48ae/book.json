@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-0a45ec583d6aff9d48ae",
+  "title": "Вторая книжка по правописанию",
+  "authors": [
+    "Фридлянд Ф. А."
+  ],
+  "year": "1930",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва, Ленинград",
+  "publisher": "Госиздат",
+  "bibliography": "Фридлянд Ф.А. Вторая книжка по правописанию / Ф.А. Фридлянд, Е.Т. Шалыт. Под ред. А.М. Пешковского. – изд.6-е. – Москва, Ленинград: Госиздат, 1930. – 96с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-0a45ec583d6aff9d48ae/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1JEd-5PcHYIrOL37f9XBxgg2LufypQLKC/view",
+  "scanPreview": "additions/book-drive-0a45ec583d6aff9d48ae/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Вторая книжка по правописанию",
+    "ru": "Скан издания «Вторая книжка по правописанию»"
+  }
+}

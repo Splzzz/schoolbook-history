@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-7f8ce8423d5cb9c28cda",
+  "title": "Учебная книга по русскому языку",
+  "authors": [
+    "Ушаков Д."
+  ],
+  "year": "1929",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва; Ленинград",
+  "publisher": "Госиздат",
+  "bibliography": "Ушаков Д. Учебная книга по русскому языку. Грамматика. Правописание. Произношение. Развитие речи. Для первого года обучения. Часть 1. / Д. Ушаков, А. Смирнова и Н. Щепетова. – Изд-е 13-е. – Москва; Ленинград: Госиздат, 1929. – 48 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-7f8ce8423d5cb9c28cda/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1ZRDkHiydLmmokJVf3U26UKFRQBSqAddb/view",
+  "scanPreview": "additions/book-drive-7f8ce8423d5cb9c28cda/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Учебная книга по русскому языку",
+    "ru": "Скан издания «Учебная книга по русскому языку»"
+  }
+}

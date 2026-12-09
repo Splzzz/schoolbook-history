@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-ea1d865ad2e22cab8e8f",
+  "title": "Русская азбука в картинках",
+  "authors": [],
+  "year": "1857",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Издание Н.В. Логинова",
+  "bibliography": "Русская азбука в картинках: Приятное и полезное занятие для малолетних детей. – Москва: Издание Н.В. Логинова, 1857. – 32 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-ea1d865ad2e22cab8e8f/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/12eJnx0ZM0NPIXZUkm3Q0s6Yqn5KVzRJ0/view",
+  "scanPreview": "additions/book-drive-ea1d865ad2e22cab8e8f/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Русская азбука в картинках",
+    "ru": "Скан издания «Русская азбука в картинках»"
+  }
+}

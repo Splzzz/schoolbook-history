@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-cd578ef3691b6628210c",
+  "title": "Русская азбука",
+  "authors": [
+    "Апин К."
+  ],
+  "year": "1903",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Рига",
+  "publisher": "Э. Платес",
+  "bibliography": "Апин К. Русская азбука и первая, после азбуки, книга для чтения, составленная по натуральному (разговорному) методу для инородцев / сост. К. Апин. – Рига: Э. Платес, 1903. – 115 с. : ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-cd578ef3691b6628210c/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1X35sOBTdjT7KHNKFWebOKBDy1gA1e37s/preview",
+  "scanPreview": "additions/book-drive-cd578ef3691b6628210c/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Русская азбука",
+    "ru": "Скан издания «Русская азбука»"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-c7b446ea3b66e098b07a",
+  "title": "Abécédaire des quatres parties du monde",
+  "authors": [],
+  "year": "1848",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "Paris",
+  "publisher": "A Paris chez Belin-Le Prieur",
+  "bibliography": "Abécédaire des quatres parties du monde, contenant un petit cours de civilité, et un petit abrégé géographique des principales parties du monde. – Paris: A Paris chez Belin-Le Prieur, 1848. – 72 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-c7b446ea3b66e098b07a/preview.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1wMKF_H9piY_4DpeiJukPYsqwBZOEq1t_/view",
+  "scanPreview": "additions/book-drive-c7b446ea3b66e098b07a/preview.jpg",
+  "coverAlt": {
+    "en": "Scan of Abécédaire des quatres parties du monde",
+    "ru": "Скан издания «Abécédaire des quatres parties du monde»"
+  }
+}

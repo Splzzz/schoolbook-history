@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-7187d884a38629c964fe",
+  "title": "Scripture A.B.C. book",
+  "authors": [],
+  "year": "",
+  "country": {
+    "ru": "Канада",
+    "en": "Canada"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Scripture A.B.C. book. – Toronto; Sault Ste. Marie, Ont.: Algoma and North-West Colportage Mission, [between 1885 and 1897]. – 14 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-7187d884a38629c964fe/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1gzAXwbajFWBYGX5G_Psu1j3qux423v7e/view",
+  "scanPreview": "additions/book-drive-7187d884a38629c964fe/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Scripture A.B.C. book",
+    "ru": "Скан издания «Scripture A.B.C. book»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-54d15baffbd807efe071",
+  "title": "Азбука",
+  "authors": [
+    "Никольский В."
+  ],
+  "year": "1871",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Никольский В. Азбука, изданная для того, чтобы удобством, простотою, легкостью и скоростью заохотить крестьян к грамотности / В. Никольский. – Москва: 1871. – 51 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-54d15baffbd807efe071/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1fCpiscvXC7dkO5Hy0X4YcHrZa0HKU8SS/view",
+  "scanPreview": "additions/book-drive-54d15baffbd807efe071/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Азбука",
+    "ru": "Скан издания «Азбука»"
+  }
+}

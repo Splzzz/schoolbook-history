@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-4ce3994701ad9dd4b8a2",
+  "title": "Abc-Druck",
+  "authors": [],
+  "year": "1517",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Abc-Druck aus der Wekstatt des Jakob Köbel. – Oppenheim, 1517 [ca. 1515]. – 6 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-4ce3994701ad9dd4b8a2/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1nFpvGftGIxlymU0Pay-7_sFSmGH7Y08p/view",
+  "scanPreview": "additions/book-drive-4ce3994701ad9dd4b8a2/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Abc-Druck",
+    "ru": "Скан издания «Abc-Druck»"
+  }
+}

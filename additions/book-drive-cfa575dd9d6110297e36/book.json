@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-cfa575dd9d6110297e36",
+  "title": "The First Reader",
+  "authors": [
+    "Marcius Willson"
+  ],
+  "year": "1861",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "New York",
+  "publisher": "Harper & brothers",
+  "bibliography": "Willson Marcius The First Reader Of The School And Family Series. – New York: Harper & brothers, 1861. – 84 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-cfa575dd9d6110297e36/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/15RXtg742tNiJ3tw0pI33r9Bpow_myFk6/view",
+  "scanPreview": "additions/book-drive-cfa575dd9d6110297e36/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The First Reader",
+    "ru": "Скан издания «The First Reader»"
+  }
+}

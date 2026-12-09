@@ -1,0 +1,34 @@
+{
+  "id": "book-drive-e67159ed8f6452839d05",
+  "title": "Моя азбука",
+  "authors": [
+    "Островская М. П."
+  ],
+  "year": "1917",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    },
+    {
+      "ru": "Церковнославянский",
+      "en": "Church Slavonic"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Островская М. П. Моя азбука для начальных школ: сост. по новейшим методам (амер. система Монтессори) применительно к условиям изучения рус. яз.: со многими рис. худож. Карпинской, Беккера, Кудинова и др., с прописями, с церков.-славян. чтением и разрезной азбукой / сост. М. П. Островская. – Москва, 1917. – 103 с. 3л. ил., табл.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-e67159ed8f6452839d05/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1SuLRFiR5LDM91B0tW-VD25kXvpV1fs6W/preview",
+  "scanPreview": "additions/book-drive-e67159ed8f6452839d05/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Моя азбука",
+    "ru": "Скан издания «Моя азбука»"
+  }
+}

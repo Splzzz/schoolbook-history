@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-88c5d5302069209ed0bd",
+  "title": "Abecednik za slovenske šole",
+  "authors": [],
+  "year": "1862",
+  "country": {
+    "ru": "Австрия",
+    "en": "Austria"
+  },
+  "languages": [
+    {
+      "ru": "Словенский",
+      "en": "Slovenian"
+    }
+  ],
+  "place": "Na Dunaju",
+  "publisher": "C. kr. bukvarnice za šole",
+  "bibliography": "Abecednik za slovenske šole. – Na Dunaju: C. kr. bukvarnice za šole, 1862. – 86 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-88c5d5302069209ed0bd/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1GsLkTS19abIIaW_i4s52lhEc9jTBsj51/view",
+  "scanPreview": "additions/book-drive-88c5d5302069209ed0bd/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Abecednik za slovenske šole",
+    "ru": "Скан издания «Abecednik za slovenske šole»"
+  }
+}

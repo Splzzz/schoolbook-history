@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-f9f9cd73ea1dc47ff824",
+  "title": "Le lecteur secondaire",
+  "authors": [],
+  "year": "1837",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "Paris",
+  "publisher": "Hachette Livre et la BNF",
+  "bibliography": "Le Lecteur secondaire, faisant suite à l'Abécédaire nouveau, fondé sur le mécanisme du langage… Par Vernhes aîné. – Paris: Hachette Livre et la BNF, 1837. – 60 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-f9f9cd73ea1dc47ff824/preview.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1gSYRyFuuiJpqfOAQvBhiiBsd_b4bNxio/view",
+  "scanPreview": "additions/book-drive-f9f9cd73ea1dc47ff824/preview.jpg",
+  "coverAlt": {
+    "en": "Scan of Le lecteur secondaire",
+    "ru": "Скан издания «Le lecteur secondaire»"
+  }
+}

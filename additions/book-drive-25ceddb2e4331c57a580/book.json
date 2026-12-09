@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-25ceddb2e4331c57a580",
+  "title": "Отечественное слово",
+  "authors": [
+    "Мевес Д."
+  ],
+  "year": "1868",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Аренсбург",
+  "publisher": "тип. Ассафрея",
+  "bibliography": "Мевес Д. В.Отечественное слово: Руководство к первоначальному чтению и письму: Моим маленьким друзьям, детям училищ Прибалтийского края. Первый год / Сост. Д. В. Мевес. – Аренсбург: тип. Ассафрея, 1868. – 157 с. разд. паг.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-25ceddb2e4331c57a580/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1fHYcZLtIDFzn1LG9SCcC6lWtI9w9HP4I/view",
+  "scanPreview": "additions/book-drive-25ceddb2e4331c57a580/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Отечественное слово",
+    "ru": "Скан издания «Отечественное слово»"
+  }
+}

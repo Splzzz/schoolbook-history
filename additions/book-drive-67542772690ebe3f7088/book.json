@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-67542772690ebe3f7088",
+  "title": "Abécédaire Haïtien",
+  "authors": [],
+  "year": "1856",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "Paris",
+  "publisher": "imprimeurs De Soye et Bouchet",
+  "bibliography": "Abécédaire Haïtien a l'usage de la jeunesse, suivi d'un précis historique, chronologique et géographique sur L'île d'Haïti jusqu'en 1850. – Paris: imprimeurs De Soye et Bouchet, 1856. – 48 p., 1 il.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-67542772690ebe3f7088/preview.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1zhOf79rC6O2Erqc-FCjcyMBA-HEg4BnE/view",
+  "scanPreview": "additions/book-drive-67542772690ebe3f7088/preview.jpg",
+  "coverAlt": {
+    "en": "Scan of Abécédaire Haïtien",
+    "ru": "Скан издания «Abécédaire Haïtien»"
+  }
+}

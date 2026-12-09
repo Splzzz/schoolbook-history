@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-477fbbbb87d86a864ddc",
+  "title": "Объяснение картинок и географических карт",
+  "authors": [
+    "Гуслистый А. А."
+  ],
+  "year": "1833",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "тип. Лазаревых ин-та вост. яз.",
+  "bibliography": "Гуслистый А. А. Объяснение картинок и географических карт / А. А. Гуслистый. – Москва: тип. Лазаревых ин-та вост. яз., 1833. – 36 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-477fbbbb87d86a864ddc/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1rK6tY68-blUdTNg3Mgb1A3pG0VwN3D16/view",
+  "scanPreview": "additions/book-drive-477fbbbb87d86a864ddc/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Объяснение картинок и географических карт",
+    "ru": "Скан издания «Объяснение картинок и географических карт»"
+  }
+}

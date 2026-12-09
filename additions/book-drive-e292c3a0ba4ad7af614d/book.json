@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-e292c3a0ba4ad7af614d",
+  "title": "Русский букварь",
+  "authors": [
+    "Вахтеров В. П."
+  ],
+  "year": "1917",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Тип. т-ва И. Д. Сытина",
+  "bibliography": "Вахтеров В. П. Русский букварь для обучения письму и чтению по новой орфографии / сост. В. П. Вахтеров. – 119-е изд. – Москва: Тип. т-ва И. Д. Сытина, 1917. – 70 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-e292c3a0ba4ad7af614d/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1D09IpLltz423z5R1yIYNxDf0CUeNiAby/view",
+  "scanPreview": "additions/book-drive-e292c3a0ba4ad7af614d/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Русский букварь",
+    "ru": "Скан издания «Русский букварь»"
+  }
+}

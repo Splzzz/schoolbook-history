@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-e9bf55ed997dfc612796",
+  "title": "Szlovenszki Silabikár",
+  "authors": [
+    "Küzmič M."
+  ],
+  "year": "1851",
+  "country": {
+    "ru": "Словения",
+    "en": "Slovenia"
+  },
+  "languages": [
+    {
+      "ru": "Словенский",
+      "en": "Slovenian"
+    }
+  ],
+  "place": "Radgona",
+  "publisher": "sze najde v-Radgoni pri Weitzinger J.A.",
+  "bibliography": "Küzmič M. Szlovenszki Silabikár z-steroga sze decza steti more navcsiti, z-nikimi rejcsniczami navküpe pod prespan stampanya dáni / Mikloš Küzmič. – Radgona: sze najde v-Radgoni pri Weitzinger J.A., 1851. – 44 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-e9bf55ed997dfc612796/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1TedTLIN6fgqP0Hc6jYucD55fxsKp4FT5/view",
+  "scanPreview": "additions/book-drive-e9bf55ed997dfc612796/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Szlovenszki Silabikár",
+    "ru": "Скан издания «Szlovenszki Silabikár»"
+  }
+}

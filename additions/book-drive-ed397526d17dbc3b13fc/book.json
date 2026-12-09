@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-ed397526d17dbc3b13fc",
+  "title": "Азбука красноармейца",
+  "authors": [
+    "Моор Д. С."
+  ],
+  "year": "1921",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Гос. изд-во",
+  "bibliography": "Моор Д. С. Азбука красноармейца / Написал и нарисовал Д. Моор. – Москва: Гос. изд-во, 1921. – [28] с.: цв. ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-ed397526d17dbc3b13fc/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1YW2Br6ynhq24RawFmysz031zbaOdq-SZ/view",
+  "scanPreview": "additions/book-drive-ed397526d17dbc3b13fc/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Азбука красноармейца",
+    "ru": "Скан издания «Азбука красноармейца»"
+  }
+}

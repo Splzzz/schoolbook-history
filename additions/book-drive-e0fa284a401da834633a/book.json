@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-e0fa284a401da834633a",
+  "title": "Пора на работу",
+  "authors": [
+    "Пупышев В. А."
+  ],
+  "year": "1926",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Новосибирск",
+  "publisher": "Сибкрайиздат",
+  "bibliography": "Пупышев В. А. Пора на работу: Букварь и первая книга для обучения грамоте подростков / В. Пупышев, Т. Вельхер, О. Морозова Сиб. отд. о-ва «Долой неграмотность» и Сибполитпросвет. – Новосибирск: Сибкрайиздат, 1926. – 66 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-e0fa284a401da834633a/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1TXW71MJUXMV0eH5s_-t3sB3T9FNb-bxv/view",
+  "scanPreview": "additions/book-drive-e0fa284a401da834633a/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Пора на работу",
+    "ru": "Скан издания «Пора на работу»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-ca975a83da54853ba3b4",
+  "title": "Букварь взрослых",
+  "authors": [
+    "Флеров В. А."
+  ],
+  "year": "1918",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Изд-е автора",
+  "bibliography": "Флеров В. А. Букварь взрослых для обучения чтению и письму без слияния звуков / В. А. Флеров. – Москва: Изд-е автора,1918. – 16 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-ca975a83da54853ba3b4/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/15aLCustB7NujliYs0WT6Ygs2YrnGDRZ_/view",
+  "scanPreview": "additions/book-drive-ca975a83da54853ba3b4/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь взрослых",
+    "ru": "Скан издания «Букварь взрослых»"
+  }
+}

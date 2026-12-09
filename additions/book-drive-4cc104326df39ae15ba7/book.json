@@ -1,0 +1,31 @@
+{
+  "id": "book-drive-4cc104326df39ae15ba7",
+  "title": "The Continental Third Reader",
+  "authors": [
+    "William A. Campbell",
+    "Elizabeth A. Allen"
+  ],
+  "year": "1888",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "New York",
+  "publisher": "Thomas Kelly",
+  "bibliography": "Campbell William A., Allen Elizabeth A.The Continental Third Reader / William A. Campbell, Elizabeth A. Allen. – New York: Thomas Kelly, 1888. – 254p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-4cc104326df39ae15ba7/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1DyI8NLaLT4UegWL53uj3-vTvQumK85sm/view",
+  "scanPreview": "additions/book-drive-4cc104326df39ae15ba7/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The Continental Third Reader",
+    "ru": "Скан издания «The Continental Third Reader»"
+  }
+}

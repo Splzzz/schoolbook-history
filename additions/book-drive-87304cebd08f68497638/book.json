@@ -1,0 +1,34 @@
+{
+  "id": "book-drive-87304cebd08f68497638",
+  "title": "Букварь для вепсских школ",
+  "authors": [
+    "Андреев Ф."
+  ],
+  "year": "1936",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    },
+    {
+      "ru": "Вепсский",
+      "en": "Veps"
+    }
+  ],
+  "place": "Москва, Ленинград",
+  "publisher": "Учпедгиз",
+  "bibliography": "Андреев Ф. Букарь для вепсских школ / Ф. Андреев, Хямяляйнен М. – Москва, Ленинград: Учпедгиз, 1936. – 67 с. (вепсский яз.)",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-87304cebd08f68497638/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1xl4CfO_4JTkMpIoGcDHZ259cdNt3Jqxo/view",
+  "scanPreview": "additions/book-drive-87304cebd08f68497638/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь для вепсских школ",
+    "ru": "Скан издания «Букварь для вепсских школ»"
+  }
+}

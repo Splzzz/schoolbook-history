@@ -1,0 +1,31 @@
+{
+  "id": "book-drive-5e1d8d5e2d0213394df6",
+  "title": "Analytical Third Reader",
+  "authors": [
+    "Richard Edwards",
+    "J. Russell Webb"
+  ],
+  "year": "1867",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "Chicago",
+  "publisher": "Geo. Sherwood & Co.",
+  "bibliography": "Edwards R., Webb J. R. Analytical Third Reader / Richard Edwards, J. Russell Webb. – Chicago: Geo. Sherwood & Co., 1867. – 288 p.",
+  "keywords": [],
+  "pdf": "",
+  "cloudUrl": "https://drive.google.com/file/d/1-nQ1Fxcl9RCrZqMBfFnlSWvT8c_mZXpH/view",
+  "cover": "additions/book-drive-5e1d8d5e2d0213394df6/copy.jpg",
+  "scanPreview": "additions/book-drive-5e1d8d5e2d0213394df6/copy.jpg",
+  "coverAlt": {
+    "ru": "Изображение издания «Analytical Third Reader»",
+    "en": "Image from Analytical Third Reader"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-3ccdbb052d661b997bb1",
+  "title": "Русская азбука с иллюстрациями",
+  "authors": [],
+  "year": "1879",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург, Москва",
+  "publisher": "М. О. Вольф",
+  "bibliography": "Русская азбука с иллюстрациями. – Изд. 3-е – с 16 таблицами хромолитографированных рисунков и 50 политипажами в тексте. – Санкт-Петербург, Москва : М. О. Вольф, 1879. – 56 с., илл.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-3ccdbb052d661b997bb1/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/11vt5O1GC3VoLGAXBsPqnOJN03OD1mme4/view",
+  "scanPreview": "additions/book-drive-3ccdbb052d661b997bb1/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Русская азбука с иллюстрациями",
+    "ru": "Скан издания «Русская азбука с иллюстрациями»"
+  }
+}

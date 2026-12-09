@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-7490f56a10dbe3a9177e",
+  "title": "Die rechte weis aufs kürtzist lesen zu lernen",
+  "authors": [
+    "Ickelsamer V."
+  ],
+  "year": "1527",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Stuttgart",
+  "publisher": "Ernst Klett Verlag",
+  "bibliography": "Ickelsamer V. Die rechte weis aufs kürtzist lesen zu lernen. Ain Teütsche Grammatica / Valentin Ickelsamer. – Stuttgart: Ernst Klett Verlag, 1527. – [95], 21 s. (Herausgegeben von Karl Pohl).",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-7490f56a10dbe3a9177e/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1fLn-nqQuauANSgeNgONbaT-DUWT1iCWq/view",
+  "scanPreview": "additions/book-drive-7490f56a10dbe3a9177e/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Die rechte weis aufs kürtzist lesen zu lernen",
+    "ru": "Скан издания «Die rechte weis aufs kürtzist lesen zu lernen»"
+  }
+}

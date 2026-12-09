@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-8a9f3bbc838d8b4c9215",
+  "title": "Наш Друг",
+  "authors": [
+    "Корф Н. А."
+  ],
+  "year": "1871",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Д. Е. Кожанчиков",
+  "bibliography": "Корф Н. А. Наш друг: книга для чтения учащихся в школе и дома и руководство к начальному обучению родному яз. / Н. А. Корф. – Санкт-Петербург: Д. Е. Кожанчиков, 1871. – 360 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-8a9f3bbc838d8b4c9215/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1f-d9HEZ8uxXgvblE27RfYJB81hzj6LOg/preview",
+  "scanPreview": "additions/book-drive-8a9f3bbc838d8b4c9215/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Наш Друг",
+    "ru": "Скан издания «Наш Друг»"
+  }
+}

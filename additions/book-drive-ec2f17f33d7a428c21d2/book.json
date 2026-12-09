@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-ec2f17f33d7a428c21d2",
+  "title": "Der kleine deutsche Kinderfreund",
+  "authors": [
+    "Zerrenner K."
+  ],
+  "year": "1834",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Halle",
+  "publisher": "K.A. Kümmel",
+  "bibliography": "Zerrenner K.Ch.G. Der kleine deutsche Kinderfreund: ein Lesebuch für untere Classen / Karl Christoph Gottlieb Zerrenner. – Halle: K.A. Kümmel, 1834. – VI, 176, 148 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-ec2f17f33d7a428c21d2/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1kCgudMBaSdEai5rW0EH23jChJ81yHI4W/view",
+  "scanPreview": "additions/book-drive-ec2f17f33d7a428c21d2/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Der kleine deutsche Kinderfreund",
+    "ru": "Скан издания «Der kleine deutsche Kinderfreund»"
+  }
+}

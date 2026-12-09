@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-cdc14beba9bef9927aac",
+  "title": "Краткий учебник русской грамматики",
+  "authors": [
+    "А. Ч-н"
+  ],
+  "year": "1867",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Вильна",
+  "publisher": "тип. Губ. правл.",
+  "bibliography": "Краткий учебник русской грамматики / Сост. А. Ч-н. – Вильна: тип. Губ. правл., 1867. – 80 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-cdc14beba9bef9927aac/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1d32BgaBu4oRDuphgCUO_9ZoqxZmmKFWX/view",
+  "scanPreview": "additions/book-drive-cdc14beba9bef9927aac/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Краткий учебник русской грамматики",
+    "ru": "Скан издания «Краткий учебник русской грамматики»"
+  }
+}

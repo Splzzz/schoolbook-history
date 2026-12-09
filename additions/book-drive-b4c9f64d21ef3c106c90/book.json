@@ -1,0 +1,34 @@
+{
+  "id": "book-drive-b4c9f64d21ef3c106c90",
+  "title": "Немецкая грамматика",
+  "authors": [
+    "Зедергольм К. А."
+  ],
+  "year": "1835",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    },
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Унив. тип.",
+  "bibliography": "Зедергольм К. А. Полная практическая немецкая грамматика для русских и немцев: С отрывками для перевода с немецкого и на немецкий, синтаксическими упражнениями и обозрением истории немецкой словесности / К. А. Зедергольм. – Москва: Унив. тип., 1835. – 162 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-b4c9f64d21ef3c106c90/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1Ve-0AhLs3zqA9klkffF6gqT7QBJmY-Vd/preview",
+  "scanPreview": "additions/book-drive-b4c9f64d21ef3c106c90/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Немецкая грамматика",
+    "ru": "Скан издания «Немецкая грамматика»"
+  }
+}

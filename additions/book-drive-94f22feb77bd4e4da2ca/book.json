@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-94f22feb77bd4e4da2ca",
+  "title": "Букварь",
+  "authors": [],
+  "year": "1634",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Букварь. – Москва: Печатный двор Печ. В.Ф. Бурцов, 20 августа 1634 [06.07.7142 – 20.08.7142]. – [1]-[90] л.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-94f22feb77bd4e4da2ca/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1Wch1L0dGKIUd1LlYfRkkulOSdzvPuSLU/preview",
+  "scanPreview": "additions/book-drive-94f22feb77bd4e4da2ca/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь",
+    "ru": "Скан издания «Букварь»"
+  }
+}

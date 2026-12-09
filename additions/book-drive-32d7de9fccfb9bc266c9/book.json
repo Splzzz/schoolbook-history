@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-32d7de9fccfb9bc266c9",
+  "title": "Азбука-копейка",
+  "authors": [
+    "Павленков Ф. Ф."
+  ],
+  "year": "1893",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Павленков Ф. Ф. Азбука-копейка / Ф. Ф. Павленков. – Изд. 11-е. – Санкт-Петербург, 1893. – 12 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-32d7de9fccfb9bc266c9/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1UnsTkR5jlXu9sngftCJXi3cKht-dVzi3/view",
+  "scanPreview": "additions/book-drive-32d7de9fccfb9bc266c9/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Азбука-копейка",
+    "ru": "Скан издания «Азбука-копейка»"
+  }
+}

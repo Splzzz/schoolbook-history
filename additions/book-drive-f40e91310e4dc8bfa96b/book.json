@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-f40e91310e4dc8bfa96b",
+  "title": "Русский букварь",
+  "authors": [
+    "Вахтеров В. П."
+  ],
+  "year": "1923",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "[Харьков]",
+  "publisher": "Гос. изд-во Украины",
+  "bibliography": "Вахтеров В.П. Русский букварь для обучения письму и чтению / В. П. Вахтеров. – 2-е изд. – [Харьков]: Гос. изд-во Украины, 1923 (Одесса: 2-я гос. тип. им. т. Ленина). – 64 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-f40e91310e4dc8bfa96b/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1NyXvmvLrRN_63zH37CAsqtu23rWCZSR5/view",
+  "scanPreview": "additions/book-drive-f40e91310e4dc8bfa96b/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Русский букварь",
+    "ru": "Скан издания «Русский букварь»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-671dbb454293490adcb1",
+  "title": "Долой неграмотность",
+  "authors": [
+    "Элькина Д. Ю."
+  ],
+  "year": "1920",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Внешкол. подотд. МОНО",
+  "bibliography": "Элькина Д. Ю. Долой неграмотность! (Букварь для взрослых) / Д. Ю. Элькина. – Москва: Внешкол. подотд. МОНО, 1920. – 8 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-671dbb454293490adcb1/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1-dBHZohAl9sJcLRr8zQbDLI8-NpaOFs8/view",
+  "scanPreview": "additions/book-drive-671dbb454293490adcb1/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Долой неграмотность",
+    "ru": "Скан издания «Долой неграмотность»"
+  }
+}

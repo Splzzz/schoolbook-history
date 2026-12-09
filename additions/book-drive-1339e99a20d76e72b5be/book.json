@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-1339e99a20d76e72b5be",
+  "title": "Букварь",
+  "authors": [
+    "Васильев А. Г."
+  ],
+  "year": "1940",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Ташкент",
+  "publisher": "Госучпедгиз УзбССР",
+  "bibliography": "Васильев А.Г. Букварь. Учебник русского языка для 2-го класса узбекской начальной школы / А.Г. Васильев. – Ид. 3-е. – Ташкент: Госучпедгиз УзбССР, 1940. – 116 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-1339e99a20d76e72b5be/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1xQ3D0EllfnXPde0BxaD4mgbjDXujFfjg/view",
+  "scanPreview": "additions/book-drive-1339e99a20d76e72b5be/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь",
+    "ru": "Скан издания «Букварь»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-7fadc7eabdc2e05e92cc",
+  "title": "The step-by-step primer",
+  "authors": [
+    "Burnz E. B."
+  ],
+  "year": "1892",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "New York",
+  "publisher": "Burnz & Co",
+  "bibliography": "Burnz E. B. The step-by-step primer a self-instructor in reading / Eliza Boardman Burnz. – New York: Burnz & Co, 1892. – 94 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-7fadc7eabdc2e05e92cc/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1wO-EVyHEHJh-0rM07lAkMBoN4oyu_gYD/view",
+  "scanPreview": "additions/book-drive-7fadc7eabdc2e05e92cc/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The step-by-step primer",
+    "ru": "Скан издания «The step-by-step primer»"
+  }
+}

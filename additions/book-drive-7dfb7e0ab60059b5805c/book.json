@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-7dfb7e0ab60059b5805c",
+  "title": "Родное слово. Год 1",
+  "authors": [
+    "Ушинский К. Д."
+  ],
+  "year": "1905",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "тип. М. Меркушева",
+  "bibliography": "Ушинский К. Д. Родное слово для детей младшего возраста. Год первый. Азбука и первая после азбуки книга для чтения, с прописями, образцами для первоначальной рисовки / К. Д. Ушинский. – Изд. 137-е. – Санкт-Петербург: тип. М. Меркушева, 1905. – 110 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-7dfb7e0ab60059b5805c/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1oIeTjVDlQpJOHxxNTaNKxMxtBa0CXPdS/view",
+  "scanPreview": "additions/book-drive-7dfb7e0ab60059b5805c/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Родное слово. Год 1",
+    "ru": "Скан издания «Родное слово. Год 1»"
+  }
+}

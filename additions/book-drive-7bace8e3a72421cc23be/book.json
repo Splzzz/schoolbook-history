@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-7bace8e3a72421cc23be",
+  "title": "The New Beacon Primer",
+  "authors": [
+    "James Hiram Fassett"
+  ],
+  "year": "1921",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "Boston",
+  "publisher": "Ginn & C°",
+  "bibliography": "Fassett James Hiram The New Beacon Primer Paperback. – Boston: Ginn & C°, 1921. – 152 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-7bace8e3a72421cc23be/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1zhHyFb_VNEC81TmtfVGHm0RSEvIYIhjY/view",
+  "scanPreview": "additions/book-drive-7bace8e3a72421cc23be/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The New Beacon Primer",
+    "ru": "Скан издания «The New Beacon Primer»"
+  }
+}

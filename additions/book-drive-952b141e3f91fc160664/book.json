@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-952b141e3f91fc160664",
+  "title": "Abecedna Knixica",
+  "authors": [
+    "Dajnko P."
+  ],
+  "year": "1833",
+  "country": {
+    "ru": "Словения",
+    "en": "Slovenia"
+  },
+  "languages": [
+    {
+      "ru": "Словенский",
+      "en": "Slovenian"
+    }
+  ],
+  "place": "Radgona",
+  "publisher": "pri Aljozji Wajcingeri, knigári",
+  "bibliography": "Dajnko P. Abecedna Knixica na hitro ino lehko podvuɥenje Slovenskega branja. – Radgona: pri Aljozji Wajcingeri, knigári, 1833. – 29 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-952b141e3f91fc160664/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/13Z0HZWhonjZY8bAw4CWpg6dn3tPfG1yC/view",
+  "scanPreview": "additions/book-drive-952b141e3f91fc160664/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Abecedna Knixica",
+    "ru": "Скан издания «Abecedna Knixica»"
+  }
+}

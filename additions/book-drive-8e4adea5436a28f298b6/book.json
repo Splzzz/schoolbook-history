@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-8e4adea5436a28f298b6",
+  "title": "Букварь железнодорожника",
+  "authors": [],
+  "year": "1921",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Б.м.",
+  "publisher": "Литературно-издательский отдел Цектрана",
+  "bibliography": "Букварь железнодорожника. – Б.м.: Литературно-издательский отдел Цектрана, 1921. – 27 с. (Культурно-Просветительный отдел Цектрана).",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-8e4adea5436a28f298b6/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1LeEioAa6EiZpSK9VNTpCuhGhUbNKva6E/view",
+  "scanPreview": "additions/book-drive-8e4adea5436a28f298b6/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь железнодорожника",
+    "ru": "Скан издания «Букварь железнодорожника»"
+  }
+}

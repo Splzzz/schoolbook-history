@@ -1,0 +1,34 @@
+{
+  "id": "book-drive-e15ebf31956c97351ba6",
+  "title": "Janua",
+  "authors": [
+    "Comenii J. A."
+  ],
+  "year": "1768",
+  "country": {
+    "ru": "Польша",
+    "en": "Poland"
+  },
+  "languages": [
+    {
+      "ru": "Латинский",
+      "en": "Latin"
+    },
+    {
+      "ru": "Польский",
+      "en": "Polish"
+    }
+  ],
+  "place": "Vilnæ",
+  "publisher": "S.R. Majestatis & Reipublicæ PP",
+  "bibliography": "Comenii J. A. Janua aurea reserata diarum lingvarum / Joanis Amos Comenii. – Vilnæ: S.R. Majestatis & Reipublicæ PP, 1768. – 188 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-e15ebf31956c97351ba6/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/15-pY2yViqd1oMSMFTIRMpOlTKSf3NwZN/view",
+  "scanPreview": "additions/book-drive-e15ebf31956c97351ba6/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Janua",
+    "ru": "Скан издания «Janua»"
+  }
+}

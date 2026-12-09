@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-e599c4307e3b7fce1f5a",
+  "title": "Lustiges Lesen (fragment)",
+  "authors": [],
+  "year": "1928",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Breslau",
+  "publisher": "Ferdinant Hiet",
+  "bibliography": "Lustiges Lesen. Fibel für Hilfsschulen. – Breslau: Ferdinant Hiet, 1928. – 65 s. (fragment)",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-e599c4307e3b7fce1f5a/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1Bfw78f57N1CLKdHdgmYzaQy47_d92ZRx/view",
+  "scanPreview": "additions/book-drive-e599c4307e3b7fce1f5a/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Lustiges Lesen (fragment)",
+    "ru": "Скан издания «Lustiges Lesen (fragment)»"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "book-drive-2160f3a5da1b95c360b9",
+  "title": "Французская азбука",
+  "authors": [],
+  "year": "1845",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    },
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "К. Шамов",
+  "bibliography": "Французская азбука в пользу детей, учащихся сему языку. – Москва: К. Шамов, 1845. – 24 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-2160f3a5da1b95c360b9/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1clu3mDYLOcOpVIMGsGItTOrdOFijquri/view",
+  "scanPreview": "additions/book-drive-2160f3a5da1b95c360b9/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Французская азбука",
+    "ru": "Скан издания «Французская азбука»"
+  }
+}

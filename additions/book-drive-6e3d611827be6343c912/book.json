@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-6e3d611827be6343c912",
+  "title": "Ноты-буквы",
+  "authors": [
+    "Мироносицкий П. П."
+  ],
+  "year": "1905",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Синодальная тип.",
+  "bibliography": "Мироносицкий П. П. Ноты-буквы: Певческая грамота для начал. шк. и нар. хоров: Сост. по англ. букв. методе П.П. Мироносицкий. Кн. 1-2. – Санкт-Петербург: Синодальная тип., 1905. – 2 т.; 27.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-6e3d611827be6343c912/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/126Q0zlMSSN_xtrSwmEk3CRvPNlqHnK2F/view",
+  "scanPreview": "additions/book-drive-6e3d611827be6343c912/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Ноты-буквы",
+    "ru": "Скан издания «Ноты-буквы»"
+  }
+}

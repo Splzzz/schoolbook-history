@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-ae5228c5fc42ba7fd5ed",
+  "title": "Естественная история",
+  "authors": [],
+  "year": "1871",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Издание братьев Салаевых",
+  "bibliography": "Естественная история в 10 картинках с текстом / Перевод с немецкого. – Москва: Издание братьев Салаевых, 1871. – 40 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-ae5228c5fc42ba7fd5ed/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1OjlYk4Q8U8G_oJ-MqmV4Ht96vEcHCa0v/view",
+  "scanPreview": "additions/book-drive-ae5228c5fc42ba7fd5ed/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Естественная история",
+    "ru": "Скан издания «Естественная история»"
+  }
+}

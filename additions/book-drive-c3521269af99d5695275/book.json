@@ -1,0 +1,32 @@
+{
+  "id": "book-drive-c3521269af99d5695275",
+  "title": "Осетинский букварь с русским переводом",
+  "authors": [],
+  "year": "1862",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    },
+    {
+      "ru": "Осетинский",
+      "en": "Ossetian"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Осетинский букварь с русским переводом. – Тифлис, 1862. – 41 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-c3521269af99d5695275/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1u3yMY9TmCCwBW-coE09U_NGHLYfDanLm/view",
+  "scanPreview": "additions/book-drive-c3521269af99d5695275/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Осетинский букварь с русским переводом",
+    "ru": "Скан издания «Осетинский букварь с русским переводом»"
+  }
+}

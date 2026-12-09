@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-51dd071c5665aaae75b2",
+  "title": "Православное учение",
+  "authors": [
+    "Платон (Лёвшин П. Е.)"
+  ],
+  "year": "1784",
+  "country": {
+    "ru": "Австрия",
+    "en": "Austria"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Вена",
+  "publisher": "Печ. Иосиф Курцбек",
+  "bibliography": "Платон (Лёвшин П. Е.) Православное учение, или сокращенная христианская богословия. – Вена: Печ. Иосиф Курцбек, 1784. – 236 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-51dd071c5665aaae75b2/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1z2LqZunSj3Cab6M7gktdEkNg4if1UtZv/view",
+  "scanPreview": "additions/book-drive-51dd071c5665aaae75b2/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Православное учение",
+    "ru": "Скан издания «Православное учение»"
+  }
+}

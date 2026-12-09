@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-27372b1f36db3ae50e4d",
+  "title": "Учебная книга по русскому языку ч. 2",
+  "authors": [
+    "Ушаков Д."
+  ],
+  "year": "1930",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва; Ленинград",
+  "publisher": "Госиздат",
+  "bibliography": "Ушаков Д. Учебная книга по русскому языку. Грамматика. Правописание. Произношение. Развитие речи. Для второго года обучения. Часть 2 / Д. Ушаков, А. Смирнова и Н. Щепетова. – Изд-е 15-е. – Москва; Ленинград: Госиздат, 1930. – 88 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-27372b1f36db3ae50e4d/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1Wei4p6MLcrNogjd8m5_FgvIdYedZwmDh/view",
+  "scanPreview": "additions/book-drive-27372b1f36db3ae50e4d/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Учебная книга по русскому языку ч. 2",
+    "ru": "Скан издания «Учебная книга по русскому языку ч. 2»"
+  }
+}

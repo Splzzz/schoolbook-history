@@ -1,0 +1,32 @@
+{
+  "id": "book-drive-08ab392a860844da52f8",
+  "title": "First year language reader",
+  "authors": [
+    "Baker F. T.",
+    "Carpenter G. R.",
+    "Owen K. B."
+  ],
+  "year": "1908",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "New York",
+  "publisher": "The Macmillan Company",
+  "bibliography": "Baker F. T., Carpenter G. R., Owen K. B. First year language reader / Franklin T. Baker, George R. Carpenter, Katharine B. Owen. – New York: The Macmillan Company, 1908. – 138 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-08ab392a860844da52f8/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1RC5EomRnnAHYKhwuorwrm0kg2HhKA4P0/view",
+  "scanPreview": "additions/book-drive-08ab392a860844da52f8/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of First year language reader",
+    "ru": "Скан издания «First year language reader»"
+  }
+}

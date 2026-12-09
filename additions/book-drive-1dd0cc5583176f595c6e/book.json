@@ -1,0 +1,34 @@
+{
+  "id": "book-drive-1dd0cc5583176f595c6e",
+  "title": "Künstlich New ABC Buch",
+  "authors": [
+    "Hutter E."
+  ],
+  "year": "1593",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Греческий",
+      "en": "Greek"
+    },
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Hamburg",
+  "publisher": "Jandeck",
+  "bibliography": "Hutter E. Künstlich New ABC Buch; darauf ein Knabe Ebraisch, Griechisch, Lateinisch, Deutsch lesen lernen kann / Elias Hutter. – Hamburg: Jandeck, 1593. – 63 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-1dd0cc5583176f595c6e/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/148_J9INuzwy321VQmelrXn59P_vFr87N/view",
+  "scanPreview": "additions/book-drive-1dd0cc5583176f595c6e/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Künstlich New ABC Buch",
+    "ru": "Скан издания «Künstlich New ABC Buch»"
+  }
+}

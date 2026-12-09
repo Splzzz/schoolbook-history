@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-3175c7871da2eb7d2f9e",
+  "title": "Русский букварь",
+  "authors": [
+    "Сатаров В. Н."
+  ],
+  "year": "1903",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Тип. «Рус. т-ва печ. и изд. Дела»",
+  "bibliography": "Сатаров В. Н. Русский букварь для совместного обучения чтению и письму: с рис. в тексте, образцами письма и материалом для самостоят. работ : особым отд. Учен. Ком. М-ва Нар. Просвещения допущен к клас. употреблению в нач. нар. училищах / сост. В. Н. Сатаров. – Москва: Тип. «Рус. т-ва печ. и изд. Дела», 1903. – 72 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-3175c7871da2eb7d2f9e/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1sB64oZ5SawASXERgWRLAVUJsr63Y5RDK/view",
+  "scanPreview": "additions/book-drive-3175c7871da2eb7d2f9e/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Русский букварь",
+    "ru": "Скан издания «Русский букварь»"
+  }
+}

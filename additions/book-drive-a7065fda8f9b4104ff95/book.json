@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-a7065fda8f9b4104ff95",
+  "title": "S úsměvem! Čitanka pro I. postupný ročník obecných škol",
+  "authors": [
+    "Josef Pavlovský"
+  ],
+  "year": "1937",
+  "country": {
+    "ru": "Чехия",
+    "en": "Czechia"
+  },
+  "languages": [
+    {
+      "ru": "Чешский",
+      "en": "Czech"
+    }
+  ],
+  "place": "Praha",
+  "publisher": "Statní Nakl.",
+  "bibliography": "Pavlovský J. S úsměvem!: čitanka pro I. postupný ročník obecných škol / Josef Pavlovský. – Praha: Statní Nakl., 1937. – 127 s.",
+  "keywords": [],
+  "pdf": "",
+  "cloudUrl": "https://drive.google.com/file/d/1Ube6BSy6PghFjYeX-Y_dPJtZtSxseiRJ/view",
+  "cover": "additions/book-drive-a7065fda8f9b4104ff95/copy.jpg",
+  "scanPreview": "additions/book-drive-a7065fda8f9b4104ff95/copy.jpg",
+  "coverAlt": {
+    "ru": "Изображение издания «S úsměvem! Čitanka pro I. postupný ročník obecných škol»",
+    "en": "Image from S úsměvem! Čitanka pro I. postupný ročník obecných škol"
+  }
+}

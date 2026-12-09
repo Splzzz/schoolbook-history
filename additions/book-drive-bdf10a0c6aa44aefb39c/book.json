@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-bdf10a0c6aa44aefb39c",
+  "title": "Славянский букварь",
+  "authors": [],
+  "year": "1866",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Церковнославянский",
+      "en": "Church Slavonic"
+    }
+  ],
+  "place": "Киево-Печерская Лавра",
+  "publisher": "типография Киево-Печерской Лавры",
+  "bibliography": "Славянский или церковный букварь. – Киево-Печерская Лавра: типография Киево-Печерской Лавры, 1866. – 80 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-bdf10a0c6aa44aefb39c/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/14JuvoYzrNoDhzHX2v8T1AKJ5MePpEXSV/view",
+  "scanPreview": "additions/book-drive-bdf10a0c6aa44aefb39c/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Славянский букварь",
+    "ru": "Скан издания «Славянский букварь»"
+  }
+}

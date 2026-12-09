@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-10b8e52297baa6801858",
+  "title": "The First Primer. Being the Alphabet in Pictures and Words",
+  "authors": [
+    "J. M. D. Meiklejohn"
+  ],
+  "year": "1881",
+  "country": {
+    "ru": "Канада",
+    "en": "Canada"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "Toronto",
+  "publisher": "W. J. Gage and Company",
+  "bibliography": "The First Primer: Being the Alphabet in Pictures and Words / edited by J. M. D. Meiklejohn. – Toronto: W. J. Gage and Company, 1881.",
+  "keywords": [],
+  "pdf": "",
+  "cloudUrl": "https://drive.google.com/file/d/1u8Cfa8SRtvweHiNvP0QupRrLmvDsMlu-/view",
+  "cover": "additions/book-drive-10b8e52297baa6801858/copy.jpg",
+  "scanPreview": "additions/book-drive-10b8e52297baa6801858/copy.jpg",
+  "coverAlt": {
+    "ru": "Изображение издания «The First Primer. Being the Alphabet in Pictures and Words»",
+    "en": "Image from The First Primer. Being the Alphabet in Pictures and Words"
+  }
+}

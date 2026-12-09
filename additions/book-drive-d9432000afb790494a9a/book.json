@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-d9432000afb790494a9a",
+  "title": "Second Eclectic Reader",
+  "authors": [
+    "McGuffey W. H."
+  ],
+  "year": "1920",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "New York, Cincinnati, Chicago",
+  "publisher": "American Book Company",
+  "bibliography": "McGuffey W.H. Second Eclectic Reader. Revised Edition / W.H. McGuffey. – New York, Cincinnati, Chicago: American Book Company, 1920. – 160 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-d9432000afb790494a9a/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/11HfyWEr1QTHdzdBj5Yimx2up5r0GJ6P5/view",
+  "scanPreview": "additions/book-drive-d9432000afb790494a9a/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Second Eclectic Reader",
+    "ru": "Скан издания «Second Eclectic Reader»"
+  }
+}

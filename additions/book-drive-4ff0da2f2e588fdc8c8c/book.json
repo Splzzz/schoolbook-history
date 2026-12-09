@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-4ff0da2f2e588fdc8c8c",
+  "title": "Дружок (фрагмент)",
+  "authors": [],
+  "year": "1882",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Одесса",
+  "publisher": "[Изд. Р. Н. К.]",
+  "bibliography": "Дружок. Русский букварь с наставлением для обучающих по звуковому способу в 30 уроков выучить читать и писать. – Изд. 2-е. – Одесса: [Изд. Р. Н. К.], 1882. – 47 с. : ил., 1 табл.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-4ff0da2f2e588fdc8c8c/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1bNvCvO9IkRnP0X7vxPHoTOVmARnatUDk/view",
+  "scanPreview": "additions/book-drive-4ff0da2f2e588fdc8c8c/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Дружок (фрагмент)",
+    "ru": "Скан издания «Дружок (фрагмент)»"
+  }
+}

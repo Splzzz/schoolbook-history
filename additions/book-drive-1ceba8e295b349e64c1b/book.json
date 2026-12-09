@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-1ceba8e295b349e64c1b",
+  "title": "Abécédaire des écoles chrétiennes",
+  "authors": [],
+  "year": "",
+  "country": {
+    "ru": "Бельгия",
+    "en": "Belgium"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Abécédaire des écoles chrétiennes. Avec figures. – Tournai: D. Casterman, 18[-?]. – 99 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-1ceba8e295b349e64c1b/preview.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1JL1FAYOYRSaFgxQ3eT6gytQvkvunHeI3/view",
+  "scanPreview": "additions/book-drive-1ceba8e295b349e64c1b/preview.jpg",
+  "coverAlt": {
+    "en": "Scan of Abécédaire des écoles chrétiennes",
+    "ru": "Скан издания «Abécédaire des écoles chrétiennes»"
+  }
+}

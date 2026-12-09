@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-612fc94fd1f8635687c0",
+  "title": "Das Alphabetbüchlein",
+  "authors": [
+    "[Ickelsamer V.]"
+  ],
+  "year": "1533",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Marpurg",
+  "publisher": "F. Rhodus",
+  "bibliography": "[Ickelsamer V.] Das Alphabetbüchlein mit silben und namen / [Valentin Incelsame]. – Marpurg: F. Rhodus, 1533. – 47 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-612fc94fd1f8635687c0/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1MKLdZhEk_SFC3VtxvMTbPXVwgm0lJ-Q3/view",
+  "scanPreview": "additions/book-drive-612fc94fd1f8635687c0/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Das Alphabetbüchlein",
+    "ru": "Скан издания «Das Alphabetbüchlein»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-b6fbee3dcc6bc38640ab",
+  "title": "English spelling book",
+  "authors": [
+    "Houstoun W."
+  ],
+  "year": "1826",
+  "country": {
+    "ru": "Великобритания",
+    "en": "Great Britain"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "London",
+  "publisher": "H. Quelch",
+  "bibliography": "Houstoun W. Houstoun`s English spelling book / William Houstoun. – London: H. Quelch, 1826. – 144 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-b6fbee3dcc6bc38640ab/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1UCXXOWtJmEmUjtsbN5SIBQvN9v_LGp_2/view",
+  "scanPreview": "additions/book-drive-b6fbee3dcc6bc38640ab/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of English spelling book",
+    "ru": "Скан издания «English spelling book»"
+  }
+}

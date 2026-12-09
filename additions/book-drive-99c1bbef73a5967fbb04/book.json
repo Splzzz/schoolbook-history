@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-99c1bbef73a5967fbb04",
+  "title": "Kinderleben im Jahresweben",
+  "authors": [],
+  "year": "1937",
+  "country": {
+    "ru": "Австрия",
+    "en": "Austria"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Wien",
+  "publisher": "Deuscher Verlag für Jugend und Folk",
+  "bibliography": "Kinderleben im Jahresweben. Lesebuch für die meite zweite Stufe der österreichischen Volksschulen. Herausgegeben von einer Lehrerarbeitsgemeinschaft Bildschmuck von Franz Kraft. – Wien: Deuscher Verlag für Jugend und Folk, 1937. – 125 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-99c1bbef73a5967fbb04/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1esxSFyjyof3lvewZjAVmzz8H437tZxra/preview",
+  "scanPreview": "additions/book-drive-99c1bbef73a5967fbb04/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Kinderleben im Jahresweben",
+    "ru": "Скан издания «Kinderleben im Jahresweben»"
+  }
+}

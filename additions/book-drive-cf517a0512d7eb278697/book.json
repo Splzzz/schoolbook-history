@@ -1,0 +1,38 @@
+{
+  "id": "book-drive-cf517a0512d7eb278697",
+  "title": "Orbis sensualium trilinguis",
+  "authors": [
+    "Johan Amos Comenii"
+  ],
+  "year": "1703",
+  "country": {
+    "ru": "Венгрия",
+    "en": "Hungary"
+  },
+  "languages": [
+    {
+      "ru": "Латынь",
+      "en": "Latin"
+    },
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    },
+    {
+      "ru": "Венгерский",
+      "en": "Hungarian"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Comenii Joh. A. Orbis sensualiumtrilinguis. Hoc est: Omnium fundamentalium in Mundo rerum & in vita aƐtionumNomenclatura. Latina, Germanica &Hangarica / Johan Amos Comenii. – Budapest, 1703. – 263, [9].",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-cf517a0512d7eb278697/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1d2X4b-SsNjdMe5HVtpeFXUU0e_FjupJ7/preview",
+  "scanPreview": "additions/book-drive-cf517a0512d7eb278697/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Orbis sensualium trilinguis",
+    "ru": "Скан издания «Orbis sensualium trilinguis»"
+  }
+}

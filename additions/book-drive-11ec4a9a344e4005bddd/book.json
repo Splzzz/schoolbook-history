@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-11ec4a9a344e4005bddd",
+  "title": "Школьный товарищ",
+  "authors": [
+    "Греков К."
+  ],
+  "year": "1879",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Острогожск",
+  "publisher": "издание П. А. Лесницкаго",
+  "bibliography": "Греков К. Школьный товарищ. Книга для совместного обучения чтению, письму и рисованию по клеткам / К. Греков. – Острогожск: издание П. А. Лесницкаго, 1879. – 162 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-11ec4a9a344e4005bddd/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/19Ce5-78bTlAOgE2eE6b_7vDisA5txFta/preview",
+  "scanPreview": "additions/book-drive-11ec4a9a344e4005bddd/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Школьный товарищ",
+    "ru": "Скан издания «Школьный товарищ»"
+  }
+}

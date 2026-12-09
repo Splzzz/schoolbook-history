@@ -1,0 +1,31 @@
+{
+  "id": "book-drive-1421a857ce902782c019",
+  "title": "Neue Fibel (fragment)",
+  "authors": [
+    "Reiman A.",
+    "Tollert A."
+  ],
+  "year": "[1915]",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Berlin",
+  "publisher": "L. Oehmigke' s Verlag (R. Appelius)",
+  "bibliography": "Reiman A., Tollert A. Neue Fibel fur Volkschulen / A. Reiman, A.Tollert. – Berlin: L. Oehmigke' s Verlag (R. Appelius), [1915]. – 119 s. (fragment)",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-1421a857ce902782c019/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/17S56wJ_ocQlQLbslcsT_REijpsohXlIX/view",
+  "scanPreview": "additions/book-drive-1421a857ce902782c019/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Neue Fibel (fragment)",
+    "ru": "Скан издания «Neue Fibel (fragment)»"
+  }
+}

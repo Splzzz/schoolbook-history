@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-4f8a6a0fdcca9545cb76",
+  "title": "Первый шаг",
+  "authors": [
+    "Вахтеров В. П."
+  ],
+  "year": "1922",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Государственное издательство",
+  "bibliography": "Вахтеров В. П. Первый шаг: букварь для чтения и письма / Вахтеров В. П. – Изд. испр. – Москва: Государственное издательство, 1922. – 32 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-4f8a6a0fdcca9545cb76/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1pnQFT_Kf7pieUCiTQfN_I9CvRAl8fq5o/view",
+  "scanPreview": "additions/book-drive-4f8a6a0fdcca9545cb76/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Первый шаг",
+    "ru": "Скан издания «Первый шаг»"
+  }
+}

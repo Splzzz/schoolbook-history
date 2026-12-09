@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-57030490e56be344bb78",
+  "title": "Начальная книжка",
+  "authors": [],
+  "year": "1867",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Изд. Досуг и Дело",
+  "bibliography": "Начальная книжка, – Санкт-Петербург: Изд. Досуг и Дело, 1867. – 54 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-57030490e56be344bb78/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1xHKcID72-9BaB9ExdtHd9txNtUOrgQUa/preview",
+  "scanPreview": "additions/book-drive-57030490e56be344bb78/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Начальная книжка",
+    "ru": "Скан издания «Начальная книжка»"
+  }
+}

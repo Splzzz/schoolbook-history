@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-cfff7ca884c76fa68a97",
+  "title": "Наглядные уроки письма",
+  "authors": [
+    "Флеров В. А."
+  ],
+  "year": "1916",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "[б. и.]",
+  "bibliography": "Флеров В. А. Наглядные уроки письма: прописи, картинки, задачи, правила: пособие для учащихся, согласно данным современной психологии / Всеволод Флеров. – Изд. 10-е. – Москва: [б. и.], 1916. – Кн. 1: Первые шаги. – 64с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-cfff7ca884c76fa68a97/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1jLPqDPuxg9qDAuywfiXGaPGWJTICLOlG/view",
+  "scanPreview": "additions/book-drive-cfff7ca884c76fa68a97/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Наглядные уроки письма",
+    "ru": "Скан издания «Наглядные уроки письма»"
+  }
+}

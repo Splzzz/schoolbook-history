@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-5bb9ca79986bc09f34b2",
+  "title": "Verse and Prose for Beginners in Reading",
+  "authors": [
+    "Scudder H. E."
+  ],
+  "year": "1893",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "Boston",
+  "publisher": "published by Houghton, Mifflin & Co., printed and electrotyped by H.O. Houghton & Co.",
+  "bibliography": "Scudder H. E. Verse and Prose for Beginners in Reading: Selected from English and American Literature / Horace Elisha Scudder. – Boston: published by Houghton, Mifflin & Co., printed and electrotyped by H.O. Houghton & Co., 1893. – XII, 98p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-5bb9ca79986bc09f34b2/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1v4fP6lO9zz2rK1zxhlyIDvTtBaNaxUyY/view",
+  "scanPreview": "additions/book-drive-5bb9ca79986bc09f34b2/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Verse and Prose for Beginners in Reading",
+    "ru": "Скан издания «Verse and Prose for Beginners in Reading»"
+  }
+}

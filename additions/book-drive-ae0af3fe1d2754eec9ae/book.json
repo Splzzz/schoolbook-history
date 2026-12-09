@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-ae0af3fe1d2754eec9ae",
+  "title": "The Jem primer",
+  "authors": [],
+  "year": "",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "The Jem primer. – New York: Philip J. Cozans, 18[-?]. – 24 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-ae0af3fe1d2754eec9ae/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/16zZkzt9qZoSDMOXAwsDPoi06mBseecVW/view",
+  "scanPreview": "additions/book-drive-ae0af3fe1d2754eec9ae/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The Jem primer",
+    "ru": "Скан издания «The Jem primer»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-24ba84b58621a705b463",
+  "title": "A new guide to the English tongue",
+  "authors": [
+    "Dilworth Th."
+  ],
+  "year": "1820",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "New York",
+  "publisher": "D. D. Smith, W. B. Gilley and G. Long",
+  "bibliography": "Dilworth Th. A new guide to the English tongue: in five parts / Thomas Dilworth. – New York: D. D. Smith, W. B. Gilley and G. Long, 1820. – 144 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-24ba84b58621a705b463/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1rxNckT6RelpdYakrW0F9UfdJSw57RIbA/view",
+  "scanPreview": "additions/book-drive-24ba84b58621a705b463/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of A new guide to the English tongue",
+    "ru": "Скан издания «A new guide to the English tongue»"
+  }
+}

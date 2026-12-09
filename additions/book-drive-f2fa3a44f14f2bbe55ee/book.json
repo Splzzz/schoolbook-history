@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-f2fa3a44f14f2bbe55ee",
+  "title": "Новая русская азбука",
+  "authors": [
+    "Павлов А. П."
+  ],
+  "year": "1907",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Изд. Алексеевс. воен. училища",
+  "bibliography": "Павлов А. П. Новая русская азбука: для скорейшего изучения процесса чтения и письма взрослыми и детьми / сост. А. П. Павлов. – Москва: Изд. Алексеевс. воен. училища,1907. – 16 с., 1 л. портр.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-f2fa3a44f14f2bbe55ee/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1pk9Rv5RR6xCeGbXHe8TkBtzvH54BDvcr/view",
+  "scanPreview": "additions/book-drive-f2fa3a44f14f2bbe55ee/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Новая русская азбука",
+    "ru": "Скан издания «Новая русская азбука»"
+  }
+}

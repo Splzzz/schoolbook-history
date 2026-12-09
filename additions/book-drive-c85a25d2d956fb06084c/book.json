@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-c85a25d2d956fb06084c",
+  "title": "Deutsches lesebuch für Frankreichs schulen",
+  "authors": [
+    "Ermeler C. F."
+  ],
+  "year": "1829",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Paris",
+  "publisher": "Baudry",
+  "bibliography": "Ermeler C.F. Deutsches lesebuch für Frankreichs schulen / C.F. Ermeler. – Paris: Baudry, 1829. – VIII, 408 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-c85a25d2d956fb06084c/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1zmq1rzLanroVmglT_WoXK4ltGQ7QJuV0/view",
+  "scanPreview": "additions/book-drive-c85a25d2d956fb06084c/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Deutsches lesebuch für Frankreichs schulen",
+    "ru": "Скан издания «Deutsches lesebuch für Frankreichs schulen»"
+  }
+}

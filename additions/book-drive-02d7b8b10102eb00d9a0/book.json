@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-02d7b8b10102eb00d9a0",
+  "title": "Abécédaire catholique",
+  "authors": [],
+  "year": "1846",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "Dole",
+  "publisher": "Prudont, DL",
+  "bibliography": "Abécédaire catholique. – Dole: Prudont, DL, 1846. – 120 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-02d7b8b10102eb00d9a0/preview.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1kNff1dEzDQHbFut4qzYQMBH1u8LymceD/view",
+  "scanPreview": "additions/book-drive-02d7b8b10102eb00d9a0/preview.jpg",
+  "coverAlt": {
+    "en": "Scan of Abécédaire catholique",
+    "ru": "Скан издания «Abécédaire catholique»"
+  }
+}

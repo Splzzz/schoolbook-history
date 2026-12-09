@@ -1,0 +1,34 @@
+{
+  "id": "book-drive-67d109ea7197b322fe98",
+  "title": "Букварь",
+  "authors": [
+    "Тихомиров Д. И."
+  ],
+  "year": "1914",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    },
+    {
+      "ru": "Церковнославянский",
+      "en": "Church Slavonic"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "тип. Т-ва И. Д. Сытина",
+  "bibliography": "Тихомиров Д. И. Букварь для совместного обучения письму, русскому и церковнославянскому чтению и счету: для нар. шк. / сост. Д. Тихомиров, Е. Тихомирова, с картинками в тексте. – Изд. 159-е, значит. доп. – Москва: тип. Т-ва И. Д. Сытина, 1914. – 122 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-67d109ea7197b322fe98/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1KsSAh6GYQAYarHTNTRy1w_HFw841wfeg/view",
+  "scanPreview": "additions/book-drive-67d109ea7197b322fe98/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь",
+    "ru": "Скан издания «Букварь»"
+  }
+}

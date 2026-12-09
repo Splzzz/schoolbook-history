@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-475138bb91aec7eabbc2",
+  "title": "Русский букварь для обучения письму и чтению",
+  "authors": [
+    "Вахтеров В. П."
+  ],
+  "year": "1921",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Б. м.",
+  "publisher": "Нижнедевицкий Унаробраз",
+  "bibliography": "Вахтеров В. П. Русский букварь для обучения письму и чтению по новой орфографии / В. П. Вахтеров. – Б. м.: Нижнедевицкий Унаробраз, 1921. – 50 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-475138bb91aec7eabbc2/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1mANN865RRoClnm0j2bVTezoQEiqkBoSe/view",
+  "scanPreview": "additions/book-drive-475138bb91aec7eabbc2/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Русский букварь для обучения письму и чтению",
+    "ru": "Скан издания «Русский букварь для обучения письму и чтению»"
+  }
+}

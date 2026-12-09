@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-6968dbaa6ca8442d0b61",
+  "title": "Fibel für die katholischen Volksschulen",
+  "authors": [],
+  "year": "1865",
+  "country": {
+    "ru": "Австрия",
+    "en": "Austria"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Wien",
+  "publisher": "Im kaiferlich königlichen Schulbücher Verlage",
+  "bibliography": "Fibel für die katholischen Volksschulen im Kaiserthume Österreich. – Wien: Im kaiferlich königlichen Schulbücher Verlage, 1865. – 86 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-6968dbaa6ca8442d0b61/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/11HxV3gC6QD6kqhJThOQUJDkk3EnM4CCC/view",
+  "scanPreview": "additions/book-drive-6968dbaa6ca8442d0b61/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Fibel für die katholischen Volksschulen",
+    "ru": "Скан издания «Fibel für die katholischen Volksschulen»"
+  }
+}

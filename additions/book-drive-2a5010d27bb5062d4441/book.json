@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-2a5010d27bb5062d4441",
+  "title": "Новая русская азбука",
+  "authors": [
+    "Давис И."
+  ],
+  "year": "1923",
+  "country": {
+    "ru": "Латвия",
+    "en": "Latvia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Рига",
+  "publisher": "АО Вальтерс и Рапа",
+  "bibliography": "Давис И. Новая русская азбука. Обучение чтению, письму и разговорной речи по наглядно-практическому методу / И. Давис. – Рига: АО Вальтерс и Рапа, 1923. – [1], 32, [2] с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-2a5010d27bb5062d4441/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1hs3oLk9VonQW0hdYGw9-FFTVoLf7pvzC/view",
+  "scanPreview": "additions/book-drive-2a5010d27bb5062d4441/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Новая русская азбука",
+    "ru": "Скан издания «Новая русская азбука»"
+  }
+}

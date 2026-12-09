@@ -1,0 +1,34 @@
+{
+  "id": "book-drive-fbfb2a287475f1fdb069",
+  "title": "Азбука в картинках",
+  "authors": [
+    "Греков Ф. В."
+  ],
+  "year": "1913",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    },
+    {
+      "ru": "Церковнославянский",
+      "en": "Church Slavonic"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "тип. Г. Лисснера и Д. Собко",
+  "bibliography": "Греков Ф. В. Азбука в картинках с подвижными-разрезными буквами: Обучение чтению (рус. и церковнослав.) и письму со многими картинками и образцами для письма / Ф. В. Греков. – 2-е изд., испр. и улучш. – Москва: тип. Г. Лисснера и Д. Собко, 1913. – 58 с., вкл. 3 с. на обл.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-fbfb2a287475f1fdb069/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1ZTrMMU9BsTb8ChTdLtzStRhxPLrG-HbD/view",
+  "scanPreview": "additions/book-drive-fbfb2a287475f1fdb069/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Азбука в картинках",
+    "ru": "Скан издания «Азбука в картинках»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-9cdcbf9c4231509465ca",
+  "title": "Ученье – свет. Первая книга для чтения",
+  "authors": [
+    "Лебедев В."
+  ],
+  "year": "1908",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Синод. тип.",
+  "bibliography": "Лебедев В. Ученье – свет: Первая после букваря кн. для чтения, рассказа, письма и рисования / В. Лебедев. – Москва: Синод. тип., 1908. – 142 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-9cdcbf9c4231509465ca/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/165eg16sfxwIHNQBNQ_cdq-do8ErANQLG/view",
+  "scanPreview": "additions/book-drive-9cdcbf9c4231509465ca/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Ученье – свет. Первая книга для чтения",
+    "ru": "Скан издания «Ученье – свет. Первая книга для чтения»"
+  }
+}

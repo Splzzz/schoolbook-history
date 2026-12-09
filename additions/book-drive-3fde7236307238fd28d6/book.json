@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-3fde7236307238fd28d6",
+  "title": "Chumm, wer wänd go wandere! Eine Reimfibel für die Aargauer Kinder",
+  "authors": [
+    "Anna Zellweger"
+  ],
+  "year": "1927",
+  "country": {
+    "ru": "Чехия",
+    "en": "Czechia"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Aarau",
+  "publisher": "Kant. Lehrmittelverlag",
+  "bibliography": "Zellweger A. Chumm, wer wänd go wandere! Eine Reimfibel für die Aargauer Kinder / Anna Zellweger. – Aarau: Kant. Lehrmittelverlag, 1927. – 95 s.",
+  "keywords": [],
+  "pdf": "",
+  "cloudUrl": "https://drive.google.com/file/d/1K_NRar8yiU4j9rKTV-C_XKDFG7tF5Zzq/view",
+  "cover": "additions/book-drive-3fde7236307238fd28d6/copy.jpg",
+  "scanPreview": "additions/book-drive-3fde7236307238fd28d6/copy.jpg",
+  "coverAlt": {
+    "ru": "Изображение издания «Chumm, wer wänd go wandere! Eine Reimfibel für die Aargauer Kinder»",
+    "en": "Image from Chumm, wer wänd go wandere! Eine Reimfibel für die Aargauer Kinder"
+  }
+}

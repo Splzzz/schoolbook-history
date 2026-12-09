@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-01e95f0aae07a1cba418",
+  "title": "First Lessons in Reading",
+  "authors": [
+    "Fundenberg E. H."
+  ],
+  "year": "1894",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "New York, Cincinnati, Chicago",
+  "publisher": "American Book Company",
+  "bibliography": "Fundenberg E. H. First Lessons in Reading: Based on the Phonic-word Method / Elizabeth Fundenberg. – New York, Cincinnati, Chicago: American Book Company, 1894. – 80 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-01e95f0aae07a1cba418/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1pBqwrBu4pN1Pmus06FI7GBLaXoVnDmzE/view",
+  "scanPreview": "additions/book-drive-01e95f0aae07a1cba418/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of First Lessons in Reading",
+    "ru": "Скан издания «First Lessons in Reading»"
+  }
+}

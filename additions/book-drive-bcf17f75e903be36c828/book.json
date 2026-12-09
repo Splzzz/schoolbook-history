@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-bcf17f75e903be36c828",
+  "title": "Курс арифметики",
+  "authors": [
+    "Марков С. А."
+  ],
+  "year": "1859",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "тип. Имп. Акад. наук",
+  "bibliography": "Марков С. А. Курс арифметики, составленный по гимназической программе С. Марковым: В 3 ч., с особым прибавлением, содержащим в себе табл. чисел от 41700, с их делителями / С. А. Марков. – Санкт-Петербург: тип. Имп. Акад. наук, 1859. – 218 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-bcf17f75e903be36c828/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1O9xoWzjQepQcid-NmE5d6NAVx2YHlNau/view",
+  "scanPreview": "additions/book-drive-bcf17f75e903be36c828/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Курс арифметики",
+    "ru": "Скан издания «Курс арифметики»"
+  }
+}

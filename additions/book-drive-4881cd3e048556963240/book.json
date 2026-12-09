@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-4881cd3e048556963240",
+  "title": "Букварек",
+  "authors": [
+    "Зачиняев А. И."
+  ],
+  "year": "1912",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "ред. журн. «Обновление шк.»",
+  "bibliography": "Зачиняев. А. И. Букварек: (Прямой рукопис. шрифт) / Александр Зачиняев; [Ил.: И. Билибин]. – Санкт-Петербург: ред. журн. «Обновление шк.», 1912. – 64 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-4881cd3e048556963240/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1FWJv-OFDKNjjdq8EPlYWEqO3F5jMGBd4/view",
+  "scanPreview": "additions/book-drive-4881cd3e048556963240/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварек",
+    "ru": "Скан издания «Букварек»"
+  }
+}

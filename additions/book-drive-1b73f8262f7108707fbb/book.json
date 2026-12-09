@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-1b73f8262f7108707fbb",
+  "title": "Мать-наставница. Азбука и первое чтение",
+  "authors": [
+    "А. Е. Разин"
+  ],
+  "year": "ценз. 1875",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург; Москва",
+  "publisher": "М. О. Вольф",
+  "bibliography": "Разин А.Е. Мать-наставница: Азбука и первое чтение / [Соч.] А. Разина; С 28 табл. рис. Г. Пилатти. – Санкт-Петербург; Москва: М.О. Вольф, ценз. 1875 (Санкт-Петербург). – [4], 112 с., 2 л. фронт. (ил., грав. тит. л.): ил.",
+  "keywords": [],
+  "pdf": "",
+  "cloudUrl": "https://drive.google.com/file/d/1TbDYSBXS19poDMuktViZ7ocS-94sFGmw/view",
+  "cover": "additions/book-drive-1b73f8262f7108707fbb/copy.jpg",
+  "scanPreview": "additions/book-drive-1b73f8262f7108707fbb/copy.jpg",
+  "coverAlt": {
+    "ru": "Изображение издания «Мать-наставница. Азбука и первое чтение»",
+    "en": "Image from Мать-наставница. Азбука и первое чтение"
+  }
+}

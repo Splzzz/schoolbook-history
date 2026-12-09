@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-9e629809d47ce4e0715e",
+  "title": "Lesebuch für die Unterklassen Schweizerischer Volksschulen. Dritter Theil. Siebente Auflage",
+  "authors": [
+    "Herold Eberhard"
+  ],
+  "year": "1880",
+  "country": {
+    "ru": "Чехия",
+    "en": "Czechia"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Zürich",
+  "publisher": "Friedrich Schultheiß",
+  "bibliography": "Eberhard H. Lesebuch für die Unterklassen Schweizerischer Volksschulen. Dritter Theil / Herold Eberhard. – Zürich: Drück und Verlag von Friedrich Schultheiß, 1880. – 110 s.",
+  "keywords": [],
+  "pdf": "",
+  "cloudUrl": "https://drive.google.com/file/d/1ulrri_dqghSuok1Nc0y7xolGtoWFHVrU/view",
+  "cover": "additions/book-drive-9e629809d47ce4e0715e/copy.jpg",
+  "scanPreview": "additions/book-drive-9e629809d47ce4e0715e/copy.jpg",
+  "coverAlt": {
+    "ru": "Изображение издания «Lesebuch für die Unterklassen Schweizerischer Volksschulen. Dritter Theil. Siebente Auflage»",
+    "en": "Image from Lesebuch für die Unterklassen Schweizerischer Volksschulen. Dritter Theil. Siebente Auflage"
+  }
+}

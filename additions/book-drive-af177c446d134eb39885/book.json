@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-af177c446d134eb39885",
+  "title": "Елка ч.1",
+  "authors": [
+    "Дараган А. М."
+  ],
+  "year": "1889",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Типография товарищества М. О. Вольф",
+  "bibliography": "Дараган А. М. Елка. Подарок на Рождество. / А. М. Дараган. – Ч. 1. – Санкт-Петербург: Типография товарищества М. О. Вольф, 1889. – 71 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-af177c446d134eb39885/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1_8CjM28I1TzQV0OLzCbsbHuhg2FMT9y8/preview",
+  "scanPreview": "additions/book-drive-af177c446d134eb39885/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Елка ч.1",
+    "ru": "Скан издания «Елка ч.1»"
+  }
+}

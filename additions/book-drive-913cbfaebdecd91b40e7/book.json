@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-913cbfaebdecd91b40e7",
+  "title": "Abécédaire haitien",
+  "authors": [],
+  "year": "1851",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Abécédaire haitien, a l'usage de la jeunesse, suivi d'un précis historique chronologique et géographique sur l'ile d'Haiti, jusqu'en. – Pas de place, 1847 / 1851. – 47 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-913cbfaebdecd91b40e7/preview.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1Ze6MLsWNklpTw8wXuKpcHTWXmJ37RODA/view",
+  "scanPreview": "additions/book-drive-913cbfaebdecd91b40e7/preview.jpg",
+  "coverAlt": {
+    "en": "Scan of Abécédaire haitien",
+    "ru": "Скан издания «Abécédaire haitien»"
+  }
+}

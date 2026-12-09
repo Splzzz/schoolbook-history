@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-a189061ad96b2e3067b4",
+  "title": "The New American Citizen",
+  "authors": [
+    "Mintz F. S."
+  ],
+  "year": "1909",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "New York",
+  "publisher": "The Macmillan Company",
+  "bibliography": "Mintz F. S. The New American Citizen. A reader for foreigners / Frances Sankstone Mintz. – New York: The Macmillan Company, 1909. – 206 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-a189061ad96b2e3067b4/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/17ZoIn24HvvlFUM7Ykwoz3_KiVxdjQzs0/view",
+  "scanPreview": "additions/book-drive-a189061ad96b2e3067b4/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The New American Citizen",
+    "ru": "Скан издания «The New American Citizen»"
+  }
+}

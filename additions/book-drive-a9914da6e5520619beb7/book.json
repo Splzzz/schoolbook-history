@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-a9914da6e5520619beb7",
+  "title": "Abecédnik za šóle po méstih",
+  "authors": [],
+  "year": "1846",
+  "country": {
+    "ru": "Австрия",
+    "en": "Austria"
+  },
+  "languages": [
+    {
+      "ru": "Словенский",
+      "en": "Slovenian"
+    }
+  ],
+  "place": "V Tersti",
+  "publisher": "I. Papš, vladarski natiskar",
+  "bibliography": "Abecédnik za šóle po méstih. – V Tersti: I. Papš, vladarski natiskar, 1846. – 48 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-a9914da6e5520619beb7/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1OFTg9e-K-YG02fDr1sTMgdUJiEldm48U/view",
+  "scanPreview": "additions/book-drive-a9914da6e5520619beb7/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Abecédnik za šóle po méstih",
+    "ru": "Скан издания «Abecédnik za šóle po méstih»"
+  }
+}

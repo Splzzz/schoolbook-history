@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-84d3e7f66a869ed979e8",
+  "title": "Русский букварь",
+  "authors": [
+    "Вахтеров В. П."
+  ],
+  "year": "1921",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Дебальцево",
+  "publisher": "Советская тип.",
+  "bibliography": "Вахтеров В. П. Русский букварь / В. П. Вахтеров. – Дебальцево: Советская тип., 1921. – 22 с. – (Дебальцевское народное культурно-просветительное общество; № 10).",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-84d3e7f66a869ed979e8/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1njQEePbXOb9wwtJZRCEwGUVtvNK0F915/view",
+  "scanPreview": "additions/book-drive-84d3e7f66a869ed979e8/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Русский букварь",
+    "ru": "Скан издания «Русский букварь»"
+  }
+}

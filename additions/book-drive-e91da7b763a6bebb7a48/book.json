@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-e91da7b763a6bebb7a48",
+  "title": "Ключ к знанию",
+  "authors": [
+    "Черновский С. А."
+  ],
+  "year": "1922",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Оренбург",
+  "publisher": "Кирггосиздат",
+  "bibliography": "Черновский С. А. Ключ к знанию. Букварь для взрослых / С. А. Черновский; Киргизская Центральная Чрезвычайная Комиссия по ликвидации неграмотности. – Оренбург: Кирггосиздат, 1922. – 31 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-e91da7b763a6bebb7a48/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/13DHDH7qf0KOFEe_o7gMrAD5B6ev-nJzP/view",
+  "scanPreview": "additions/book-drive-e91da7b763a6bebb7a48/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Ключ к знанию",
+    "ru": "Скан издания «Ключ к знанию»"
+  }
+}

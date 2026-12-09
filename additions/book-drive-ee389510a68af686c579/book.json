@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-ee389510a68af686c579",
+  "title": "Живое слово",
+  "authors": [],
+  "year": "1897",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "А. Ф. Девриен",
+  "bibliography": "Живое слово: Пособие для наглядного обучения в семье и школе – Санкт-Петербург: А. Ф. Девриен, 1897. – 52 с., 24 с. цвет. ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-ee389510a68af686c579/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1a42xDXCCiP426zHvx1ofL_mlotDeFnks/view",
+  "scanPreview": "additions/book-drive-ee389510a68af686c579/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Живое слово",
+    "ru": "Скан издания «Живое слово»"
+  }
+}

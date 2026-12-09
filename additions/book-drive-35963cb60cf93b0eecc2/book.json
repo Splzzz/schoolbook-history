@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-35963cb60cf93b0eecc2",
+  "title": "Малютка экономка, или Добрая дочь",
+  "authors": [],
+  "year": "1824",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "тип. П. Кузнецова",
+  "bibliography": "Малютка экономка, или Добрая дочь: С гравированными картинками:Перевод с немецкого. – Загл. шмуцтит: Малютка экономка: Полезное чтение для малолетних девиц, служащее наставлением в различных предметах хозяйства. – Москва: тип. П. Кузнецова, 1824. – 54 с., 6 л. ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-35963cb60cf93b0eecc2/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1cvKTx185MvmSVfsqAR5-Z-O_nIn4ifQS/view",
+  "scanPreview": "additions/book-drive-35963cb60cf93b0eecc2/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Малютка экономка, или Добрая дочь",
+    "ru": "Скан издания «Малютка экономка, или Добрая дочь»"
+  }
+}

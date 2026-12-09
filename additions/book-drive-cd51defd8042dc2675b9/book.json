@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-cd51defd8042dc2675b9",
+  "title": "История русской литературы",
+  "authors": [
+    "Кирпичников А. И."
+  ],
+  "year": "1869",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "тип. Грачева и К°",
+  "bibliography": "Кирпичников А. И. История русской литературы: (Для учащихся) / Сост. А. Кирпичников, преп. Моск. гимназии. – Москва: тип. Грачева и К°, 1869. – [4], 191 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-cd51defd8042dc2675b9/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1egrTbl_jQHpy7bwvunBoEoo1YFF63w5A/preview",
+  "scanPreview": "additions/book-drive-cd51defd8042dc2675b9/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of История русской литературы",
+    "ru": "Скан издания «История русской литературы»"
+  }
+}

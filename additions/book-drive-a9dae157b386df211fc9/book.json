@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-a9dae157b386df211fc9",
+  "title": "Наше прошлое. Рассказы из русской истории",
+  "authors": [],
+  "year": "1913",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Задруга",
+  "bibliography": "Наше прошлое: Рассказы из русской истории / Под ред. Е.И. Вишнякова, С.П. Мельгунова [и др.]. Ч. 1 До Петра Велико. – Москва: Задруга, 1913. – VII, 367 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-a9dae157b386df211fc9/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1mCb8JhviIS424kHbJ8KSaf9wuMAVhiPl/preview",
+  "scanPreview": "additions/book-drive-a9dae157b386df211fc9/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Наше прошлое. Рассказы из русской истории",
+    "ru": "Скан издания «Наше прошлое. Рассказы из русской истории»"
+  }
+}

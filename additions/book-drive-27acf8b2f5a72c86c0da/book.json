@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-27acf8b2f5a72c86c0da",
+  "title": "Bauern ABC",
+  "authors": [
+    "Franz Pocci"
+  ],
+  "year": "1856",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "München",
+  "publisher": "Katholischer Bücherverlag",
+  "bibliography": "Pocci Franz Bauern ABC von Franz Pocci. – München: Katholischer Bücherverlag, 1856. – 115 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-27acf8b2f5a72c86c0da/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1x9AW080wD6ReiRP3B-lUj0Ps41l7cH4A/view",
+  "scanPreview": "additions/book-drive-27acf8b2f5a72c86c0da/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Bauern ABC",
+    "ru": "Скан издания «Bauern ABC»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-2169740f0b06658ea41a",
+  "title": "A new guide to the English tongue",
+  "authors": [
+    "Thomas Dilworth"
+  ],
+  "year": "",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Dilworth Thomas A new guide to the English tongue: in five parts / Th. Dilworth. – N.P.: McMillan, 18[-?]. – 144 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-2169740f0b06658ea41a/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1FpqAkaMCOF54VenrGlaYw-OHSIs9XMHw/view",
+  "scanPreview": "additions/book-drive-2169740f0b06658ea41a/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of A new guide to the English tongue",
+    "ru": "Скан издания «A new guide to the English tongue»"
+  }
+}

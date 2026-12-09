@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-dfffa2fb5dfea6eac966",
+  "title": "The Cyr Readers. Book four",
+  "authors": [
+    "Cyr E. M."
+  ],
+  "year": "1903",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "Boston",
+  "publisher": "Ginn & Company",
+  "bibliography": "Cyr E. M. The Cyr Readers. Arranged by grades. Book four / Ellen M. Cyr. – Boston: Ginn & Company, 1903. – 208 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-dfffa2fb5dfea6eac966/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/16ANk8Trvyfs8fDvd22U_c2CI1yUKZPPH/view",
+  "scanPreview": "additions/book-drive-dfffa2fb5dfea6eac966/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The Cyr Readers. Book four",
+    "ru": "Скан издания «The Cyr Readers. Book four»"
+  }
+}

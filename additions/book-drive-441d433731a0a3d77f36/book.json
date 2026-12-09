@@ -1,0 +1,38 @@
+{
+  "id": "book-drive-441d433731a0a3d77f36",
+  "title": "Neuer Orbis pictus für die Jugend",
+  "authors": [
+    "Gailer J. E."
+  ],
+  "year": "1835",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Латинский",
+      "en": "Latin"
+    },
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    },
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "Reutlingen",
+  "publisher": "J. C. M. Jun",
+  "bibliography": "Gailer J. E. Neuer Orbis pictus für die Jugend / Jacob Eberhard Gailer. – Reutlingen: J. C. M. Jun, 1835. – 706, [3], [13].",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-441d433731a0a3d77f36/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1_l-T0Vay7qneyT3GqeF4xOsZakB0PIEI/view",
+  "scanPreview": "additions/book-drive-441d433731a0a3d77f36/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Neuer Orbis pictus für die Jugend",
+    "ru": "Скан издания «Neuer Orbis pictus für die Jugend»"
+  }
+}

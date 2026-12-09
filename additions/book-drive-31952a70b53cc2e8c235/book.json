@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-31952a70b53cc2e8c235",
+  "title": "Букварь (фрагмент)",
+  "authors": [
+    "Тихомиров Д. И."
+  ],
+  "year": "1873",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Бр. Салаевы",
+  "bibliography": "Тихомиров Д. И. Букварь для совместного обучения чтению и письму. С картинками и статьями для первоначальных упражнений в объяснительном чтении для народных школ / Д. И. Тихомиров, Е. Н. Тихомирова. – Москва: Бр. Салаевы, 1873. – VIII, 80 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-31952a70b53cc2e8c235/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1iVbEVmP-FI_7WjglhwrDg357KAaeaICM/view",
+  "scanPreview": "additions/book-drive-31952a70b53cc2e8c235/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь (фрагмент)",
+    "ru": "Скан издания «Букварь (фрагмент)»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-1eafb423466d3657359c",
+  "title": "Русская азбука для детей",
+  "authors": [
+    "Водовозов В."
+  ],
+  "year": "1873",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "[Санкт-Петербург]",
+  "publisher": "тип. А. М. Котомина и В. О. Демакова",
+  "bibliography": "Водовозов В. Русская азбука для детей / сост. В. Водовозов. – [Санкт-Петербург]: тип. А. М. Котомина и В. О. Демакова, 1873. – VIII, 91 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-1eafb423466d3657359c/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1XEB5w4wFN2wsghFLFruk15ZNZLs-KgVV/view",
+  "scanPreview": "additions/book-drive-1eafb423466d3657359c/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Русская азбука для детей",
+    "ru": "Скан издания «Русская азбука для детей»"
+  }
+}

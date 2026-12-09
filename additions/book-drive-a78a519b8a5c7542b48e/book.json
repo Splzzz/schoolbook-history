@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-a78a519b8a5c7542b48e",
+  "title": "Азбука для обучения взрослых",
+  "authors": [
+    "Петроградское общество грамотности"
+  ],
+  "year": "1917",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Петроград",
+  "publisher": "Б. и.",
+  "bibliography": "Азбука для обучения взрослых / Петроградское общество грамотности. – Петроград: Б. и., 1917. – 8 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-a78a519b8a5c7542b48e/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1NwfCHzftv2jgVymTeYkRuMKIU6WU9Db3/view",
+  "scanPreview": "additions/book-drive-a78a519b8a5c7542b48e/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Азбука для обучения взрослых",
+    "ru": "Скан издания «Азбука для обучения взрослых»"
+  }
+}

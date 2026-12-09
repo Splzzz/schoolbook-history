@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-ebf2f12a7d4fb97af41c",
+  "title": "Analytical Sixth Reader",
+  "authors": [
+    "Edwards R."
+  ],
+  "year": "1867",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "Chicago",
+  "publisher": "Geo. & C. W. Sherwood",
+  "bibliography": "Edwards R. Analytical Sixth Reader / Richard Edwards. – Chicago: Geo. & C. W. Sherwood, 1867. – 494 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-ebf2f12a7d4fb97af41c/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1Qb4H8016l00cPczX3ON1Rh5zbhhx_P1b/view",
+  "scanPreview": "additions/book-drive-ebf2f12a7d4fb97af41c/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Analytical Sixth Reader",
+    "ru": "Скан издания «Analytical Sixth Reader»"
+  }
+}

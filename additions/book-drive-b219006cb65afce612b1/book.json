@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-b219006cb65afce612b1",
+  "title": "Ученье – свет: русский букварь",
+  "authors": [
+    "Лебедев В."
+  ],
+  "year": "1908",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Лебедев В. Ученье – свет: русский букварь: чтение и письмо: с 222 рис., 2 табл. для рисования, 1 хромолитографир. табл. цветов, прописями, листом для подвиж. азбуки и метод. указаниями для учащих / сост. В. Лебедев. – Изд. 10-е, печ. без переем. с 5-го изд. – Москва: 1908. – 128 с., 7 табл.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-b219006cb65afce612b1/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/18aQ6kqWSNlUl_5ScK2iD9aggOOa9e4xr/preview",
+  "scanPreview": "additions/book-drive-b219006cb65afce612b1/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Ученье – свет: русский букварь",
+    "ru": "Скан издания «Ученье – свет: русский букварь»"
+  }
+}

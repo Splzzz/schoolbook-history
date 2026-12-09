@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-d30817dafe1534beca62",
+  "title": "Abécédaire des petits garçons",
+  "authors": [],
+  "year": "1845",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Abécédaire des petits garçons, avec des leçonstirées de leursjeux et de leurs occupations ordinaires. – Paris:à la librairie de l'enfance et de la jeunesse, P. C. Lehuby, successeur de M. Pierre Blanchard, imprimerie de E. Duverger, 1845. – 71, I p., 4 p.ills.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-d30817dafe1534beca62/preview.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1rk3pleUiJzRiDbhCpNXeuyGXd0Gk1Sdz/view",
+  "scanPreview": "additions/book-drive-d30817dafe1534beca62/preview.jpg",
+  "coverAlt": {
+    "en": "Scan of Abécédaire des petits garçons",
+    "ru": "Скан издания «Abécédaire des petits garçons»"
+  }
+}

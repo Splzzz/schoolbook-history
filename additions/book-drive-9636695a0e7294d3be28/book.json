@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-9636695a0e7294d3be28",
+  "title": "Букварик в картинках",
+  "authors": [],
+  "year": "1885",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Литогр. П. Щеглова",
+  "bibliography": "Букварик в картинках. – Москва: Литогр. П. Щеглова, 1885. – 8 с., 4 л. цв. ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-9636695a0e7294d3be28/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1KwleSyl4YBXzpuuUgosv0Fw5Ubf-YTcU/view",
+  "scanPreview": "additions/book-drive-9636695a0e7294d3be28/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварик в картинках",
+    "ru": "Скан издания «Букварик в картинках»"
+  }
+}

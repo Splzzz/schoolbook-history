@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-332a0ff70f5a264a1321",
+  "title": "Русская хрестоматия для детей",
+  "authors": [
+    "Галахов А. Д."
+  ],
+  "year": "1855",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Унив. Тип.",
+  "bibliography": "Галахов А. Д. Русская хрестоматия для детей, или Книга для первоначального чтения и практического изучения русского языка / А. Д. Галахов. – Москва: Унив. Тип., 1855. – 292 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-332a0ff70f5a264a1321/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/13Bdxahfebx_DJ1rTvfzdVICm04S9eZHM/preview",
+  "scanPreview": "additions/book-drive-332a0ff70f5a264a1321/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Русская хрестоматия для детей",
+    "ru": "Скан издания «Русская хрестоматия для детей»"
+  }
+}

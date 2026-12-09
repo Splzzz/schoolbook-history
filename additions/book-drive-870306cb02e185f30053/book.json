@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-870306cb02e185f30053",
+  "title": "Самоучитель (фрагмент)",
+  "authors": [
+    "Кузнецов А."
+  ],
+  "year": "1884",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "И. Д. Сытин",
+  "bibliography": "Кузнецов А. Самоучитель, или Новейшая и полная энциклопедическая российская азбука, составленная по новейшей, ныне употребляемой, методе, и с новыми облегчениями для чтения, Александром Кузнецовым / А. Кузнецов. – Москва: И. Д. Сытин, 1884.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-870306cb02e185f30053/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1NsjsdIwH-E69wbkFfQBcfLDRvQ-rEDq2/view",
+  "scanPreview": "additions/book-drive-870306cb02e185f30053/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Самоучитель (фрагмент)",
+    "ru": "Скан издания «Самоучитель (фрагмент)»"
+  }
+}

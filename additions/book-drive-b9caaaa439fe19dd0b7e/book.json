@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-b9caaaa439fe19dd0b7e",
+  "title": "Букварь",
+  "authors": [
+    "Корчинский Х. В."
+  ],
+  "year": "1907",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Тип. т-ва М. О. Вольф",
+  "bibliography": "Корчинский Х. В. Букварь. Школа обучения – образования / сост. Х. В. Корчинский; [рис. акад. А. П. Соколова]. – 2-e, изд., испр. – Санкт-Петербург: Тип. т-ва М. О. Вольф, 1907. – 68 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-b9caaaa439fe19dd0b7e/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1PWIobnHZlp6xs1ctyz1WVJn8ApznrOFZ/view",
+  "scanPreview": "additions/book-drive-b9caaaa439fe19dd0b7e/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь",
+    "ru": "Скан издания «Букварь»"
+  }
+}

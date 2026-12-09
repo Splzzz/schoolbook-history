@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-fc4e87d2e5e1e2ab189a",
+  "title": "Aunt Mary's Primer",
+  "authors": [],
+  "year": "1851",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "Providence",
+  "publisher": "Mather & Burr",
+  "bibliography": "Aunt Mary's Primer: Adorned with a Hundred and Twenty Pretty Pictures. – Providence: Mather & Burr, 1851. – 32 p",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-fc4e87d2e5e1e2ab189a/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1xsXfFPp80ohaXm7XbMs3H5RtQ6vR2-UP/view",
+  "scanPreview": "additions/book-drive-fc4e87d2e5e1e2ab189a/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Aunt Mary's Primer",
+    "ru": "Скан издания «Aunt Mary's Primer»"
+  }
+}

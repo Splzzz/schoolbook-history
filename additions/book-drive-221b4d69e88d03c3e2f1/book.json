@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-221b4d69e88d03c3e2f1",
+  "title": "The New England primer",
+  "authors": [],
+  "year": "1777",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "Boston",
+  "publisher": "Printed by Edvard Draper",
+  "bibliography": "The New England primer improved for the more easy attaining the True Reading of English to which is added, the Assembly of Divines, and Mr. Cotton's catechism. – Boston: Printed by Edvard Draper, 1777. – [84]p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-221b4d69e88d03c3e2f1/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1zTx2LlCOHca72ZIFpRa1DhsTT2q-pft7/view",
+  "scanPreview": "additions/book-drive-221b4d69e88d03c3e2f1/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The New England primer",
+    "ru": "Скан издания «The New England primer»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-d4b142145e7c02225c7d",
+  "title": "Bilder aus dem Familienleben",
+  "authors": [
+    "Bonn F."
+  ],
+  "year": "1874",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Leipzig",
+  "publisher": "Verlag von Alphons Dürr",
+  "bibliography": "Bonn F. Bilder aus dem Familienleben Original Radierungen von Bugo Zürner / F. Bonn. – Leipzig: Verlag von Alphons Dürr, 1874. – 14 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-d4b142145e7c02225c7d/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1sZ3DJvMuHwOnMfrZIIWrIbiEn7Hw1iBh/view",
+  "scanPreview": "additions/book-drive-d4b142145e7c02225c7d/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Bilder aus dem Familienleben",
+    "ru": "Скан издания «Bilder aus dem Familienleben»"
+  }
+}

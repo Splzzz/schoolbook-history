@@ -1,0 +1,31 @@
+{
+  "id": "book-drive-d2c61d7c8ec1e9450356",
+  "title": "The progressive course in reading",
+  "authors": [
+    "Aldrich G. I.",
+    "Forbes A."
+  ],
+  "year": "1900",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "New York, Cincinnati, Chicago",
+  "publisher": "American Book Company",
+  "bibliography": "Aldrich G. I., Forbes, A. The progressive course in reading. Part I. Information – Literature – Oral expression / George I. Aldrich, Alexander Forbes. – New York, Cincinnati, Chicago: American Book Company, 1900. – 240 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-d2c61d7c8ec1e9450356/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1rLEo_1k3I8Axkk4fmMOQ31km0uxBtOMa/view",
+  "scanPreview": "additions/book-drive-d2c61d7c8ec1e9450356/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The progressive course in reading",
+    "ru": "Скан издания «The progressive course in reading»"
+  }
+}

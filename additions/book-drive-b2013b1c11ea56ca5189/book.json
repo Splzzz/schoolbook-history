@@ -1,0 +1,34 @@
+{
+  "id": "book-drive-b2013b1c11ea56ca5189",
+  "title": "Родное корельское",
+  "authors": [
+    "Толмачевская А."
+  ],
+  "year": "1887",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Карельский",
+      "en": "Karelian"
+    },
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Типография А.А.Карцева",
+  "bibliography": "Толмачевская А. Родное карельское: карельско-русский букварь для легчайшего обучения грамоте карельских детей, со статьями для первоначального чтения и краткими карельско-русским и русско-карельским словарями / А. Толмачевская. – Москва: Типография А.А.Карцева, 1887. – 66 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-b2013b1c11ea56ca5189/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/182IjXeep8w4RmYFdiMIc9l4onEEVYiJp/preview",
+  "scanPreview": "additions/book-drive-b2013b1c11ea56ca5189/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Родное корельское",
+    "ru": "Скан издания «Родное корельское»"
+  }
+}

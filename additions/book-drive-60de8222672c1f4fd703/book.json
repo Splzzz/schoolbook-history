@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-60de8222672c1f4fd703",
+  "title": "Новая краткая азбука",
+  "authors": [],
+  "year": "1900",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "М.",
+  "publisher": "Тип. т-ва И. Д. Сытина",
+  "bibliography": "Новая краткая азбука с рисунками. – Изд. 6-е. – М.: Тип. т-ва И. Д. Сытина, 1900. – 62 с. – (Народная азбука).",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-60de8222672c1f4fd703/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1OXXd98YuggV55HjnSGSk9m8MVxfydoPy/view",
+  "scanPreview": "additions/book-drive-60de8222672c1f4fd703/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Новая краткая азбука",
+    "ru": "Скан издания «Новая краткая азбука»"
+  }
+}

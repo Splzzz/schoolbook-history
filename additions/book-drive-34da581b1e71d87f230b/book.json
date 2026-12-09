@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-34da581b1e71d87f230b",
+  "title": "Meine bunte fibel",
+  "authors": [],
+  "year": "1936",
+  "country": {
+    "ru": "Бразилия",
+    "en": "Brazil"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "São Leopoldo",
+  "publisher": "verlag Rotermund & Co",
+  "bibliography": "Meine bunte fibel. Herausgegeben vom Deutschen Evangelischen Lehrerveren von Rio Grande do Sul. – 2. Auflage. – São Leopoldo: verlag Rotermund & Co, 1936. – 64 S.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-34da581b1e71d87f230b/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/155xb05Bd-2h5FPnJBXY7oXGhqG0nTKxt/view",
+  "scanPreview": "additions/book-drive-34da581b1e71d87f230b/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Meine bunte fibel",
+    "ru": "Скан издания «Meine bunte fibel»"
+  }
+}

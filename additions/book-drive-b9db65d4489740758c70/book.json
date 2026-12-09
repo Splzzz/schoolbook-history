@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-b9db65d4489740758c70",
+  "title": "Азбука для совместного обучения чтению и письму",
+  "authors": [
+    "П. А. Авилова"
+  ],
+  "year": "1904",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Типография И. Н. Скороходова",
+  "bibliography": "Авилова П. А. Азбука для совместного обучения чтению и письму: для нач. шк. / сост. П. А. Авилова. – Санкт-Петербург: Тип. И. Н. Скороходова, 1904. – 24 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cloudUrl": "https://drive.google.com/file/d/13jR2Xe6Pe_Az1CiWdOO5bdK-Ii3I5Cl6/view",
+  "cover": "additions/book-drive-b9db65d4489740758c70/copy.jpg",
+  "scanPreview": "additions/book-drive-b9db65d4489740758c70/copy.jpg",
+  "coverAlt": {
+    "ru": "Изображение издания «Азбука для совместного обучения чтению и письму»",
+    "en": "Image from Азбука для совместного обучения чтению и письму"
+  }
+}

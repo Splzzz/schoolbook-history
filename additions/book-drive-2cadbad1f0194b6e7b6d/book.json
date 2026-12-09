@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-2cadbad1f0194b6e7b6d",
+  "title": "Abezeda",
+  "authors": [
+    "Primic J. N."
+  ],
+  "year": "1812",
+  "country": {
+    "ru": "Австрия",
+    "en": "Austria"
+  },
+  "languages": [
+    {
+      "ru": "Словенский",
+      "en": "Slovenian"
+    }
+  ],
+  "place": "Gradz",
+  "publisher": "natisnjena ino se najde per Aloisiju Tushu",
+  "bibliography": "Primic J. N. Abezeda sa Şlovénze katéri se hózhejo Şlovénsko brati nauzhiti. Prava Pot k’ Dobrimu Stanu, ali Ena beseda ob pravim zhasi / Janez Nepomuk Primic. – Gradz: natisnjena ino se najde per Aloisiju Tushu, 1812. – 30, 34 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-2cadbad1f0194b6e7b6d/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1bVg9303Lhlr_vyNZCvTYnchqnwD6F1mQ/view",
+  "scanPreview": "additions/book-drive-2cadbad1f0194b6e7b6d/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Abezeda",
+    "ru": "Скан издания «Abezeda»"
+  }
+}

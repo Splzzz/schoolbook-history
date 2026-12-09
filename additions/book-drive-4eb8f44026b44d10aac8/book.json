@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-4eb8f44026b44d10aac8",
+  "title": "Pismenost ali Gramatika",
+  "authors": [
+    "Vodnik V."
+  ],
+  "year": "1811",
+  "country": {
+    "ru": "Словения",
+    "en": "Slovenia"
+  },
+  "languages": [
+    {
+      "ru": "Словенский",
+      "en": "Slovenian"
+    }
+  ],
+  "place": "V’ Ljublani",
+  "publisher": "Leopold Eger",
+  "bibliography": "Vodnik V. Pismenost ali Gramatika sa Perve Shole / Valentin Vodnik. – V’ Ljublani: Leopold Eger, 1811. – 190 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-4eb8f44026b44d10aac8/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1WGuUay1Q6UvLt1KYbV1m41ztgJxTLlzO/view",
+  "scanPreview": "additions/book-drive-4eb8f44026b44d10aac8/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Pismenost ali Gramatika",
+    "ru": "Скан издания «Pismenost ali Gramatika»"
+  }
+}

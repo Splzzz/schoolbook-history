@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-d79a6034564e5d5ffc90",
+  "title": "Abécédaire des arts ét métiers",
+  "authors": [
+    "Blanchard M. A."
+  ],
+  "year": "1863",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "Paris",
+  "publisher": "libraires Fonteney et Peltier et imprimerie de Corbeil,typ. et stér. de Crété fils",
+  "bibliography": "Blanchard M. A. Abécédaire des arts ét métiers illustré. – Paris: libraires Fonteney et Peltier et imprimerie de Corbeil,typ. et stér. de Crété fils, 1863. – 71 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-d79a6034564e5d5ffc90/preview.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1qOu95f7hVxpuhV4uYZ4rNdn0ggqnZ9KT/view",
+  "scanPreview": "additions/book-drive-d79a6034564e5d5ffc90/preview.jpg",
+  "coverAlt": {
+    "en": "Scan of Abécédaire des arts ét métiers",
+    "ru": "Скан издания «Abécédaire des arts ét métiers»"
+  }
+}

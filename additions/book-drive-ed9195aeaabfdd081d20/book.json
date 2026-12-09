@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-ed9195aeaabfdd081d20",
+  "title": "Учебник грамоты для молодых солдат",
+  "authors": [
+    "Миропольский С."
+  ],
+  "year": "1888",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Издание комиссии педагогического музея военно-учебных заведений",
+  "bibliography": "Миропольский С. Учебник грамоты для молодых солдат. – Санкт-Петербург: Издание комиссии педагогического музея военно-учебных заведений, 1888. – 111 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-ed9195aeaabfdd081d20/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1W-m5k0WlSkZ1IreGwhc5U8nJ9PpF8LfH/view",
+  "scanPreview": "additions/book-drive-ed9195aeaabfdd081d20/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Учебник грамоты для молодых солдат",
+    "ru": "Скан издания «Учебник грамоты для молодых солдат»"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-8b25434c3920777042fe",
+  "title": "First book of reading lesson",
+  "authors": [],
+  "year": "1868",
+  "country": {
+    "ru": "Канада",
+    "en": "Canada"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "Toronto",
+  "publisher": "James Campbell and Son",
+  "bibliography": "First book of reading lesson. Part II. – Toronto: James Campbell and Son, 1868. – 80 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-8b25434c3920777042fe/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1DEFcxyItnduY91kQzH3OPhdAYJ9Iqp-f/view",
+  "scanPreview": "additions/book-drive-8b25434c3920777042fe/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of First book of reading lesson",
+    "ru": "Скан издания «First book of reading lesson»"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-7ea343d32d128a864a66",
+  "title": "Erstes Bilder-Lesebuch für Uebung der Lautirmethode (fragment)",
+  "authors": [],
+  "year": "1851",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Stuttgart",
+  "publisher": "Wissions Verlag",
+  "bibliography": "Erstes Bilder-Lesebuch für Uebung der Lautirmethode, zum Anschauungsunterricht und zu Derftandes-übungen, mit Derbindung des Unterrichts im Rechnen, in Haus und Schule für Kinder von drei bis acht Jahren. – Stuttgart: Wissions Verlag, 1851 (fragment).",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-7ea343d32d128a864a66/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1s_x-AjYXMRVdpUByP-6eClUXH9PHhrk1/view",
+  "scanPreview": "additions/book-drive-7ea343d32d128a864a66/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Erstes Bilder-Lesebuch für Uebung der Lautirmethode (fragment)",
+    "ru": "Скан издания «Erstes Bilder-Lesebuch für Uebung der Lautirmethode (fragment)»"
+  }
+}

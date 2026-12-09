@@ -1,0 +1,34 @@
+{
+  "id": "book-drive-517aa803be31392329f0",
+  "title": "Kraynska Grammatika",
+  "authors": [
+    "Marcus (a santo Antonio Paduano)"
+  ],
+  "year": "1768",
+  "country": {
+    "ru": "Словения",
+    "en": "Slovenia"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    },
+    {
+      "ru": "Словенский",
+      "en": "Slovenian"
+    }
+  ],
+  "place": "Laybach",
+  "publisher": "Bernbacher",
+  "bibliography": "Marcus (a santo Antonio Paduano) Kraynska grammatika, das ist: die crainerische Grammatik, oder Kunst die crainerische Sprach regelrichtig zu reden, und zu schreiben, welche... verf. zum Behusse der Reisenden mit etwelchen nütlichen Gesprächen vers. und mit vollkommener Genehmhaltung hoher Obrigkeiten zum Druck beförderet hat P. Marcus, a S. Antonio Pad. – Laybach: Bernbacher, 1768. – 196 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-517aa803be31392329f0/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1vxuvJyREcduHYALvEGUjoXlECouCnJIy/view",
+  "scanPreview": "additions/book-drive-517aa803be31392329f0/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Kraynska Grammatika",
+    "ru": "Скан издания «Kraynska Grammatika»"
+  }
+}

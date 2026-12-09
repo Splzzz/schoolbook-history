@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-33542122486363273a27",
+  "title": "Русский букварь",
+  "authors": [
+    "Вахтеров В. П."
+  ],
+  "year": "[193-?]",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Вахтеров В.П. Русский букварь для обучения письму и чтению русскому и церковно-славянскому по новому правописанию и с новыми иллюстрациями / В.П. Вахтеров. – Нью-Йорк: AssociationPress, [193-?] – 64 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-33542122486363273a27/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1w0LawG90u8hzeqH38ubZEokT_MAj0Svb/view",
+  "scanPreview": "additions/book-drive-33542122486363273a27/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Русский букварь",
+    "ru": "Скан издания «Русский букварь»"
+  }
+}

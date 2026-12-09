@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-ee0992dea2e034ceab1e",
+  "title": "Букварь для взрослых",
+  "authors": [
+    "Флеров В. А."
+  ],
+  "year": "1920",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Вологда",
+  "publisher": "Изд-е Вологодского Губотдела наробраза",
+  "bibliography": "Флеров В. А. Букварь взрослых для обучения чтению и письму без слияния звуков / В. А. Флеров. – Изд-е 5-е – Вологда: Изд-е Вологодского Губотдела наробраза, 1920. – 17 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-ee0992dea2e034ceab1e/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/19gCVruzlXH3cY3KZ4ufaiwwXEekaO14X/view",
+  "scanPreview": "additions/book-drive-ee0992dea2e034ceab1e/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь для взрослых",
+    "ru": "Скан издания «Букварь для взрослых»"
+  }
+}

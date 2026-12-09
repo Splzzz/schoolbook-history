@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-32c51fd52cfe817d49dd",
+  "title": "Deutsches Lesebuch",
+  "authors": [
+    "Mairs F."
+  ],
+  "year": "1902",
+  "country": {
+    "ru": "Австрия",
+    "en": "Austria"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Wein",
+  "publisher": "Verlag von F. Tempsty",
+  "bibliography": "Mairs F. Deutsches Lesebuch: Für fünfklassige allgemeine Volksschulen Niederösterreich: 1 Teil (für die zweite klasse). Neunte Auflage. Herausgegeben von Franz Echsel, Johann W. Holzabek, Josef Kraft, Alois Neumann, Karl Rieeck, Dr. Friedrich Umlauft, Franz Wichtrei, Ernst Wohlbach. – Wein: Verlag von F. Tempsty, 1902. – 131 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-32c51fd52cfe817d49dd/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1HIVLapDOuHwbeCJR56rft5R-SOcFbf1U/view",
+  "scanPreview": "additions/book-drive-32c51fd52cfe817d49dd/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Deutsches Lesebuch",
+    "ru": "Скан издания «Deutsches Lesebuch»"
+  }
+}

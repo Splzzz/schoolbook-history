@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-65b36febc21ca716bf1a",
+  "title": "Народная русская азбука (фрагмент)",
+  "authors": [
+    "Перлов М. И."
+  ],
+  "year": "1881",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Вильно",
+  "publisher": "Тип. М. Р. Ромма",
+  "bibliography": "Перлов М. И. Народная русская азбука и первая книжка для чтения со многими рисунками в тексте. В конце приложены необходимые арифметические таблицы и русские прописи / М. И. Перлов. – Вильно: Тип. М. Р. Ромма, 1881. – 60 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-65b36febc21ca716bf1a/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1UQdItXfd5Ru4fVukk_XvwMU3rM-2OYrh/view",
+  "scanPreview": "additions/book-drive-65b36febc21ca716bf1a/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Народная русская азбука (фрагмент)",
+    "ru": "Скан издания «Народная русская азбука (фрагмент)»"
+  }
+}

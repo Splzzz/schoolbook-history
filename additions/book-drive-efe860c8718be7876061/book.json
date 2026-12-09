@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-efe860c8718be7876061",
+  "title": "Букварь по ликвидации безграмотности среди взрослых",
+  "authors": [],
+  "year": "1920",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Данилов",
+  "publisher": "тип. Исполкома",
+  "bibliography": "Букварь по ликвидации безграмотности среди взрослых: экстренное издание внешкольного политотдела Даниловского отдела народного образования. – Данилов: тип. Исполкома, 1920. – 36 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-efe860c8718be7876061/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1O-vKBIp1g3twJ7yAmW1Q6K7_UqnCFqFF/view",
+  "scanPreview": "additions/book-drive-efe860c8718be7876061/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь по ликвидации безграмотности среди взрослых",
+    "ru": "Скан издания «Букварь по ликвидации безграмотности среди взрослых»"
+  }
+}

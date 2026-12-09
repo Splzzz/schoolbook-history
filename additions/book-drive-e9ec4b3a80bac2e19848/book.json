@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-e9ec4b3a80bac2e19848",
+  "title": "Oxford spelling-book",
+  "authors": [
+    "Tuite Т."
+  ],
+  "year": "1726",
+  "country": {
+    "ru": "Великобритания",
+    "en": "Great Britain"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "London",
+  "publisher": "printed for J. Nazard",
+  "bibliography": "Tuite Т. Oxford spelling-book; Being a Complete Introduction to English Orthography / Thomas Tuite. – London: printed for J. Nazard, 1726. – 132 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-e9ec4b3a80bac2e19848/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1FXokz0bUmqKzY2z4NdRzeLlY_LIyHchI/view",
+  "scanPreview": "additions/book-drive-e9ec4b3a80bac2e19848/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Oxford spelling-book",
+    "ru": "Скан издания «Oxford spelling-book»"
+  }
+}

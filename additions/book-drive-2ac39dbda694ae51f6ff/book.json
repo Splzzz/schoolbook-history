@@ -1,0 +1,25 @@
+{
+  "id": "book-drive-2ac39dbda694ae51f6ff",
+  "title": "Разговорник",
+  "authors": [
+    "Тонни Фенне"
+  ],
+  "year": "1607",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Тонни Фенне Разговорник. – Псков, 1607.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-2ac39dbda694ae51f6ff/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1XB0aumXNupChK208q3PBKMlchQqvn1tU/view",
+  "scanPreview": "additions/book-drive-2ac39dbda694ae51f6ff/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Разговорник",
+    "ru": "Скан издания «Разговорник»"
+  }
+}

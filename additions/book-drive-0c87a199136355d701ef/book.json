@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-0c87a199136355d701ef",
+  "title": "Bielaruski Lemantar",
+  "authors": [
+    "[К. Kahanec]"
+  ],
+  "year": "1906",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Белорусский",
+      "en": "Belarusian"
+    }
+  ],
+  "place": "Piciarburh",
+  "publisher": "Drukarnia K. Piantkouskaha",
+  "bibliography": "[Kahanec К.] Bielaruski lementar, abo Pierszaja nawuka czytańnia / [К. Kahanec] – Piciarburh: Drukarnia K. Piantkouskaha, 1906. – 23 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-0c87a199136355d701ef/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1kBhEkJUDAnnrcl_N3ahiekKh_DqI9ib4/view",
+  "scanPreview": "additions/book-drive-0c87a199136355d701ef/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Bielaruski Lemantar",
+    "ru": "Скан издания «Bielaruski Lemantar»"
+  }
+}

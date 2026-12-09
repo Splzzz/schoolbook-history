@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-c21e661acb186f7a8c32",
+  "title": "Abecedarium. Факсимильное издание",
+  "authors": [
+    "Primož Trubar"
+  ],
+  "year": "1965",
+  "country": {
+    "ru": "Словения",
+    "en": "Slovenia"
+  },
+  "languages": [
+    {
+      "ru": "Словенский",
+      "en": "Slovenian"
+    }
+  ],
+  "place": "Ljubljana",
+  "publisher": "Ljudska Pravica",
+  "bibliography": "Trubar Primož Abecedarium, oli tabliza, is katere se vsaki more lahku inu vkratkim, brati inu pissati nauuzhiti. – V Tibingi: Sebastijan Krelj, 1566. – 18 s. (reprint Ljubljana: Ljudska Pravica, 1965. Spremna beseda Branko Berčič)",
+  "keywords": [],
+  "pdf": "",
+  "cloudUrl": "https://drive.google.com/file/d/1kb4hvM13XqguIRmBJrELqDW0-TUlZY3O/view",
+  "cover": "additions/book-drive-c21e661acb186f7a8c32/copy.jpg",
+  "scanPreview": "additions/book-drive-c21e661acb186f7a8c32/copy.jpg",
+  "coverAlt": {
+    "ru": "Изображение издания «Abecedarium. Факсимильное издание»",
+    "en": "Image from Abecedarium. Факсимильное издание"
+  }
+}

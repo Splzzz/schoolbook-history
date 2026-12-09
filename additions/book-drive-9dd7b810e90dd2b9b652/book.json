@@ -1,0 +1,34 @@
+{
+  "id": "book-drive-9dd7b810e90dd2b9b652",
+  "title": "Наше родное",
+  "authors": [
+    "Баранов А. Г."
+  ],
+  "year": "1886",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    },
+    {
+      "ru": "Церковнославянский",
+      "en": "Church Slavonic"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Д. Д. Полубояринов",
+  "bibliography": "Баранов А. Г. Наше родное: кн. для клас. и домаш. чтения в сел. нар. шк. с трехлет. курсом: 3-й год обучения: сб. ст. для упражнений в рус. и церков.-славян. чтении с материалом для самостоят. письм. упражнений / А. Г. Баранов. – Санкт-Петербург: Д. Д. Полубояринов, 1886. – 96 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-9dd7b810e90dd2b9b652/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1VWDUZaUDaO3XREJDViryPeNod3XvpgCF/view",
+  "scanPreview": "additions/book-drive-9dd7b810e90dd2b9b652/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Наше родное",
+    "ru": "Скан издания «Наше родное»"
+  }
+}

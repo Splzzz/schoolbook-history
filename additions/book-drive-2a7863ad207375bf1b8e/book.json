@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-2a7863ad207375bf1b8e",
+  "title": "Хрестоматия по литературе 4 кл.",
+  "authors": [
+    "Браиловская С. М."
+  ],
+  "year": "1939",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Учпедгиз",
+  "bibliography": "Браиловская С. М. Хрестоматия по литературе для начальной школы. Ч. 2: 4-й год обучения / С. М. Браиловская, М. А. Рыбникова; ил.: Д. Н. Кардовский, Б. А. Дегтярев, П. В. Мальков, Д. А. Шмаринов. – Изд. 7-е. – Москва: Учпедгиз, 1939. – 160 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-2a7863ad207375bf1b8e/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1eew9D0fxKLYkW3dexRGKtOatXnRpeDkK/view",
+  "scanPreview": "additions/book-drive-2a7863ad207375bf1b8e/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Хрестоматия по литературе 4 кл.",
+    "ru": "Скан издания «Хрестоматия по литературе 4 кл.»"
+  }
+}

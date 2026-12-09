@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-7db5f228d46cf02871a9",
+  "title": "The School and Family Primer",
+  "authors": [
+    "Marcius Willson"
+  ],
+  "year": "1860",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "New York",
+  "publisher": "Harper & brothers",
+  "bibliography": "Willson Marcius The School and Family Primer: Introductory to the Series of School and Family Readers. – New York: Harper & brothers, 1860. – 48 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-7db5f228d46cf02871a9/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1nj7wWjtUomTJjdkCVaxoIxT8xNhJhBWn/view",
+  "scanPreview": "additions/book-drive-7db5f228d46cf02871a9/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The School and Family Primer",
+    "ru": "Скан издания «The School and Family Primer»"
+  }
+}

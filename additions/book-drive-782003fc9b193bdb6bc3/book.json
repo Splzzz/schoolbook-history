@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-782003fc9b193bdb6bc3",
+  "title": "Букварь или началное учение",
+  "authors": [],
+  "year": "1751",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "[Киев]",
+  "publisher": "Тип. Киево-Печерской лавры",
+  "bibliography": "Букварь, или Началное учение, хотящым учитися книг писмены славенскими. – [Киев]: Тип. Киево-Печерской лавры, 1751. – 29 л.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-782003fc9b193bdb6bc3/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/14rgTZUh1N2AgTluK1EG3V0-szJ_hUGvt/preview",
+  "scanPreview": "additions/book-drive-782003fc9b193bdb6bc3/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь или началное учение",
+    "ru": "Скан издания «Букварь или началное учение»"
+  }
+}

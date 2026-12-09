@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-86f6fff7bff9fb397217",
+  "title": "Светлый путь",
+  "authors": [
+    "Борзова П. А."
+  ],
+  "year": "1924",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Госиздат",
+  "bibliography": "Борзова П. А. Светлый путь. Букварь для детей / П. А. Борзова. – Москва: Госиздат, [1924] – 86 с.: ил. – (Учебные пособия для школ I и II ступени)",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-86f6fff7bff9fb397217/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1z84cp7p4qqloT2lrH1ghfCSSvpHF2BTx/view",
+  "scanPreview": "additions/book-drive-86f6fff7bff9fb397217/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Светлый путь",
+    "ru": "Скан издания «Светлый путь»"
+  }
+}

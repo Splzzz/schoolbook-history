@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-fe1ae9ade423b3973f7c",
+  "title": "Русская грамота",
+  "authors": [
+    "Добровольский В."
+  ],
+  "year": "1872",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Добровольский В. Русская грамота. Букварь для народных школ преимущественно для школ южнорусских губерний: пособие при обучении по способу Н. А. Корфа / сост. учитель народной школы В. Добровольский. – 3-е изд. – [Санкт-Петербург]: изд. Ф. С. Сущинского. 1872. – 21 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-fe1ae9ade423b3973f7c/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1F00ABYTBOnzkWXXt2i6-XhfuKZEBFRi2/view",
+  "scanPreview": "additions/book-drive-fe1ae9ade423b3973f7c/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Русская грамота",
+    "ru": "Скан издания «Русская грамота»"
+  }
+}

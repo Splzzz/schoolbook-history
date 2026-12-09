@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-22e8d5a62f83bbb7632f",
+  "title": "Русская азбука с указаниями на правильное произношение",
+  "authors": [
+    "Белый Г."
+  ],
+  "year": "1871",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Печатня В.И. Головина",
+  "bibliography": "Белый Г. Русская азбука с указаниями на правильное произношение слов, которых правописание разнится от выговора / Г. Белый. – Санкт-Петербург: Печатня В.И. Головина, 1871. – 80, VIII с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-22e8d5a62f83bbb7632f/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1mch1QNO2WyMIXReEZx1PuCcs1cnh46F_/view",
+  "scanPreview": "additions/book-drive-22e8d5a62f83bbb7632f/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Русская азбука с указаниями на правильное произношение",
+    "ru": "Скан издания «Русская азбука с указаниями на правильное произношение»"
+  }
+}

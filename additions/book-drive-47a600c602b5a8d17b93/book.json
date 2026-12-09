@@ -1,0 +1,34 @@
+{
+  "id": "book-drive-47a600c602b5a8d17b93",
+  "title": "Букварь",
+  "authors": [
+    "Брайковский А. А."
+  ],
+  "year": "1889",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    },
+    {
+      "ru": "Церковнославянский",
+      "en": "Church Slavonic"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Типография И. Д. Сытина и К°",
+  "bibliography": "Брайковский А. А. Букварь для совместного обучения письму, русскому и церковно-славянскому чтению в школе и домас приложением «Подвижной азбуки» / А. А. Брайковский. – Москва: Типография И. Д. Сытина и К°, 1889. – X, 74, VIII с.: ил., 1 л. табл.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-47a600c602b5a8d17b93/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1hdPyWjhUrmeL7lelWQ_fyVNqmDQZmFrz/view",
+  "scanPreview": "additions/book-drive-47a600c602b5a8d17b93/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь",
+    "ru": "Скан издания «Букварь»"
+  }
+}

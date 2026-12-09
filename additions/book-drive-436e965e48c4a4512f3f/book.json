@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-436e965e48c4a4512f3f",
+  "title": "Hand-fibel für den Lese- und Schreib- Unterricht",
+  "authors": [],
+  "year": "1898",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Breslau",
+  "publisher": "Ferdinand Hirt, Königliche Universitäts- und Verlags-Buchhandlung",
+  "bibliography": "Hand-fibel für den Lese- und Schreib- Unterricht. Ausgabe B in 2 Teilen. – Breslau: Ferdinand Hirt, Königliche Universitäts- und Verlags-Buchhandlung, 1898 (fragment).",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-436e965e48c4a4512f3f/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1XjJuBjSaxIgvIPjRax7mI2uYUSNrll7Y/view",
+  "scanPreview": "additions/book-drive-436e965e48c4a4512f3f/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Hand-fibel für den Lese- und Schreib- Unterricht",
+    "ru": "Скан издания «Hand-fibel für den Lese- und Schreib- Unterricht»"
+  }
+}

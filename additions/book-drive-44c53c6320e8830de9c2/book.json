@@ -1,0 +1,32 @@
+{
+  "id": "book-drive-44c53c6320e8830de9c2",
+  "title": "Книга для чтения 4 кл.",
+  "authors": [
+    "Е. Е. Соловьева",
+    "В. И. Волынская",
+    "О. Г. Иванова"
+  ],
+  "year": "1938",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Учпедгиз",
+  "bibliography": "Книга для чтения: для 4-го кл. нач. шк. / Е. Е. Соловьева, В. И. Волынская, О. Г. Иванова и др. – Москва: Учпедгиз, 1938. – 112 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-44c53c6320e8830de9c2/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/10mbRiXF4hmKdYhz0q0gp7WXQAY5PLBmI/view",
+  "scanPreview": "additions/book-drive-44c53c6320e8830de9c2/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Книга для чтения 4 кл.",
+    "ru": "Скан издания «Книга для чтения 4 кл.»"
+  }
+}

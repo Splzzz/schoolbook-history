@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-690fbbc52caef1e3fbf1",
+  "title": "Lesebuch für die mittleren Klassen",
+  "authors": [],
+  "year": "1903",
+  "country": {
+    "ru": "Швейцария",
+    "en": "Switzerland"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Solothurn",
+  "publisher": "Gassmann",
+  "bibliography": "Lesebuch für die mittleren Klassen des Kantons Solothurn. – Sechste Auflage. – Solothurn: Gassmann, 1903. – 240 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-690fbbc52caef1e3fbf1/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1Pmc-eWcFVjQMrGMPVBqg9KPXMCS2EGXx/preview",
+  "scanPreview": "additions/book-drive-690fbbc52caef1e3fbf1/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Lesebuch für die mittleren Klassen",
+    "ru": "Скан издания «Lesebuch für die mittleren Klassen»"
+  }
+}

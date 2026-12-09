@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-554515fb0a454bde06d8",
+  "title": "Русское слово. Выпуск первый. Букварь",
+  "authors": [
+    "Л. Григорьев"
+  ],
+  "year": "1937",
+  "country": {
+    "ru": "Латвия",
+    "en": "Latvia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Рига",
+  "publisher": "Вальтерс и Рапа",
+  "bibliography": "Григорьев Л. Русское слово: руководство к обучению русскому языку. Выпуск первый. Букварь / Л. Григорьев. – изд. 29-е, испр. – Рига: Вальтерс и Рапа, 1937. – 111с.",
+  "keywords": [],
+  "pdf": "",
+  "cloudUrl": "https://drive.google.com/file/d/1yZqn5JDWqDnP2Sf6ad6UC0piRgruPwWt/view",
+  "cover": "additions/book-drive-554515fb0a454bde06d8/copy.jpg",
+  "scanPreview": "additions/book-drive-554515fb0a454bde06d8/copy.jpg",
+  "coverAlt": {
+    "ru": "Изображение издания «Русское слово. Выпуск первый. Букварь»",
+    "en": "Image from Русское слово. Выпуск первый. Букварь"
+  }
+}

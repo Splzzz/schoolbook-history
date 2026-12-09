@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-92046ccaa160b156b197",
+  "title": "Выль tуjöd",
+  "authors": [],
+  "year": "1923",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Коми",
+      "en": "Komi"
+    }
+  ],
+  "place": "Сыктывdін кар",
+  "publisher": "Коми ніга лузан ін",
+  "bibliography": "Выль tуjöd (Коми школаын велӧdчан ніга. – Сыктывdін кар: Коми ніга лузан ін, 1923. – 234 лб.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-92046ccaa160b156b197/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1Aouklifj4zc3SR-UASfhNv7vw7fJ8igy/view",
+  "scanPreview": "additions/book-drive-92046ccaa160b156b197/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Выль tуjöd",
+    "ru": "Скан издания «Выль tуjöd»"
+  }
+}

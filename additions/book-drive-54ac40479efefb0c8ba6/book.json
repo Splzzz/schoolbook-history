@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-54ac40479efefb0c8ba6",
+  "title": "Drittes Sprachbüchlein für schweizerische Elementarschulen",
+  "authors": [
+    "H. R. Rüegg"
+  ],
+  "year": "1885",
+  "country": {
+    "ru": "Чехия",
+    "en": "Czechia"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Zürich, Bern",
+  "publisher": "Art. Institut Orell Füßli",
+  "bibliography": "Rüegg H. R. Drittes Sprachbüchlein für schweizerische Elementarschulen / H. R. Rüegg. – Zürich, Bern: Verlag: Art. Institut Orell Füßli, 1885. – 162 s.",
+  "keywords": [],
+  "pdf": "",
+  "cloudUrl": "https://drive.google.com/file/d/14zGcPqBZzT3a6hYkDVieUI3r3Jw0lFqC/view",
+  "cover": "additions/book-drive-54ac40479efefb0c8ba6/copy.jpg",
+  "scanPreview": "additions/book-drive-54ac40479efefb0c8ba6/copy.jpg",
+  "coverAlt": {
+    "ru": "Изображение издания «Drittes Sprachbüchlein für schweizerische Elementarschulen»",
+    "en": "Image from Drittes Sprachbüchlein für schweizerische Elementarschulen"
+  }
+}

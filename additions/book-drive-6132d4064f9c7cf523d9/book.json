@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-6132d4064f9c7cf523d9",
+  "title": "Веселый букварь",
+  "authors": [
+    "Селунский А."
+  ],
+  "year": "1928",
+  "country": {
+    "ru": "Латвия",
+    "en": "Latvia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Рига",
+  "publisher": "АО «Вальтерс и Рапа»",
+  "bibliography": "Селунский А. Веселый букварь для деревенских детей / Текст А. Селунский; Рис. М. Пертс. – Рига: АО «Вальтерс и Рапа», 1928. – 32 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-6132d4064f9c7cf523d9/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1-AoqdLDFnpQvTCObRMyuG6kWYOvlOWFQ/view",
+  "scanPreview": "additions/book-drive-6132d4064f9c7cf523d9/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Веселый букварь",
+    "ru": "Скан издания «Веселый букварь»"
+  }
+}

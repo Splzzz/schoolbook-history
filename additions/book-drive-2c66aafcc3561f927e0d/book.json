@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-2c66aafcc3561f927e0d",
+  "title": "In the nursery of my bookhouse",
+  "authors": [
+    "Miller O. B."
+  ],
+  "year": "1920",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "Chicago",
+  "publisher": "The Bookhouse for Children",
+  "bibliography": "Miller O. B. In the nursery of my bookhouse / Olive Beaupré Miller. – Chicago: The Bookhouse for Children, 1920. – 432 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-2c66aafcc3561f927e0d/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1PQK4-4No4l_mZgTsY_3JlDTC-JCQzfe6/view",
+  "scanPreview": "additions/book-drive-2c66aafcc3561f927e0d/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of In the nursery of my bookhouse",
+    "ru": "Скан издания «In the nursery of my bookhouse»"
+  }
+}

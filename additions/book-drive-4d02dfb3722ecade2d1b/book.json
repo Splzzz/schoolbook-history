@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-4d02dfb3722ecade2d1b",
+  "title": "Главнейшие события русской истории",
+  "authors": [
+    "Попов А."
+  ],
+  "year": "1895",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Тип В. В. Комарова",
+  "bibliography": "Попов А. Главнейшие события русской истории церковной и гражданской / сборник для народного и школьного чтения, том 1 / А. Попов. Редакция В. И. Шемякина. – Санкт-Петербург: Тип В. В. Комарова, 1895. – 172 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-4d02dfb3722ecade2d1b/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1BVqlQXNSEmCsE_XqTzKwkz8wTJTVbMZD/preview",
+  "scanPreview": "additions/book-drive-4d02dfb3722ecade2d1b/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Главнейшие события русской истории",
+    "ru": "Скан издания «Главнейшие события русской истории»"
+  }
+}

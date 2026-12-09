@@ -1,0 +1,31 @@
+{
+  "id": "book-drive-56db7429dd457dd35084",
+  "title": "Мы в школе",
+  "authors": [
+    "Венгров Н.",
+    "Осмоловский Н."
+  ],
+  "year": "1927",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Новосибирск",
+  "publisher": "Сибкрайиздат",
+  "bibliography": "Венгров Н., Осмоловский Н. Мы в школе: Букварь для школ Сибири / Н. Венгров, Н. Осмоловский. – 6-е изд., перераб. – Новосибирск: Сибкрайиздат, 1927 (тип. «Просвещение»). – 56 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-56db7429dd457dd35084/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1mRKjG3LFElzWE3nJAvg4UoSQ46VFt1Tf/view",
+  "scanPreview": "additions/book-drive-56db7429dd457dd35084/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Мы в школе",
+    "ru": "Скан издания «Мы в школе»"
+  }
+}

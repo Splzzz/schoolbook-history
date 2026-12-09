@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-9477e5761aad94b02027",
+  "title": "Abécédaire des petits gourmands",
+  "authors": [
+    "Dufrénoy A."
+  ],
+  "year": "1822",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "Paris",
+  "publisher": "Lefuel",
+  "bibliography": "Dufrénoy A. Abécédaire des petits gourmands / Adélaïde Dufrénoy. – Paris: Lefuel, 1822. – 111 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-9477e5761aad94b02027/preview.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1hvSblE373TD9cmuXxYQb6ICJzDm8vCyn/view",
+  "scanPreview": "additions/book-drive-9477e5761aad94b02027/preview.jpg",
+  "coverAlt": {
+    "en": "Scan of Abécédaire des petits gourmands",
+    "ru": "Скан издания «Abécédaire des petits gourmands»"
+  }
+}

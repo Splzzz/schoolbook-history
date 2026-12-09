@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-67f8ab9f813afd8c2191",
+  "title": "Красная зорька",
+  "authors": [
+    "Блонский П. П."
+  ],
+  "year": "1925",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва; Ленинград",
+  "publisher": "Госиздат",
+  "bibliography": "Блонский П. П. Красная зорька. Книга для чтения в сельской школе / П. П. Блонский. – Изд. 7-е, перераб. – Москва; Ленинград: Госиздат,1925. – Ч. 2. – 196 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-67f8ab9f813afd8c2191/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1orn-_w6NDS9--O-46UpFqa-OJdqtsFTL/view",
+  "scanPreview": "additions/book-drive-67f8ab9f813afd8c2191/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Красная зорька",
+    "ru": "Скан издания «Красная зорька»"
+  }
+}

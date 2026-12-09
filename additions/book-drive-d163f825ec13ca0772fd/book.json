@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-d163f825ec13ca0772fd",
+  "title": "Erstes Schulbuch für die Primarschulen des Kantons Schwyz",
+  "authors": [],
+  "year": "1924",
+  "country": {
+    "ru": "Чехия",
+    "en": "Czechia"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Einsiedeln",
+  "publisher": "Verlagsanstalt Benziger & Co.",
+  "bibliography": "Erstes Schulbuch für die Primarschulen des Kantons Schwyz. – Einsiedeln: Verlagsanstalt Benziger & Co. A. G., 1924. – 63 s.",
+  "keywords": [],
+  "pdf": "",
+  "cloudUrl": "https://drive.google.com/file/d/1-nakMW_2MDJcB12bDVlcuAvZzkxlo29E/view",
+  "cover": "additions/book-drive-d163f825ec13ca0772fd/copy.jpg",
+  "scanPreview": "additions/book-drive-d163f825ec13ca0772fd/copy.jpg",
+  "coverAlt": {
+    "ru": "Изображение издания «Erstes Schulbuch für die Primarschulen des Kantons Schwyz»",
+    "en": "Image from Erstes Schulbuch für die Primarschulen des Kantons Schwyz"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-270e296ffa131abb9916",
+  "title": "Erstes Sprach- und Lesebuch",
+  "authors": [],
+  "year": "1855",
+  "country": {
+    "ru": "Австрия",
+    "en": "Austria"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Wien",
+  "publisher": "K.K. Schulbücher",
+  "bibliography": "Erstes Sprach- und Lesebuch. Für die evangenlischen Botschaften im Kaiferthume Österreich. – Wien: K.K. Schulbücher, 1855. – 160 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-270e296ffa131abb9916/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1bAMparRokJWmjRrGcSQz_-CPw9dR8Tby/view",
+  "scanPreview": "additions/book-drive-270e296ffa131abb9916/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Erstes Sprach- und Lesebuch",
+    "ru": "Скан издания «Erstes Sprach- und Lesebuch»"
+  }
+}

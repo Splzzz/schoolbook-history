@@ -1,0 +1,32 @@
+{
+  "id": "book-drive-c3d450441ce2eef2bcc2",
+  "title": "Third year language reader",
+  "authors": [
+    "Baker F. T.",
+    "Carpenter G. R.",
+    "Brooks M. E."
+  ],
+  "year": "1906",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "New York",
+  "publisher": "The Macmillan Company",
+  "bibliography": "Baker F. T., Carpenter G. R., Brooks M. E. Third year language reader / Franklin T. Baker, George R. Carpenter, Mary E. Brooks. – New York: The Macmillan Company, 1906. – 284 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-c3d450441ce2eef2bcc2/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1gX9qRDcmyaz_OtmUof3PA9K7oXeHvqOf/view",
+  "scanPreview": "additions/book-drive-c3d450441ce2eef2bcc2/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Third year language reader",
+    "ru": "Скан издания «Third year language reader»"
+  }
+}

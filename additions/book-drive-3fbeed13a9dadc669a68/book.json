@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-3fbeed13a9dadc669a68",
+  "title": "Живое слово",
+  "authors": [
+    "Учителя московских городских училищ"
+  ],
+  "year": "1918",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Букварь «Живое слово» для классного и домашнего обучения чтению и письму / Сост. учителями моск. гор.шк.; Под ред. А.А.Сольдина. – 4-е изд. – Москва; Петроград: Т-во В.В. Думнов, насл. бр. Салаевых, 1918. – 64 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-3fbeed13a9dadc669a68/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/19HTi07XqbyiWtxJmli-IWQlmup2jQFRF/view",
+  "scanPreview": "additions/book-drive-3fbeed13a9dadc669a68/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Живое слово",
+    "ru": "Скан издания «Живое слово»"
+  }
+}

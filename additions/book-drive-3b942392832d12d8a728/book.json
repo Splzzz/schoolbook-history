@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-3b942392832d12d8a728",
+  "title": "Краткая Священная история",
+  "authors": [],
+  "year": "1820",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "в тип. А. Семена",
+  "bibliography": "Краткая священная история Ветхого и Нового завета, в назидание детей: представленная в 74 искусно гравированных картинах / Перевел с французского Андрей Пеше. – Москва: в тип. А. Семена, 1820. – [6], IV, 9-219, [1], IIс., [19]л. ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-3b942392832d12d8a728/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1DA1pRAehWTNjOQotJL_sBsM2WaxyOtNi/view",
+  "scanPreview": "additions/book-drive-3b942392832d12d8a728/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Краткая Священная история",
+    "ru": "Скан издания «Краткая Священная история»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-b462879211663f1992bb",
+  "title": "Азбука для начальных военных школ",
+  "authors": [
+    "Абаза К. К."
+  ],
+  "year": "1898",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Березовский",
+  "bibliography": "Абаза К.К. Азбука для начальных военных школ. Вып 7. – Санкт-Петербург: Березовский,1898. – 68 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-b462879211663f1992bb/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1dbi1GFkYE1-nBNmVyb7NH52RTdmbpl-l/view",
+  "scanPreview": "additions/book-drive-b462879211663f1992bb/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Азбука для начальных военных школ",
+    "ru": "Скан издания «Азбука для начальных военных школ»"
+  }
+}

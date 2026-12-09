@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-a2b435272e8fe006ddf0",
+  "title": "Руководство к Древней истории",
+  "authors": [
+    "Беллярминов И. И."
+  ],
+  "year": "1896",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "тип. В. С. Балашева",
+  "bibliography": "Беллярминов И. И. Руководство к древней истории: С карт. и рис / И. И. Беллярминов. – Санкт-Петербург: тип. В. С. Балашева, 1896. – 262 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-a2b435272e8fe006ddf0/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1eX4G6fLHTxIIOd4YQlRTl-V2eNbtXHaB/view",
+  "scanPreview": "additions/book-drive-a2b435272e8fe006ddf0/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Руководство к Древней истории",
+    "ru": "Скан издания «Руководство к Древней истории»"
+  }
+}

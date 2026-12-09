@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-7b5ede048045aebb0eaa",
+  "title": "Букварь. Для воскресных школ",
+  "authors": [],
+  "year": "1903",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Букварь. Для воскресных школ. – Москва, 1903. – 45 с.: ил., 1 л. азбука.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-7b5ede048045aebb0eaa/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1ZrKTozd_9Sqnr4T6vFRgSmAI5kpoZJoy/view",
+  "scanPreview": "additions/book-drive-7b5ede048045aebb0eaa/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь. Для воскресных школ",
+    "ru": "Скан издания «Букварь. Для воскресных школ»"
+  }
+}

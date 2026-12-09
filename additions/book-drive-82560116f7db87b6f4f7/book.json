@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-82560116f7db87b6f4f7",
+  "title": "Premier livre de lecture à l'usage des écolesprimaires",
+  "authors": [],
+  "year": "1843",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "Saint-Quentin",
+  "publisher": "publication, papetier et relieur Doloy, imprimeur- libraire Doloy et Teauzein",
+  "bibliography": "Premier livre de lecture à l'usage des écolesprimaires / L***. – Saint-Quentin: publication, papetier et relieur Doloy, imprimeur- libraire Doloy et Teauzein, 1843. – 35p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-82560116f7db87b6f4f7/preview.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1zU5WXFH2U_xHxCsgs6yBNCOTBop-gMIt/view",
+  "scanPreview": "additions/book-drive-82560116f7db87b6f4f7/preview.jpg",
+  "coverAlt": {
+    "en": "Scan of Premier livre de lecture à l'usage des écolesprimaires",
+    "ru": "Скан издания «Premier livre de lecture à l'usage des écolesprimaires»"
+  }
+}

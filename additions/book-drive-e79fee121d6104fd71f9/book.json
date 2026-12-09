@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-e79fee121d6104fd71f9",
+  "title": "Елка. Подарок на Рождество ч.2",
+  "authors": [
+    "Дараган А. М."
+  ],
+  "year": "1846",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Тип. Второго отд-ния Собств. его имп. величества канцелярии",
+  "bibliography": "Дараган А. М. Елка. Подарок на Рождество. Ч. [1]-2 / А. М. Дараган. – Санкт-Петербург: Тип. Второго отд-ния Собств. его имп. величества канцелярии, 1846. – 144 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-e79fee121d6104fd71f9/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1nsk6fewCuUQv9qULCc_ho6pBh3pK5lnL/preview",
+  "scanPreview": "additions/book-drive-e79fee121d6104fd71f9/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Елка. Подарок на Рождество ч.2",
+    "ru": "Скан издания «Елка. Подарок на Рождество ч.2»"
+  }
+}

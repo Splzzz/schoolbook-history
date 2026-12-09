@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-72b80a6b1b0685ac6b23",
+  "title": "Первая книжка. 2-е изд.",
+  "authors": [
+    "Блехер Ф. Н."
+  ],
+  "year": "1935",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Учпедгиз",
+  "bibliography": "Блехер Ф. Н. Первая книжка для обучения грамоте в детском саду и приготовительном классе / Ф. Н. Блехер . – изд. 2-е – Москва: Учпедгиз, 1935. – 64 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-72b80a6b1b0685ac6b23/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/122_3xUBDVLTGcCrIVidfKqzb8mhOVrlE/view",
+  "scanPreview": "additions/book-drive-72b80a6b1b0685ac6b23/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Первая книжка. 2-е изд.",
+    "ru": "Скан издания «Первая книжка. 2-е изд.»"
+  }
+}

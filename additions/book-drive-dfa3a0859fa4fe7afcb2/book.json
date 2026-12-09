@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-dfa3a0859fa4fe7afcb2",
+  "title": "Nouvel abécédaire",
+  "authors": [],
+  "year": "1810",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "À Strasbourg",
+  "publisher": "Jean Henri Heitz",
+  "bibliography": "Nouvel abécédaire ou méthode facile d'enseigner à lire en français. – À Strasbourg: Jean Henri Heitz, 1810. – 32 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-dfa3a0859fa4fe7afcb2/preview.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1S5iTyK4BlQHskkLtYOGD8BsOYktU-LaR/view",
+  "scanPreview": "additions/book-drive-dfa3a0859fa4fe7afcb2/preview.jpg",
+  "coverAlt": {
+    "en": "Scan of Nouvel abécédaire",
+    "ru": "Скан издания «Nouvel abécédaire»"
+  }
+}

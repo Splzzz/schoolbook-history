@@ -1,0 +1,31 @@
+{
+  "id": "book-drive-8d2a55dbad0488d20a4b",
+  "title": "Mon premier livre",
+  "authors": [
+    "Magnan C. J.",
+    "Ahern J."
+  ],
+  "year": "1900",
+  "country": {
+    "ru": "Канада",
+    "en": "Canada"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Magnan C.J., Ahern J. Mon premier livre. Lire – Ecrire – Compter. Education instruction. Manuel des commençants. – Québec, 1900. – 230 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-8d2a55dbad0488d20a4b/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/13HEJzQerspclUCunG-lz92PGbMhilaVG/view",
+  "scanPreview": "additions/book-drive-8d2a55dbad0488d20a4b/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Mon premier livre",
+    "ru": "Скан издания «Mon premier livre»"
+  }
+}

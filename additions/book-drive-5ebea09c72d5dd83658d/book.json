@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-5ebea09c72d5dd83658d",
+  "title": "Lernen und Lachen",
+  "authors": [],
+  "year": "1928",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Breslau",
+  "publisher": "Ferdinand Hirt",
+  "bibliography": "Lernen und Lachen Schlesische Heimatfibel Ausbage A für Stadtschulen. – Breslau: Ferdinand Hirt, 1928 (fragment).",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-5ebea09c72d5dd83658d/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1s-1X-UT_8uLEpPhr_Oz3_YDmtzeCNXhC/view",
+  "scanPreview": "additions/book-drive-5ebea09c72d5dd83658d/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Lernen und Lachen",
+    "ru": "Скан издания «Lernen und Lachen»"
+  }
+}

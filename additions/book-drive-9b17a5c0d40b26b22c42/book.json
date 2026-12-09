@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-9b17a5c0d40b26b22c42",
+  "title": "Drugo berilo in slovnica za obče ljudske šole",
+  "authors": [],
+  "year": "1897",
+  "country": {
+    "ru": "Австрия",
+    "en": "Austria"
+  },
+  "languages": [
+    {
+      "ru": "Словенский",
+      "en": "Slovenian"
+    }
+  ],
+  "place": "Na Dunaju",
+  "publisher": "V cesarsko kraljvi zalogi školskih knjig",
+  "bibliography": "Drugo berilo in slovnica za obče ljudske šole. – Na Dunaju: V cesarsko kraljvi zalogi školskih knjig, 1897. – 192 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-9b17a5c0d40b26b22c42/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1LU6wMsKKfbHHjKgB-eXHn5z5O-k_jP3r/view",
+  "scanPreview": "additions/book-drive-9b17a5c0d40b26b22c42/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Drugo berilo in slovnica za obče ljudske šole",
+    "ru": "Скан издания «Drugo berilo in slovnica za obče ljudske šole»"
+  }
+}

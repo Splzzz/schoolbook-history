@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-20308ba84a06a211d881",
+  "title": "Букварь",
+  "authors": [
+    "Пашков И. И."
+  ],
+  "year": "1894",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Пашков И. И. Букварь Пашкова. Изучение по картинкам / И. И. Пашков. –Изд. 13-е. – 1894. – 46 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-20308ba84a06a211d881/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1U2UXUMne0aAtEIsxGTqEbMurjVouteNB/view",
+  "scanPreview": "additions/book-drive-20308ba84a06a211d881/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь",
+    "ru": "Скан издания «Букварь»"
+  }
+}

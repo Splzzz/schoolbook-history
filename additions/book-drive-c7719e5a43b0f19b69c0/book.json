@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-c7719e5a43b0f19b69c0",
+  "title": "Unter uns Kindern (fragment)",
+  "authors": [
+    "Weiderkehr G."
+  ],
+  "year": "[1915]",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Mannheim, Liepzig",
+  "publisher": "J. Bensheimer",
+  "bibliography": "Weiderkehr G. Unter uns Kindern. Eine Fibel für Stadt und Land mit Bildern von Arpad Schmidhammer / Gustav Weiderkehr. – Mannheim, Liepzig: J. Bensheimer, [1915]. – 137 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-c7719e5a43b0f19b69c0/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/136inVFZya_f9vv0HrCvnIxLG4pyCAv0T/view",
+  "scanPreview": "additions/book-drive-c7719e5a43b0f19b69c0/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Unter uns Kindern (fragment)",
+    "ru": "Скан издания «Unter uns Kindern (fragment)»"
+  }
+}

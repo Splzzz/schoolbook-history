@@ -1,0 +1,34 @@
+{
+  "id": "book-drive-56804cbfe81edd735c7c",
+  "title": "Neu umgearbeiteter Orbis pictus (fragment)",
+  "authors": [
+    "Johann Christian Lederer"
+  ],
+  "year": "1784",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Латынь",
+      "en": "Latin"
+    },
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Leipzig",
+  "publisher": "Schwidertschen Verlag",
+  "bibliography": "Lederer Joh. Ch. Neu umgearbeiteter Orbis pictus / Johann Christian Lederer. – Leipzig: Schwidertschen Verlag, 1784. – 19 s. (fragment)",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-56804cbfe81edd735c7c/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1-vHEwk7nSCkHAKnqz9FCvLWpL1CMQlFm/view",
+  "scanPreview": "additions/book-drive-56804cbfe81edd735c7c/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Neu umgearbeiteter Orbis pictus (fragment)",
+    "ru": "Скан издания «Neu umgearbeiteter Orbis pictus (fragment)»"
+  }
+}

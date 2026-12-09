@@ -1,0 +1,38 @@
+{
+  "id": "book-drive-e04233c10d254ab28cd7",
+  "title": "Трехязычная книга",
+  "authors": [
+    "Арндт Б. Ф."
+  ],
+  "year": "1779",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    },
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    },
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "[СПб.]",
+  "publisher": "Напечатано в Санктпетербургской типографии Вейтбрехта и Шнора",
+  "bibliography": "Арндт Б. Ф. Треязычная книга в пользу российского и иностранного юношества, обучающегося российским, немецким и французским языкам. – [СПб.]: Напечатано в Санктпетербургской типографии Вейтбрехта и Шнора, 1779. – 136 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-e04233c10d254ab28cd7/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1WHPGi-UghjNfwlFZdmwvkNTdIphdi1Cw/preview",
+  "scanPreview": "additions/book-drive-e04233c10d254ab28cd7/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Трехязычная книга",
+    "ru": "Скан издания «Трехязычная книга»"
+  }
+}

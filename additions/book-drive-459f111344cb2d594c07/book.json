@@ -1,0 +1,34 @@
+{
+  "id": "book-drive-459f111344cb2d594c07",
+  "title": "Lugend-knig",
+  "authors": [
+    "Andreev F. A."
+  ],
+  "year": "1933",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Вепсский",
+      "en": "Veps"
+    },
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Leningrad",
+  "publisher": "Kirja",
+  "bibliography": "Andreev F.A. Lugend-knig. Toisele opendus vodele vepcoiden. Nacalnijas skolas / F.A. Fndreev, N.I. Bogatov, V.I. Petuhov, I.A. Silin. – Leningrad: Kirja, 1933. – 88 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-459f111344cb2d594c07/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/16kvDAA20cv12AoA537iQX4NhbVzrNpNS/view",
+  "scanPreview": "additions/book-drive-459f111344cb2d594c07/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Lugend-knig",
+    "ru": "Скан издания «Lugend-knig»"
+  }
+}

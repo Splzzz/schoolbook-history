@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-49fea4239cdab8fdfee7",
+  "title": "The English reader",
+  "authors": [
+    "Murray L."
+  ],
+  "year": "1830",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "New Haven",
+  "publisher": "Durrye & Peck",
+  "bibliography": "Murray L. The English reader; or peaces in prose and poetry. Selected from the best writers / Lindley Murray. – New Haven: Durrye & Peck,1830. – 204 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-49fea4239cdab8fdfee7/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1CN2MamBQG31z7EbbFo9MpXkNxAycvMvS/view",
+  "scanPreview": "additions/book-drive-49fea4239cdab8fdfee7/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The English reader",
+    "ru": "Скан издания «The English reader»"
+  }
+}

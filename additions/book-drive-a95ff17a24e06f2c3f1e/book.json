@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-a95ff17a24e06f2c3f1e",
+  "title": "Развитие речи. Выпуск 3",
+  "authors": [
+    "Соловьева Е."
+  ],
+  "year": "1923",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва; Петроград",
+  "publisher": "Государственное издательство и «Новая Москва»",
+  "bibliography": "Соловьева Е. Развитие речи: письменные и устные упражнения в изложении мысли (с 16 картинами). Выпуск 3: С приложением материала для проработки в школах г. Москвы/ Е. Соловьева [и др.]. – Москва; Петроград: Государственное издательство и «Новая Москва», 1923. – 124 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-a95ff17a24e06f2c3f1e/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1VGFrSqjMqR0s9qFYjvZqqwKgzHLj8e4O/view",
+  "scanPreview": "additions/book-drive-a95ff17a24e06f2c3f1e/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Развитие речи. Выпуск 3",
+    "ru": "Скан издания «Развитие речи. Выпуск 3»"
+  }
+}

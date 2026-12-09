@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-fca44894a8f1324503ff",
+  "title": "Русская элементарная книга для чтения",
+  "authors": [
+    "Манделькерн С."
+  ],
+  "year": "1890",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Лейпциг",
+  "publisher": "Тип. Книжная торговля Арнольда",
+  "bibliography": "Манделькерн С. Русская элементарная книга для чтения в четырех отделах, текст с ударениями и с приложением полного словаря / сост. Д-р С. Менделькерн, кандидат вост.яз., юр. наук. – Лейпциг: Тип. Книжная торговля Арнольда,1890. – 372 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-fca44894a8f1324503ff/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1kYGRwoYsf9Iq6_aLJ3z8MEHkJiJyHDqZ/preview",
+  "scanPreview": "additions/book-drive-fca44894a8f1324503ff/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Русская элементарная книга для чтения",
+    "ru": "Скан издания «Русская элементарная книга для чтения»"
+  }
+}

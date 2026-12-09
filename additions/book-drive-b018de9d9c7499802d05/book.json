@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-b018de9d9c7499802d05",
+  "title": "Каллиграф",
+  "authors": [
+    "Печинский А. И."
+  ],
+  "year": "1902",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Картографическое заведение А. Ильина",
+  "bibliography": "Печинский А. И. Каллиграф-самоучитель: руководство к самообучению письму «английскаго курсивнаго» щрифта (русское письмо) и исправлению неправильнаго почерка / составил А. И. Печинский. – Санкт-Петербург: Картографическое заведение А. Ильина, 1902. – [Тетр. № 7-8]. – 27, [1], 23 с. : ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-b018de9d9c7499802d05/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1mcAgHnQCkw54-ZDA1thUWTD3Drf_QHrr/view",
+  "scanPreview": "additions/book-drive-b018de9d9c7499802d05/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Каллиграф",
+    "ru": "Скан издания «Каллиграф»"
+  }
+}

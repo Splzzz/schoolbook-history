@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-57665351fa7144d3ffeb",
+  "title": "Augspurgisch-Evangelischer",
+  "authors": [],
+  "year": "1730",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Augsburg",
+  "publisher": "Lotter",
+  "bibliography": "Augspurgisch-Evangelischer, wie auch anderer Lutherischer Kinder Jubel-Religions- und Augen-Lust: welche Bey denselben, an ihrem durch Gottliche Gnade ... Im Herrn Zu Begehenden Jubel-Fest. – Augsburg: Lotter, 1730. – 136 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-57665351fa7144d3ffeb/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1vJWTA4zJ9KM6z8eKGExNk5kDJTZRtJ-l/view",
+  "scanPreview": "additions/book-drive-57665351fa7144d3ffeb/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Augspurgisch-Evangelischer",
+    "ru": "Скан издания «Augspurgisch-Evangelischer»"
+  }
+}

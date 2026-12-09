@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-f8f15d9a12dbcde94683",
+  "title": "Stories of the United States",
+  "authors": [
+    "Davis A."
+  ],
+  "year": "1896",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "Вoston, New York, Chicago",
+  "publisher": "Educational publishing Co",
+  "bibliography": "Davis A. Ch. Stories of the United States for Youngest Readers / Anna Chase Davis. – Вoston, New York, Chicago: Educational publishing Co, 1896. – 221 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-f8f15d9a12dbcde94683/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/15_hbgLBqY_ik9CiQYm8YAmVqZljmBJ8I/view",
+  "scanPreview": "additions/book-drive-f8f15d9a12dbcde94683/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Stories of the United States",
+    "ru": "Скан издания «Stories of the United States»"
+  }
+}

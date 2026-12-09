@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-ce3a60a87ee917a0b2d0",
+  "title": "Abécédaire des petit demoiselles",
+  "authors": [],
+  "year": "1845",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "Paris",
+  "publisher": "a la librairie de l'enfance et de la jeunesse P. C. Lehuby, successeur de M. Pierre Blanchard, imprimerie de E. Duverger",
+  "bibliography": "Abécédaire des petit demoiselles avec des leçonstirées de leursjeux et de leurs occupations ordinaires. – Paris: a la librairie de l'enfance et de la jeunesse P. C. Lehuby, successeur de M. Pierre Blanchard, imprimerie de E. Duverger, 1845. – 71, I p., 4 p. ills.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-ce3a60a87ee917a0b2d0/preview.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1f5PTpfcx9p1NGvTN2VObQB9cWjSJ2eE_/view",
+  "scanPreview": "additions/book-drive-ce3a60a87ee917a0b2d0/preview.jpg",
+  "coverAlt": {
+    "en": "Scan of Abécédaire des petit demoiselles",
+    "ru": "Скан издания «Abécédaire des petit demoiselles»"
+  }
+}

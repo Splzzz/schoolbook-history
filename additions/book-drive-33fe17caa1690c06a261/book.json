@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-33fe17caa1690c06a261",
+  "title": "Новый русский букварь для обучения письму и чтению",
+  "authors": [
+    "Вахтеров В. П."
+  ],
+  "year": "1922",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Государственное издательство",
+  "bibliography": "Вахтеров В. П. Новый русский букварь для обучения письму и чтению. Исправленное издание / В. П. Вахтеров. – Москва: Государственное издательство, 1922. – 60 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-33fe17caa1690c06a261/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/11WmMQdFVCYg_li5dlaKSz4Ch7nGVGQFB/view",
+  "scanPreview": "additions/book-drive-33fe17caa1690c06a261/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Новый русский букварь для обучения письму и чтению",
+    "ru": "Скан издания «Новый русский букварь для обучения письму и чтению»"
+  }
+}

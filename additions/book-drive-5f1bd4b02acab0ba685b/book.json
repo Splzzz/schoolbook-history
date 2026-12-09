@@ -1,0 +1,34 @@
+{
+  "id": "book-drive-5f1bd4b02acab0ba685b",
+  "title": "Lerne Lesen",
+  "authors": [
+    "Bach F."
+  ],
+  "year": "1925",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    },
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Moskau",
+  "publisher": "Zentral-Verlag der Volker des Bundes der SRR",
+  "bibliography": "Bach F. Lerne Lesen. Erstes Lesebuch für die Deutschen Kinder / F. Bach. – Moskau: Zentral-Verlag der Volker des Bundes der SRR, 1925. – 89 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-5f1bd4b02acab0ba685b/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1Dvx6_cBepSR0qzOrqbCY2i3JlKVsTO-3/view",
+  "scanPreview": "additions/book-drive-5f1bd4b02acab0ba685b/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Lerne Lesen",
+    "ru": "Скан издания «Lerne Lesen»"
+  }
+}

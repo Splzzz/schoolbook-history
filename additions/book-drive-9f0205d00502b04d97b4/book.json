@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-9f0205d00502b04d97b4",
+  "title": "Азбука Муравьищенской школы",
+  "authors": [],
+  "year": "1865",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Кострома",
+  "publisher": "губернская типография",
+  "bibliography": "Азбука, составленная для Муравьищенской школы Чухломскаго уезда. – Кострома: губернская типография, 1865. – 24с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-9f0205d00502b04d97b4/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1brhJqqAF8twJiG5eZXSnE7ZYlsGUCho-/view",
+  "scanPreview": "additions/book-drive-9f0205d00502b04d97b4/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Азбука Муравьищенской школы",
+    "ru": "Скан издания «Азбука Муравьищенской школы»"
+  }
+}

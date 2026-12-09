@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-0fec2f9b8d4edffa418b",
+  "title": "Букварь новой народной школы",
+  "authors": [
+    "Кружок учителей"
+  ],
+  "year": "1917",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Букварь новой народной школы: для классного и домашнего обучения по чтению и письму / сост. кружком учителей; под ред. Ф. Борисова, Н. Лаврова, А. Сольдина. – Изд. 9-е. – 1917. – 80 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-0fec2f9b8d4edffa418b/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1J6g-16yoo41KW3Aq2K9-CHYlyrvr9qXx/view",
+  "scanPreview": "additions/book-drive-0fec2f9b8d4edffa418b/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь новой народной школы",
+    "ru": "Скан издания «Букварь новой народной школы»"
+  }
+}

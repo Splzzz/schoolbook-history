@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-2d057e183079b3886223",
+  "title": "Сто четыре священные истории",
+  "authors": [
+    "Хюбнер И."
+  ],
+  "year": "1832",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "тип. Н. Степанова",
+  "bibliography": "Хюбнер И. Сто четыре священные истории, выбранные из Ветхого и Нового завета в пользу юношества, Иоанном Гибнером: С присовокуплением благочестивых размышлений / И. Хюбнер. – Москва: тип. Н. Степанова, 1832. – 185 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-2d057e183079b3886223/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1FcxrS4CHPPKLQATVTQF3DDoIf4A-o1oV/preview",
+  "scanPreview": "additions/book-drive-2d057e183079b3886223/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Сто четыре священные истории",
+    "ru": "Скан издания «Сто четыре священные истории»"
+  }
+}

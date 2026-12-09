@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-319059e962f45e8b03f0",
+  "title": "Prva čitanka",
+  "authors": [
+    "Karel Wider"
+  ],
+  "year": "1928",
+  "country": {
+    "ru": "Словения",
+    "en": "Slovenia"
+  },
+  "languages": [
+    {
+      "ru": "Словенский",
+      "en": "Slovenian"
+    }
+  ],
+  "place": "Ljubljana",
+  "publisher": "Učiteljska tiskarna v Ljubljani",
+  "bibliography": "Prva čitanka. Prvi del (Prvo šolsko leto) / Sestavil Karel Wider. – Ljubljana: Učiteljska tiskarna v Ljubljani, 1928. – 99 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-319059e962f45e8b03f0/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1nyimViWpubk9JMw9f_HNTsQUGdLUaVNp/preview",
+  "scanPreview": "additions/book-drive-319059e962f45e8b03f0/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Prva čitanka",
+    "ru": "Скан издания «Prva čitanka»"
+  }
+}

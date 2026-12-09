@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-f512511804961bfec80a",
+  "title": "The first golden rule book",
+  "authors": [],
+  "year": "1918",
+  "country": {
+    "ru": "Канада",
+    "en": "Canada"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "Toronto",
+  "publisher": "The Macmillan company of Canada, ltd., at st Martin`s house",
+  "bibliography": "The first golden rule book. – Toronto: The Macmillan company of Canada, ltd., at st Martin`s house, 1918. – 160 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-f512511804961bfec80a/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1X0bsIIUxRem9JBSYZaicjnhr_gdeXpiX/view",
+  "scanPreview": "additions/book-drive-f512511804961bfec80a/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The first golden rule book",
+    "ru": "Скан издания «The first golden rule book»"
+  }
+}

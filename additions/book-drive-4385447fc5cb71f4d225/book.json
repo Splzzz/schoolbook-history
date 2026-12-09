@@ -1,0 +1,34 @@
+{
+  "id": "book-drive-4385447fc5cb71f4d225",
+  "title": "Азбука",
+  "authors": [
+    "Бунаков Н. Ф."
+  ],
+  "year": "1883",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    },
+    {
+      "ru": "Церковнославянский",
+      "en": "Church Slavonic"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Тип. В. Демакова",
+  "bibliography": "Бунаков Н. Ф. Азбука и уроки чтения русского и церковно-славянского с постепенно возрастающим числом букв. [Кн. 1-3] / Н. Ф. Бунаков. – Изд. 26-е. – Санкт-Петербург: Тип. В. Демакова, 1883. – Кн. 1.- 28с.; Кн. 2. – 24 с.; Кн. 3. – 27 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-4385447fc5cb71f4d225/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1ObM9BZhWLBKLSeZJp2PTnfXi_EJlLb75/view",
+  "scanPreview": "additions/book-drive-4385447fc5cb71f4d225/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Азбука",
+    "ru": "Скан издания «Азбука»"
+  }
+}

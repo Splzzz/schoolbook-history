@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-783639f80348f3d1ff18",
+  "title": "Упрощенная русская азбука",
+  "authors": [
+    "Сорокин К. А."
+  ],
+  "year": "1903",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Сорокин К. А. Упрощенная русская азбука и правописание / сост К. А. Сорокин. – Санкт-Петербург, 1903. – 40 с. : ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-783639f80348f3d1ff18/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1z3Nww2xHsZAKPxtdT8_1dY1_YoO8hCmb/view",
+  "scanPreview": "additions/book-drive-783639f80348f3d1ff18/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Упрощенная русская азбука",
+    "ru": "Скан издания «Упрощенная русская азбука»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-78e9111a20d98196740d",
+  "title": "Русская азбука",
+  "authors": [
+    "Овчинников И. С."
+  ],
+  "year": "1905",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "СПб.",
+  "publisher": "Братья Башмаковы",
+  "bibliography": "Овчинников И. С. Русская азбука и первая после азбуки книга для чтения: 1 год обучения в нач. училищах (преимущественно на окраинах Империи) / сост. И. С. Овчинников, М. И. Пляшкевич. – СПб. : Братья Башмаковы, 1905. – [4], 91 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-78e9111a20d98196740d/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1aesbBTu6I6BiI0Pcs6FPGIUf7kmeaMm8/preview",
+  "scanPreview": "additions/book-drive-78e9111a20d98196740d/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Русская азбука",
+    "ru": "Скан издания «Русская азбука»"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "book-drive-900c9cefffd32775f192",
+  "title": "Азбука совместного обучения чтению и письму",
+  "authors": [
+    "Ермин Н.",
+    "Некрасов Н."
+  ],
+  "year": "1892",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Русский книжный магазин",
+  "bibliography": "Ермин Н., Некрасов Н. Азбука совместного обучения чтению и письму: Для нач. уч-щ / Н. Ермин, Н. Некрасов. – 5-е изд. – Санкт-Петербург: Русский книжный магазин, 1892. – 32 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-900c9cefffd32775f192/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1mGtUoCcUMGKLcMpBz-tcm3tXvoX2DkpC/view",
+  "scanPreview": "additions/book-drive-900c9cefffd32775f192/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Азбука совместного обучения чтению и письму",
+    "ru": "Скан издания «Азбука совместного обучения чтению и письму»"
+  }
+}

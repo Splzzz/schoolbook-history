@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-3f68a482322b792907c5",
+  "title": "Сочинение по картинкам",
+  "authors": [
+    "Михеев И. С."
+  ],
+  "year": "1912",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Казань",
+  "publisher": "Центральная тип.",
+  "bibliography": "Михеев И. С. Сочинение по картинкам: Учебное пособие для упражнений в сочинении и изложении мыслей в школе и дома / И. С. Михеев. – 10-е изд. Кн. 1-10. – Казань: Центральная тип., 1912. – Кн. 3. – 17×13 см.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-3f68a482322b792907c5/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/18ww2hU-LfphGQeLbcoWWgasS6Av-c63j/view",
+  "scanPreview": "additions/book-drive-3f68a482322b792907c5/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Сочинение по картинкам",
+    "ru": "Скан издания «Сочинение по картинкам»"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-a4090a8e9a770cb1accc",
+  "title": "Abécédaire critique et moral",
+  "authors": [],
+  "year": "1812",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "Paris",
+  "publisher": "Belin le Prieur",
+  "bibliography": "Abécédaire critique et moral, sur les défauts des petits enfants. – Paris: Belin le Prieur, 1812. – 84 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-a4090a8e9a770cb1accc/preview.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1XM0FDlvoeIT4K2zd0ptW4Rd1eN7Fo92D/view",
+  "scanPreview": "additions/book-drive-a4090a8e9a770cb1accc/preview.jpg",
+  "coverAlt": {
+    "en": "Scan of Abécédaire critique et moral",
+    "ru": "Скан издания «Abécédaire critique et moral»"
+  }
+}

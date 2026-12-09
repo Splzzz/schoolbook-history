@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-90b02b51da9bd28dfe5b",
+  "title": "Русское слово",
+  "authors": [
+    "Григорьев Л."
+  ],
+  "year": "1914",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Рига",
+  "publisher": "К. Г. Зихман",
+  "bibliography": "Григорьев Л. Русское слово: руководство к обучению русскому языку в тех школах, в которых дети при поступлении не умеют говорить по- русски / сост. Л. Григорьев., Б. Оленин. Вып. 1. Букварь. – Изд. 20-е. – Рига: К. Г. Зихман, 1914. – 96с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-90b02b51da9bd28dfe5b/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1d3Fi7Jk6oDw-zaw2ZecSDv8l0XyVdBEf/view",
+  "scanPreview": "additions/book-drive-90b02b51da9bd28dfe5b/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Русское слово",
+    "ru": "Скан издания «Русское слово»"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-bb189c457d0e0199887b",
+  "title": "Букварь взрослых",
+  "authors": [],
+  "year": "1918",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Самара",
+  "publisher": "Политотд. Южгруппы Востфронта",
+  "bibliography": "Букварь взрослых для обучения чтению и письму без слияния звуков. – Самара: Политотд. Южгруппы Востфронта, [1918]. – 16 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-bb189c457d0e0199887b/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1y3qHWIt_VRUQfhvvRBe7tgFIIh7OPhLE/view",
+  "scanPreview": "additions/book-drive-bb189c457d0e0199887b/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь взрослых",
+    "ru": "Скан издания «Букварь взрослых»"
+  }
+}

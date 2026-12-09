@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-f995a2077c1afa44be84",
+  "title": "The Irish-English Primer",
+  "authors": [],
+  "year": "1824",
+  "country": {
+    "ru": "Великобритания",
+    "en": "Great Britain"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "London",
+  "publisher": "printed by R. Watts",
+  "bibliography": "The Irish-English Primer, or first guide to the Irish language: Intended to assist the native Irish in Learning English through the medium of the Irish. – London: printed by R. Watts, 1824. – 48, 48, 60 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-f995a2077c1afa44be84/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1snXucw-Y4cI4Do8awuCREOz9066zEeyS/view",
+  "scanPreview": "additions/book-drive-f995a2077c1afa44be84/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The Irish-English Primer",
+    "ru": "Скан издания «The Irish-English Primer»"
+  }
+}

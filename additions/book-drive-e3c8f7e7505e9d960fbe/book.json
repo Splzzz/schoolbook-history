@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-e3c8f7e7505e9d960fbe",
+  "title": "Ручной подвижной букварь",
+  "authors": [
+    "Бочкарев Н. Е."
+  ],
+  "year": "1922",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Пермь",
+  "publisher": "Издание Пермского Губоно",
+  "bibliography": "Бочкарев Н. Е. Ручной подвижной букварь / Н. Е. Бочкарев – Пермь: Издание Пермского Губоно, 1922. – 68 с.: ил. (Научно-методическая комиссия Пермского Губсоцвоса; №5).",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-e3c8f7e7505e9d960fbe/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1oLsC0Gp9Q_tjxfr72Pt-er8dzjvqpVnz/view",
+  "scanPreview": "additions/book-drive-e3c8f7e7505e9d960fbe/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Ручной подвижной букварь",
+    "ru": "Скан издания «Ручной подвижной букварь»"
+  }
+}

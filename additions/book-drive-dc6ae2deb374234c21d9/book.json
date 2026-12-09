@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-dc6ae2deb374234c21d9",
+  "title": "Abécédaire religieux",
+  "authors": [],
+  "year": "1806",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "Paris",
+  "publisher": "Ancien collège d'Harcourt",
+  "bibliography": "Abécédaire religieux, moral, instructif et amusant: suivi d'éléments d'arithmétique, à la portée des enfants; orné de très-jolies vignettes, représentant des sujets de l'ancien et du nouveau testament, dessinées par rahn, et gravées par dorgez, delignon, du dupréel, etc. – Paris: Ancien collège d'Harcourt, 1806. – 56 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-dc6ae2deb374234c21d9/preview.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/12EKY069LQOtBRkbjDrjhgOpk1Kud_5Q7/view",
+  "scanPreview": "additions/book-drive-dc6ae2deb374234c21d9/preview.jpg",
+  "coverAlt": {
+    "en": "Scan of Abécédaire religieux",
+    "ru": "Скан издания «Abécédaire religieux»"
+  }
+}

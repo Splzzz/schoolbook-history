@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-6a271bf97bf887e0a511",
+  "title": "Книга азбука",
+  "authors": [
+    "Успенский В."
+  ],
+  "year": "1902",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Фото-литогр. К. С. Егорова.",
+  "bibliography": "Успенский В. Книга азбука учебная блаженныя памяти великого государя царя и великого князя Федора Алексеевича всероссийского самодержца / В. Успенский, Н. Воробьев. – Санкт-Петербург: Фото-литогр. К. С. Егорова., 1902. – 16 с. – Факс. изд.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-6a271bf97bf887e0a511/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1Dm--Rdai42r7uqO_lrtjhYTJooXustT8/view",
+  "scanPreview": "additions/book-drive-6a271bf97bf887e0a511/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Книга азбука",
+    "ru": "Скан издания «Книга азбука»"
+  }
+}

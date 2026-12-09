@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-17e42c576187ee1727bf",
+  "title": "Abécédaire récréatif",
+  "authors": [],
+  "year": "1830",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "Lyon, Paris",
+  "publisher": "Chez Perisse Ereris",
+  "bibliography": "Abécédaire récréatif orné de 27 gravures. – Lyon, Paris: Chez Perisse Ereris, 1830. – 72 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-17e42c576187ee1727bf/preview.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/16XTTlIYLD6Y9wWXwwC4duEbaiTcNnDMo/view",
+  "scanPreview": "additions/book-drive-17e42c576187ee1727bf/preview.jpg",
+  "coverAlt": {
+    "en": "Scan of Abécédaire récréatif",
+    "ru": "Скан издания «Abécédaire récréatif»"
+  }
+}

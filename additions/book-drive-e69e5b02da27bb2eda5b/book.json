@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-e69e5b02da27bb2eda5b",
+  "title": "Родное слово",
+  "authors": [
+    "Ушинский К. Д."
+  ],
+  "year": "1873",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Тип. А. М. Котомина",
+  "bibliography": "Ушинский К. Д. Родное слово: для детей мл. возраста. Год 1-й: азбука и первая после азбуки кн. для чтения, с прописями, образцами для первонач. рисовки и картинками в тексте / К. Д. Ушинский. – Санкт-Петербург: Тип. А. М. Котомина, 1873. – 100 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-e69e5b02da27bb2eda5b/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1TFagTqvNUocNkHF6x5hEinhmyFQJZJnt/view",
+  "scanPreview": "additions/book-drive-e69e5b02da27bb2eda5b/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Родное слово",
+    "ru": "Скан издания «Родное слово»"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-65eaf8ecc717f58effc4",
+  "title": "Dla dziatek nauka czytania pisma polskie",
+  "authors": [],
+  "year": "1611",
+  "country": {
+    "ru": "Польша",
+    "en": "Poland"
+  },
+  "languages": [
+    {
+      "ru": "Польский",
+      "en": "Polish"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Dla dziatek nauka czytania pisma polskie. – Krakow: W Drukárni u Dziedzicow Jacuba Sybeneychera, 16011 [sic!] [i.e. 1611]. – 12 l.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-65eaf8ecc717f58effc4/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/10tXsAJTHHlhZVQIQ3o9dt6vQ8QJ2_avw/view",
+  "scanPreview": "additions/book-drive-65eaf8ecc717f58effc4/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Dla dziatek nauka czytania pisma polskie",
+    "ru": "Скан издания «Dla dziatek nauka czytania pisma polskie»"
+  }
+}

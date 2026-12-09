@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-48a854ce668ce23108db",
+  "title": "Elementarz",
+  "authors": [
+    "Poglądowski Wł."
+  ],
+  "year": "1911",
+  "country": {
+    "ru": "Польша",
+    "en": "Poland"
+  },
+  "languages": [
+    {
+      "ru": "Польский",
+      "en": "Polish"
+    }
+  ],
+  "place": "Warszawa",
+  "publisher": "Skład główny w księgarni S. Fabijańskiego",
+  "bibliography": "Poglądowski Wł. Elementarz czyli początkowa nauka czytania i pisania / ułożył Wł. Poglądowski. – Warszawa: Skład główny w księgarni S. Fabijańskiego, 1910 [erschienen] 1911. – 128 S. (Czytelnia szkolna i domowa).",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-48a854ce668ce23108db/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1nlc38et1Ep0DiMsjbGVI-XTNMjIwdxGy/view",
+  "scanPreview": "additions/book-drive-48a854ce668ce23108db/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Elementarz",
+    "ru": "Скан издания «Elementarz»"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-b22a97099a6d500a3d27",
+  "title": "Abécédaire des commençans",
+  "authors": [],
+  "year": "1826",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "Paris",
+  "publisher": "A la librairie d'Education d'Alexis Eymery",
+  "bibliography": "Abécédaire des commençans, ouMéthode instructive et amusante pour apprendre à lire aux enfans. – Paris: A la librairie d'Education d'Alexis Eymery, 1826. – 72 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-b22a97099a6d500a3d27/preview.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1bLtVwQ0uPWfd2gAlNErV-syRIZmKyh-2/view",
+  "scanPreview": "additions/book-drive-b22a97099a6d500a3d27/preview.jpg",
+  "coverAlt": {
+    "en": "Scan of Abécédaire des commençans",
+    "ru": "Скан издания «Abécédaire des commençans»"
+  }
+}

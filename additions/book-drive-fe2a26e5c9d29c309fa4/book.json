@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-fe2a26e5c9d29c309fa4",
+  "title": "Азбука",
+  "authors": [],
+  "year": "1921",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Дмитриев",
+  "publisher": "Дмитриевская тип.",
+  "bibliography": "Азбука. – Дмитриев: Дмитриевская тип., 1921. – 7 с. (Единая Трудовая Школа).",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-fe2a26e5c9d29c309fa4/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1vbt7eymyKmmL1wSBD83M1Z7Y2lnkKsca/view",
+  "scanPreview": "additions/book-drive-fe2a26e5c9d29c309fa4/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Азбука",
+    "ru": "Скан издания «Азбука»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-b450f45dbbbbee0d4416",
+  "title": "Краткий учебник русской истории",
+  "authors": [
+    "Турцевич А. О."
+  ],
+  "year": "1913",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Вильна",
+  "publisher": "тип. А.Г. Сыркина",
+  "bibliography": "Турцевич А. О. Краткий учебник русской истории / Сост. Ар. Турцевич, преп. Вилен. 1-й гимназии. – 7-е изд., без перемен. – Вильна: тип. А.Г. Сыркина, 1913. – [4], 86 с., 1 л. цв. карт.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-b450f45dbbbbee0d4416/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1pDbxeXeOj23yESlD7Aln1uyc44dLzaen/preview",
+  "scanPreview": "additions/book-drive-b450f45dbbbbee0d4416/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Краткий учебник русской истории",
+    "ru": "Скан издания «Краткий учебник русской истории»"
+  }
+}

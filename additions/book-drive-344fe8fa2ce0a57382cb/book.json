@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-344fe8fa2ce0a57382cb",
+  "title": "ABC und Lese-Buch",
+  "authors": [
+    "Holting G."
+  ],
+  "year": "1862",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Berlin",
+  "publisher": "Windelmann und Söche",
+  "bibliography": "Holting G. ABC und Lese-Buch mit 16 illuminierten Bildern / Gustav Holting. – Berlin: Windelmann und Söche, 1862. – 47 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-344fe8fa2ce0a57382cb/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1z10wrtVGIMnXNqr8M2SmiEQ_Gm0EDWxl/view",
+  "scanPreview": "additions/book-drive-344fe8fa2ce0a57382cb/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of ABC und Lese-Buch",
+    "ru": "Скан издания «ABC und Lese-Buch»"
+  }
+}

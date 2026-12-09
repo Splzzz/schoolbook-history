@@ -1,0 +1,31 @@
+{
+  "id": "book-drive-9fb82ddff23697bfca0b",
+  "title": "Abecédnęk za slovénske šóle",
+  "authors": [
+    "Machner J.",
+    "Metelko F. S."
+  ],
+  "year": "1832",
+  "country": {
+    "ru": "Австрия",
+    "en": "Austria"
+  },
+  "languages": [
+    {
+      "ru": "Словенский",
+      "en": "Slovenian"
+    }
+  ],
+  "place": "Na Dunaj",
+  "publisher": "na pródaj vę kralj. bukvárnęcę za šóle per St. Anna, natisnil Jur Ueberreuter",
+  "bibliography": "Machner J., Metelko F.S. Abecédnęk za slovénske šóle vę ces. kralj. Dęržávah / Joseph Machner, Franc Serafin Metelko. – Na Dunaj: na pródaj vę kralj. bukvárnęcę za šóle per St. Anna, natisnil Jur Ueberreuter, 1832. – 39 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-9fb82ddff23697bfca0b/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1rsLvvLtKVldHNFOLqyGCpVo0Cxt4E5lY/view",
+  "scanPreview": "additions/book-drive-9fb82ddff23697bfca0b/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Abecédnęk za slovénske šóle",
+    "ru": "Скан издания «Abecédnęk za slovénske šóle»"
+  }
+}

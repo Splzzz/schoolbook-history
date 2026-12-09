@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-f613567ce7601e882fb0",
+  "title": "Детский праздник",
+  "authors": [
+    "Евстигнеев М. Е."
+  ],
+  "year": "1878",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "А.И. Стрельцов",
+  "bibliography": "Евстигнеев М. Е. Детский праздник: Прият. и полез. чтение для детей всех возрастов: Собр. разговоров, дет. сцен, сказок, стихотворений и пр. / Сост. М. Евстигнеев. – Москва: А.И. Стрельцов, 1878. – 63 с., 4 л. цв. ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-f613567ce7601e882fb0/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1EUaseo02isqcGShWtU4mnMDVA_4eyCsP/view",
+  "scanPreview": "additions/book-drive-f613567ce7601e882fb0/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Детский праздник",
+    "ru": "Скан издания «Детский праздник»"
+  }
+}

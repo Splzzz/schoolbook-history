@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-9119fe774eafc9b20b5e",
+  "title": "The folk-lore readers",
+  "authors": [
+    "Grover E. O."
+  ],
+  "year": "1904",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "Chicago, Boston",
+  "publisher": "plates and printing by Binner-Wells",
+  "bibliography": "Grover E.O. The folk-lore readers / Eulalie Osgood Grover. – Chicago, Boston: plates and printing by Binner-Wells, 1904. – 111 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-9119fe774eafc9b20b5e/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1lueJ9Xk0cTfWkbSN4n1e__aZSes6eJyT/view",
+  "scanPreview": "additions/book-drive-9119fe774eafc9b20b5e/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The folk-lore readers",
+    "ru": "Скан издания «The folk-lore readers»"
+  }
+}

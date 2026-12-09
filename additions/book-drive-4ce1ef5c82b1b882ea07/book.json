@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-4ce1ef5c82b1b882ea07",
+  "title": "Первая учебная книжка",
+  "authors": [
+    "Паульсон И. И."
+  ],
+  "year": "1902",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Паульсон И. И. Первая учебная книжка: классное пособие при обучении письму, чтению и началам родного языка / сост. И. И. Паульсон. – Новое испр. стер. изд. – Санкт-Петербург, 1902. – 198 с. : ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-4ce1ef5c82b1b882ea07/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1d2msqV8LFbNQ5IhtS3OBbob3GE0XhAHy/preview",
+  "scanPreview": "additions/book-drive-4ce1ef5c82b1b882ea07/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Первая учебная книжка",
+    "ru": "Скан издания «Первая учебная книжка»"
+  }
+}

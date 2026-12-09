@@ -1,0 +1,34 @@
+{
+  "id": "book-drive-fe878b354955947af87b",
+  "title": "Дружок",
+  "authors": [
+    "Пастухов А. И."
+  ],
+  "year": "1905",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    },
+    {
+      "ru": "Церковнославянский",
+      "en": "Church Slavonic"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Кн. магазин Наумова",
+  "bibliography": "Пастухов А. И. Дружок: год первый: азбука и первая после азбуки кн. для рус. и церков.-славян. чтения с письм. и арифмет. упражнениями / сост. А. И. Пастухов, учитель Глуховского двухклас. МНП училища при ф-ке Морозовых. – Изд. 2-е, испр. и сокр. – Москва: Кн. магазин Наумова, 1905. – 150 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-fe878b354955947af87b/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1v__D27dKc_dFKyrPICZHVMXJTPQez7gm/view",
+  "scanPreview": "additions/book-drive-fe878b354955947af87b/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Дружок",
+    "ru": "Скан издания «Дружок»"
+  }
+}

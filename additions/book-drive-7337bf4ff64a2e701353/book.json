@@ -1,0 +1,32 @@
+{
+  "id": "book-drive-7337bf4ff64a2e701353",
+  "title": "Majhine perpovedvanja",
+  "authors": [],
+  "year": "1808",
+  "country": {
+    "ru": "Словения",
+    "en": "Slovenia"
+  },
+  "languages": [
+    {
+      "ru": "Словенский",
+      "en": "Slovenian"
+    },
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "U’ Lublani",
+  "publisher": "per Joannesu Rezerju",
+  "bibliography": "Majhine perpovedvanja / Janez Debevec urednik, prevajaiec. – U’ Lublani: per Joannesu Rezerju, 1808. – 109 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-7337bf4ff64a2e701353/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1W3jeIyk9r6g_Ta3aWYAisvBgIIik1kUI/view",
+  "scanPreview": "additions/book-drive-7337bf4ff64a2e701353/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Majhine perpovedvanja",
+    "ru": "Скан издания «Majhine perpovedvanja»"
+  }
+}

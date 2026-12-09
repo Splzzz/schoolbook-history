@@ -1,0 +1,31 @@
+{
+  "id": "book-drive-49f37db734d66f322edf",
+  "title": "Wiener Kinder",
+  "authors": [
+    "Heeger J.",
+    "Legrün A."
+  ],
+  "year": "1931",
+  "country": {
+    "ru": "Австрия",
+    "en": "Austria"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Wien",
+  "publisher": "Deutscher Verlag für Jugend und Volk",
+  "bibliography": "Heeger J. , Legrün A. Wiener Kinder. 1. Buch. Erarbeitet von einer wiener lehrergemeinschaft, bilder von Franz Wacik / J. Heeger, A. Legrünю – Wien: Deutscher Verlag für Jugend und Volk, 1931. – 80 S.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-49f37db734d66f322edf/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/17bHxFW9bGhqhDq20YiNLTOPx49Eqrx4J/view",
+  "scanPreview": "additions/book-drive-49f37db734d66f322edf/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Wiener Kinder",
+    "ru": "Скан издания «Wiener Kinder»"
+  }
+}

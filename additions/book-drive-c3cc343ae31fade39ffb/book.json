@@ -1,0 +1,31 @@
+{
+  "id": "book-drive-c3cc343ae31fade39ffb",
+  "title": "The national first reader",
+  "authors": [
+    "Parker R. G.",
+    "Watson J. M."
+  ],
+  "year": "1860",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "New York",
+  "publisher": "A.S. Barnes & Co",
+  "bibliography": "Parker R. G., Watson J. M. The national first reader or, word-builder / Richard G. Parker, J. Madison Watson. – Revised edition. – New York: A.S. Barnes & Co, 1860. – 128 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-c3cc343ae31fade39ffb/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1zSPX7ClvXFLgskR7TAtIREjC2dHZOeMO/view",
+  "scanPreview": "additions/book-drive-c3cc343ae31fade39ffb/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The national first reader",
+    "ru": "Скан издания «The national first reader»"
+  }
+}

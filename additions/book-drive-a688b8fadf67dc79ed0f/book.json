@@ -1,0 +1,31 @@
+{
+  "id": "book-drive-a688b8fadf67dc79ed0f",
+  "title": "Drugo berilo in slovnica za obče ljudske šole",
+  "authors": [
+    "Josin M.",
+    "Gangl E."
+  ],
+  "year": "1897",
+  "country": {
+    "ru": "Словения",
+    "en": "Slovenia"
+  },
+  "languages": [
+    {
+      "ru": "Словенский",
+      "en": "Slovenian"
+    }
+  ],
+  "place": "V Ljubljani",
+  "publisher": "Ig. pl. Kleinmayr & Fed. Bamberg",
+  "bibliography": "Josin M., Gangl E. Drugo berilo in slovnica za obče ljudske šole / Maks Josin, Engelbert Gangl. – V Ljubljani: Ig. pl. Kleinmayr & Fed. Bamberg, 1897. – 224 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-a688b8fadf67dc79ed0f/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1IiTOvbWfwqmS0ZJXYfSLlQ31QPinJFf5/view",
+  "scanPreview": "additions/book-drive-a688b8fadf67dc79ed0f/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Drugo berilo in slovnica za obče ljudske šole",
+    "ru": "Скан издания «Drugo berilo in slovnica za obče ljudske šole»"
+  }
+}

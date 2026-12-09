@@ -1,0 +1,31 @@
+{
+  "id": "book-drive-1ae899903f99580c3071",
+  "title": "Düedsche Orthographia",
+  "authors": [
+    "Lambeck H.",
+    "Hager C. A."
+  ],
+  "year": "1633",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Hamburg",
+  "publisher": "Ursula Götz und Rolf Bergmann Hager",
+  "bibliography": "Lambeck H., Hager C. A. Düedsche Orthographia / Heino Lambeck, Christoph Achatius Hager. – Hamburg: Ursula Götz und Rolf Bergmann Hager, 1633. – 114 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-1ae899903f99580c3071/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/14fKMSphU5S82qm33bmX3iHe03q6gasxN/view",
+  "scanPreview": "additions/book-drive-1ae899903f99580c3071/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Düedsche Orthographia",
+    "ru": "Скан издания «Düedsche Orthographia»"
+  }
+}

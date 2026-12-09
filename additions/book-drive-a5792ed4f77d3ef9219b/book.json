@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-a5792ed4f77d3ef9219b",
+  "title": "Азбука Супрасль",
+  "authors": [],
+  "year": "1781",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "[Супрасль]",
+  "publisher": "Супрасльская типография [Типография Благовещенского монастыря]",
+  "bibliography": "Азбука. – [Супрасль]: Супрасльская типография [Типография Благовещенского монастыря], 1781. – 129 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-a5792ed4f77d3ef9219b/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1yXdEgKz46xbocNHSA6uawwts9JSm6zWB/view",
+  "scanPreview": "additions/book-drive-a5792ed4f77d3ef9219b/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Азбука Супрасль",
+    "ru": "Скан издания «Азбука Супрасль»"
+  }
+}

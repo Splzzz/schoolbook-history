@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-9205e610b3b51fe2fdbe",
+  "title": "Hansa-Fibel (fragment)",
+  "authors": [
+    "Zimermann O."
+  ],
+  "year": "1925",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Hamburg",
+  "publisher": "G. Westermann",
+  "bibliography": "Zimermann O. Hansa-Fibel fur Hamburger Kinder / Otto Zimermann. – Hamburg: G. Westermann, 1925 (fragment).",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-9205e610b3b51fe2fdbe/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1c7VyEzz71v8cQCO3CLa0YJ8-1jkJ-roD/view",
+  "scanPreview": "additions/book-drive-9205e610b3b51fe2fdbe/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Hansa-Fibel (fragment)",
+    "ru": "Скан издания «Hansa-Fibel (fragment)»"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "book-drive-04d3dcba96247a569746",
+  "title": "Школа и деревня",
+  "authors": [
+    "Фортунатова Е. Я.",
+    "Шлегер Л. К."
+  ],
+  "year": "1929",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва; Ленинград",
+  "publisher": "Гос. изд-во",
+  "bibliography": "Фортунатова Е.Я., Шлегер Л.К. Школа и деревня: Букварь / Е. Я. Фортунатова, Л. К. Шлегер; Рис. Е. И. Шестопаловой... – 2-е изд. – Москва; Ленинград: Гос. изд-во, 1929 (Москва: тип. «Красный пролетарий»). – 64 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-04d3dcba96247a569746/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1zquRxO33yQ9tsW07LYb1BB4jtHsPpFG7/view",
+  "scanPreview": "additions/book-drive-04d3dcba96247a569746/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Школа и деревня",
+    "ru": "Скан издания «Школа и деревня»"
+  }
+}

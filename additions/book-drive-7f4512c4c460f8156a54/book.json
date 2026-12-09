@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-7f4512c4c460f8156a54",
+  "title": "Словечко",
+  "authors": [
+    "П. П. Мироносицкий"
+  ],
+  "year": "1924",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Ленинград",
+  "publisher": "«Сеятель» Е. В. Высоцкого",
+  "bibliography": "Словечко: Книжка для обучения грамоте / П. П. Мироносицкий. С рис. Н. Л. Подбереского. – 4-е изд., соверш. перераб. – Ленинград: «Сеятель» Е. В. Высоцкого, 1924. – 96 с.: ил. – На обл. подзаг.: Букварь.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-7f4512c4c460f8156a54/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1icVzqjDQums8t0nERjzetQ9uQB7iS0m7/view",
+  "scanPreview": "additions/book-drive-7f4512c4c460f8156a54/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Словечко",
+    "ru": "Скан издания «Словечко»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-484b39bb9323df7775a1",
+  "title": "Русская азбука",
+  "authors": [
+    "Водовозов В."
+  ],
+  "year": "1875",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Типография М. М. Стасюлевича и В. О. Балашева",
+  "bibliography": "Водовозов В. Русская азбука для детей / В. Водовозов. – Санкт-Петербург: Типография М. М. Стасюлевича и В. О. Балашева, 1875. – 105 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-484b39bb9323df7775a1/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1F_ELrA9Kq-fD6QON8YHemavLG0UkWlq0/preview",
+  "scanPreview": "additions/book-drive-484b39bb9323df7775a1/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Русская азбука",
+    "ru": "Скан издания «Русская азбука»"
+  }
+}

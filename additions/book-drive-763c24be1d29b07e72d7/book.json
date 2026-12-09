@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-763c24be1d29b07e72d7",
+  "title": "The Dixie Primer",
+  "authors": [
+    "Moore M. B."
+  ],
+  "year": "1863",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "Raleigh, N.C.",
+  "publisher": "Branson, Farrar & C°",
+  "bibliography": "Moore M. B. The Dixie Primer for the Little Folks / Marinda branson Moore. – Second edition. – Raleigh, N.C.: Branson, Farrar & C°, 1863. – 28 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-763c24be1d29b07e72d7/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/13E7qDlOiCNZmNQ_ZMtddxHR5MI4iymlu/view",
+  "scanPreview": "additions/book-drive-763c24be1d29b07e72d7/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The Dixie Primer",
+    "ru": "Скан издания «The Dixie Primer»"
+  }
+}

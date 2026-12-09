@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-ddc1d346dfa6cb999cf3",
+  "title": "Erstes Lesebuch für Elementarschüler",
+  "authors": [
+    "J. Th. Scherr"
+  ],
+  "year": "1834",
+  "country": {
+    "ru": "Чехия",
+    "en": "Czechia"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Zürich",
+  "publisher": "",
+  "bibliography": "ScherrJ. Th. Erstes Lesebuch für Elementarschüler; enthaltend: Stoff zur Uebung im tonricktigen und wohllau – tenden Lesen; Aufgaben zu Spracli- und Ver- standes Übungen; Beispiele zur Anregung und Entwickelung der Gemüthsanlagen / Jgnoz Thomas Scherr. – Zürich: Orell, Füßli und Compagnie, 1834. – 102 s.",
+  "keywords": [],
+  "pdf": "",
+  "cloudUrl": "https://drive.google.com/file/d/1zSoMaB9ID2ykK2FBCdWyR9geTMJXIgSn/view",
+  "cover": "additions/book-drive-ddc1d346dfa6cb999cf3/copy.jpg",
+  "scanPreview": "additions/book-drive-ddc1d346dfa6cb999cf3/copy.jpg",
+  "coverAlt": {
+    "ru": "Изображение издания «Erstes Lesebuch für Elementarschüler»",
+    "en": "Image from Erstes Lesebuch für Elementarschüler"
+  }
+}

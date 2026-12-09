@@ -1,0 +1,33 @@
+{
+  "id": "book-drive-34cbccbf9abd7af5d722",
+  "title": "Fibel (fragment)",
+  "authors": [
+    "Baumgarten H.",
+    "Jahns H.",
+    "Wener S.",
+    "Schlüter K."
+  ],
+  "year": "1911",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Braunschweig",
+  "publisher": "F. Appelhans & Co",
+  "bibliography": "Baumgarten H., Jahns H., Wener S., Schlüter K. Fibel / H. Braumgarten, H. Jahns, S.Wener, K. Schlüter. – Braunschweig: F. Appelhans & Co, 1911. – 83 s. (fragment)",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-34cbccbf9abd7af5d722/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1J2WtAvCipGaAzoSqYhoxAbyx0mDkewAy/view",
+  "scanPreview": "additions/book-drive-34cbccbf9abd7af5d722/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Fibel (fragment)",
+    "ru": "Скан издания «Fibel (fragment)»"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-fe6a22f5354b6e599d1f",
+  "title": "Roland fibel (fragment)",
+  "authors": [],
+  "year": "1931",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Bremen",
+  "publisher": "Verlag der Bucher-Kommission",
+  "bibliography": "Roland fibel. Erstes Lesebuch für die Bremer Jugend. Mit Bildern von Ernst Kutzer-Wien. – Bremen: Verlag der Bucher-Kommission, 1931. – 95 S. (fragment).",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-fe6a22f5354b6e599d1f/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1scz14e9Kbn8Bmh36aB3o28M0GM-d8r3Y/view",
+  "scanPreview": "additions/book-drive-fe6a22f5354b6e599d1f/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Roland fibel (fragment)",
+    "ru": "Скан издания «Roland fibel (fragment)»"
+  }
+}

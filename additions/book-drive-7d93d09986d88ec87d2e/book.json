@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-7d93d09986d88ec87d2e",
+  "title": "Sbér lépih ukov sa Şlovensko mladíno",
+  "authors": [
+    "Urban Jarnik"
+  ],
+  "year": "1814",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Словенский",
+      "en": "Slovenian"
+    }
+  ],
+  "place": "V Zelovzu (Klagenfurt)",
+  "publisher": "Joanesu Leonu",
+  "bibliography": "JarnikU. Sbér lépih ukov sa Şlovensko mladíno; is Némskiga ino Latinskiga prestavlenih, is Ştaro-Şlavenskiga ino Pemskiga preravnanih, nikotérih pa novo sloshenih / UrbanJarnik. – V Zelovzu: Joanesu Leonu, 1814. – VIII, 107 s.",
+  "keywords": [],
+  "pdf": "",
+  "cloudUrl": "https://drive.google.com/file/d/1G6mqGy6n_0ybkVD-PK1sHDus-AXl6bQa/view",
+  "cover": "additions/book-drive-7d93d09986d88ec87d2e/copy.jpg",
+  "scanPreview": "additions/book-drive-7d93d09986d88ec87d2e/copy.jpg",
+  "coverAlt": {
+    "ru": "Изображение издания «Sbér lépih ukov sa Şlovensko mladíno»",
+    "en": "Image from Sbér lépih ukov sa Şlovensko mladíno"
+  }
+}

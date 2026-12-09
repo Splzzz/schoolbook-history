@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-cb4885086afa4b32e5f5",
+  "title": "Register eines Lesebuches",
+  "authors": [],
+  "year": "1905",
+  "country": {
+    "ru": "Швейцария",
+    "en": "Switzerland"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Schaffhausen",
+  "publisher": "H. Meier & Cie",
+  "bibliography": "Register eines Lesebuches für das III. Schuljahr der Elementarschulen des Kantons Schaffhausen. – Schaffhausen: H. Meier & Cie, 1905. – 12 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-cb4885086afa4b32e5f5/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1VceiltcJkN0hffm_NyMHtOOh8t9pcAZc/view",
+  "scanPreview": "additions/book-drive-cb4885086afa4b32e5f5/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Register eines Lesebuches",
+    "ru": "Скан издания «Register eines Lesebuches»"
+  }
+}

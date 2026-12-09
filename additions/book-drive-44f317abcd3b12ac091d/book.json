@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-44f317abcd3b12ac091d",
+  "title": "Новая азбука (репринт)",
+  "authors": [
+    "Толстой Л. Н."
+  ],
+  "year": "1875",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Типо-литогр. А. Торлецкого и М. Терехова",
+  "bibliography": "Толстой Л. Н. Новая азбука / Л. Н. Толстой. – Москва: Типо-литогр. А. Торлецкого и М. Терехова, 1875. – 95 с. Репринт Мюнхен, 2006.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-44f317abcd3b12ac091d/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1sncEHFpVnaTqu9JLOvszSlDYyuqngxcO/view",
+  "scanPreview": "additions/book-drive-44f317abcd3b12ac091d/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Новая азбука (репринт)",
+    "ru": "Скан издания «Новая азбука (репринт)»"
+  }
+}

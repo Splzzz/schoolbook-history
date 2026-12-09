@@ -1,0 +1,25 @@
+{
+  "id": "book-drive-a68870d341193afb6837",
+  "title": "Букварь южорусскiй",
+  "authors": [
+    "Шевченко Т."
+  ],
+  "year": "1861",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [],
+  "place": "Санкт-Петербург",
+  "publisher": "Тип. Гогенфельдена",
+  "bibliography": "Шевченко Т. Букварь южно-русскiй / Т. Шевченко. – Санкт-Петербург: Тип. Гогенфельдена, 1861. – 24 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-a68870d341193afb6837/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/17YKR36CTd5c4dXj2EBsDsLoFmk7hU7rQ/view",
+  "scanPreview": "additions/book-drive-a68870d341193afb6837/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь южорусскiй",
+    "ru": "Скан издания «Букварь южорусскiй»"
+  }
+}

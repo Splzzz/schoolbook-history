@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-f6ba9fa05d85e11cd675",
+  "title": "The Elementary Spelling Book",
+  "authors": [
+    "Noah Webster"
+  ],
+  "year": "1833",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "New York",
+  "publisher": "Knowlton and Rice",
+  "bibliography": "Webster Noah The Elementary Spelling Book: Being an Improvement on the American Spelling Book. – New York: Knowlton and Rice, 1833. – 166 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-f6ba9fa05d85e11cd675/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1aRTlROqa9b0uyKbvMcDnAmxoe1_lB_-i/view",
+  "scanPreview": "additions/book-drive-f6ba9fa05d85e11cd675/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The Elementary Spelling Book",
+    "ru": "Скан издания «The Elementary Spelling Book»"
+  }
+}

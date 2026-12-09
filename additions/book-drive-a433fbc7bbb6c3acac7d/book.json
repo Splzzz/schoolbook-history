@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-a433fbc7bbb6c3acac7d",
+  "title": "The Sunday school spelling book",
+  "authors": [],
+  "year": "1822",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "Philadelphia",
+  "publisher": "I. Ashmead & Co. Printers",
+  "bibliography": "The Sunday school spelling book compiled at the request of The Sunday and Adult School Union of Philadelphia. – Fifth edition. – Philadelphia: I. Ashmead & Co. Printers, 1822. – 144 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-a433fbc7bbb6c3acac7d/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1mjd8YTJfB7E9DGZYx1DAg4UIs5csF3I3/view",
+  "scanPreview": "additions/book-drive-a433fbc7bbb6c3acac7d/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The Sunday school spelling book",
+    "ru": "Скан издания «The Sunday school spelling book»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-4bd17116c08d5c4a7252",
+  "title": "The First Book of Reading Lessons. A New and Enlarged Edition",
+  "authors": [
+    "Christian Brothers"
+  ],
+  "year": "1862",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "Montreal; Boston; New York",
+  "publisher": "D. & J. Sadlier & Co.",
+  "bibliography": "The First Book of Reading Lessons / by the Christian Brothers. A New and Enlarged Edition. – Montreal, C. E.: D. & J. Sadlier & Co.; Boston; New York, 1862.",
+  "keywords": [],
+  "pdf": "",
+  "cloudUrl": "https://drive.google.com/file/d/1faRA954TWmp5lhKecUdZ-EutcX51Cb44/view",
+  "cover": "additions/book-drive-4bd17116c08d5c4a7252/copy.jpg",
+  "scanPreview": "additions/book-drive-4bd17116c08d5c4a7252/copy.jpg",
+  "coverAlt": {
+    "ru": "Изображение издания «The First Book of Reading Lessons. A New and Enlarged Edition»",
+    "en": "Image from The First Book of Reading Lessons. A New and Enlarged Edition"
+  }
+}

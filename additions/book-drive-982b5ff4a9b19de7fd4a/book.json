@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-982b5ff4a9b19de7fd4a",
+  "title": "Lesebüchlein für die kleine kinder",
+  "authors": [
+    "Saubert J."
+  ],
+  "year": "1639",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Nürnberg",
+  "publisher": "Wolfgang Endter",
+  "bibliography": "Saubert J. d. Ä. Lesebüchlein für die kleine kinder / Johannes Saubert der Ältere. – Nürnberg: Wolfgang Endter, 1639. – 125 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-982b5ff4a9b19de7fd4a/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1FwoG-4-Wjwq9DbW4zI6Ph7xw6w1f2hr-/view",
+  "scanPreview": "additions/book-drive-982b5ff4a9b19de7fd4a/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Lesebüchlein für die kleine kinder",
+    "ru": "Скан издания «Lesebüchlein für die kleine kinder»"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "book-drive-df639c50eefa1418ab68",
+  "title": "Sazhetek vüzhenja şlavenşkega",
+  "authors": [
+    "Dajnko P."
+  ],
+  "year": "1816",
+  "country": {
+    "ru": "Словения",
+    "en": "Slovenia"
+  },
+  "languages": [
+    {
+      "ru": "Словенский",
+      "en": "Slovenian"
+    },
+    {
+      "ru": "Македонский",
+      "en": "Macedonian"
+    }
+  ],
+  "place": "V Radgoni",
+  "publisher": "V`knigishi Alois Waizinger’ovemi",
+  "bibliography": "Dajnko P. Sazhetek vüzhenja şlavenşkega po nedelah, knishiza soseb narozhena dorashenim ino vsem, keri predalezh so od shole farne, ino se v' kratkem brati, ino dosta potrebnega navüzhiti hzhejo / Peter Dajnko. – V Radgoni: V`knigishi Alois Waizinger’ovemi, 1816. – 32 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-df639c50eefa1418ab68/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1-Y1IWOaMWH5wJcwldi4uj4swAeokM90c/view",
+  "scanPreview": "additions/book-drive-df639c50eefa1418ab68/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Sazhetek vüzhenja şlavenşkega",
+    "ru": "Скан издания «Sazhetek vüzhenja şlavenşkega»"
+  }
+}

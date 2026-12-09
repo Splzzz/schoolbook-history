@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-6feeac15ca8d8c0b8cb0",
+  "title": "Родное слово (фрагмент)",
+  "authors": [
+    "Ушинский К. Д."
+  ],
+  "year": "1911",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Ушинский К. Д. Родное слово: для детей мл. возраста: год первый: азбука и первая после азбуки кн. для чтения с прописями, образцами для первонач. рисовки и картинками в тексте / сост. К. Д. Ушинский. – 142-е изд. – Санкт-Петербург, 1911. – 110 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-6feeac15ca8d8c0b8cb0/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1yu8KFq9bK1Rei4Mxn5HjtLVq8M19SlOy/view",
+  "scanPreview": "additions/book-drive-6feeac15ca8d8c0b8cb0/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Родное слово (фрагмент)",
+    "ru": "Скан издания «Родное слово (фрагмент)»"
+  }
+}

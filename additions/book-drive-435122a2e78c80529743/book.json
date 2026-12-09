@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-435122a2e78c80529743",
+  "title": "Букварь «Друг детей»",
+  "authors": [
+    "И. А. Попова"
+  ],
+  "year": "1922",
+  "country": {
+    "ru": "Эстония",
+    "en": "Estonia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Ревель",
+  "publisher": "Rahvaülikool",
+  "bibliography": "Попова И. А. Букварь «Друг детей» / И. А. Попова. – Ревель: Rahvaülikool. – 59 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cloudUrl": "https://drive.google.com/file/d/1SyiuRthX0ckBONtcSScj-Le6EtIygcWa/view",
+  "cover": "additions/book-drive-435122a2e78c80529743/copy.jpg",
+  "scanPreview": "additions/book-drive-435122a2e78c80529743/copy.jpg",
+  "coverAlt": {
+    "ru": "Изображение издания «Букварь «Друг детей»»",
+    "en": "Image from Букварь «Друг детей»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-94d75e13aa4ad2164f62",
+  "title": "First reader",
+  "authors": [
+    "Van Sickle J. H."
+  ],
+  "year": "1911",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Van Sickle J. H., Seegmiller W. First reader: the riverside readers / James H. Van Sickle, Wilhelmina Seegmiller, assisted by Frances Jenkins. – Boston, New York, Chicago, printed by Houghton Mifflin company, 1911. – 128 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-94d75e13aa4ad2164f62/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1_nRDXDbAbD4hPffkdz0JdPpiGSmQrdZh/view",
+  "scanPreview": "additions/book-drive-94d75e13aa4ad2164f62/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of First reader",
+    "ru": "Скан издания «First reader»"
+  }
+}

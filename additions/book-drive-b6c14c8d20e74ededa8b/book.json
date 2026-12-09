@@ -1,0 +1,34 @@
+{
+  "id": "book-drive-b6c14c8d20e74ededa8b",
+  "title": "Русский самоучитель",
+  "authors": [
+    "Фрейберг М."
+  ],
+  "year": "1916",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    },
+    {
+      "ru": "Латышский",
+      "en": "Latvian"
+    }
+  ],
+  "place": "Рига",
+  "publisher": "изд. М. Фрейберга",
+  "bibliography": "Фрейберг М. Русский самоучитель для латышей и инородцев. Самый простой и легкий метод для быстрого и основательного изучения русского языка без помощи учителя. Приложение: Русская грамматика / Сост. А. Либерт. – Рига: изд. М. Фрейберга, 1916. – 144 с.; 19. Тит. л. и обл. на рус. и латыш. яз.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-b6c14c8d20e74ededa8b/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1FjIEOv91tcZycBEcnjcgYP-zdyYrQTjR/preview",
+  "scanPreview": "additions/book-drive-b6c14c8d20e74ededa8b/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Русский самоучитель",
+    "ru": "Скан издания «Русский самоучитель»"
+  }
+}

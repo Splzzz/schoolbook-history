@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-e8de25a08294152243a9",
+  "title": "Букварь",
+  "authors": [],
+  "year": "1937",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Учпедгиз",
+  "bibliography": "Букварь / Сост. работниками Опытной школы Наркомпроса им. Лепешинского при консультации лаборатории Института психологии. Макет. – Москва: Учпедгиз, 1937. – 98 с. (включен отзыв Н.К. Крупской).",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-e8de25a08294152243a9/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/11cGLnToe7cEH3c0xkHIvZilez47DgWIw/view",
+  "scanPreview": "additions/book-drive-e8de25a08294152243a9/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь",
+    "ru": "Скан издания «Букварь»"
+  }
+}

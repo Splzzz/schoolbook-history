@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-427110932c4c70c94081",
+  "title": "Все в картинах. Т. 1",
+  "authors": [
+    "Лаукарт"
+  ],
+  "year": "1862",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Все в картинах: Наглядная энциклопедия для детей: [В 3-х т.]. Т. 1-3 / Соч. д-ра Лаукарта; Переделано с нем. А.А. Пчельниковой. Т. 1. – 1862. – [1], 117 с., 26 л. ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-427110932c4c70c94081/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1u3n__ICNeR6ElBaIedtOKra1rP8rmQuu/view",
+  "scanPreview": "additions/book-drive-427110932c4c70c94081/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Все в картинах. Т. 1",
+    "ru": "Скан издания «Все в картинах. Т. 1»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-b12ce1e95d9311830299",
+  "title": "Бабушкина азбука",
+  "authors": [
+    "Екатерина II"
+  ],
+  "year": "",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Екатерина. Бабушкина азбука великому князю Александру Павловичу / Екатерина II; Московский гуманитарный институт им. Е. Р. Дашковой, РГАДА. – 2004. – 92, [2] с.: ил., факс., карт.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-b12ce1e95d9311830299/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1IPBPtwJKLXlmxNRZV1OgHvvnh6MQiniE/preview",
+  "scanPreview": "additions/book-drive-b12ce1e95d9311830299/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Бабушкина азбука",
+    "ru": "Скан издания «Бабушкина азбука»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-044979d66b6626a107f4",
+  "title": "Fibel (fragment)",
+  "authors": [
+    "Bielfedt H."
+  ],
+  "year": "1911",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Bielfedt H. Fibel / Heinrich Bielfedt. – Liepzich: Lipsius und Tischer: 1911. – 132 s. (fragment)",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-044979d66b6626a107f4/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1aetN5wlYh8_cmRp1BjkwNOk8H06JuMW4/view",
+  "scanPreview": "additions/book-drive-044979d66b6626a107f4/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Fibel (fragment)",
+    "ru": "Скан издания «Fibel (fragment)»"
+  }
+}

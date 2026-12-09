@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-e4ef5c7bd27e4bb19815",
+  "title": "Начало знания. Обновлённое издание",
+  "authors": [],
+  "year": "1905",
+  "country": {
+    "ru": "Польша",
+    "en": "Poland"
+  },
+  "languages": [
+    {
+      "ru": "Иврит",
+      "en": "Hebrew"
+    }
+  ],
+  "place": "Warcshau",
+  "publisher": "HAOR",
+  "bibliography": "Начало знания. Обновленное издание. Часть первая: чтение, письмо, разговоры, обучение молитвам и первая хрестоматия. Часть вторая: М. Крински. Детские песни: сборник песен. Ноты А. Додовича и М. Кипниса (иврит). – Warcshau: «HAOR», 1905 – 144, 24 с.",
+  "keywords": [],
+  "pdf": "",
+  "cloudUrl": "https://drive.google.com/file/d/1NZCyrwQeWssdQYOzDlZqwvu-X4TX_1Bn/view",
+  "cover": "additions/book-drive-e4ef5c7bd27e4bb19815/copy.jpg",
+  "scanPreview": "additions/book-drive-e4ef5c7bd27e4bb19815/copy.jpg",
+  "coverAlt": {
+    "ru": "Изображение издания «Начало знания. Обновлённое издание»",
+    "en": "Image from Начало знания. Обновлённое издание"
+  }
+}

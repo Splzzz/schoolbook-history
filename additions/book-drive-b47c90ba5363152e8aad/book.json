@@ -1,0 +1,32 @@
+{
+  "id": "book-drive-b47c90ba5363152e8aad",
+  "title": "Abecednik za slovensko-nemške šole",
+  "authors": [],
+  "year": "1862",
+  "country": {
+    "ru": "Австрия",
+    "en": "Austria"
+  },
+  "languages": [
+    {
+      "ru": "Словенский",
+      "en": "Slovenian"
+    },
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Wien",
+  "publisher": "K. k. Schulbücher-Verlage",
+  "bibliography": "Abecednik za slovensko-nemške šole. Namenbüchlein für slovenisch-deutsche Schulen. – Wien: K. k. Schulbücher-Verlage, 1862. – 103 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-b47c90ba5363152e8aad/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/16x6o_FmnDvZp7zR3p4zl8G154klkw7q3/view",
+  "scanPreview": "additions/book-drive-b47c90ba5363152e8aad/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Abecednik za slovensko-nemške šole",
+    "ru": "Скан издания «Abecednik za slovensko-nemške šole»"
+  }
+}

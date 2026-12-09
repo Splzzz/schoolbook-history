@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-aa1639754c714da8cdf4",
+  "title": "Новейшая полная Российская азбука",
+  "authors": [],
+  "year": "1903",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Тип. т-ва И. Д. Сытина",
+  "bibliography": "Новейшая полная Российская азбука, содержащая в себе: молитвы, духовно-нравственные басни и таблицу умножения. – Изд. 8-е. – Москва: Тип. т-ва И. Д. Сытина, 1903. – 39 с.: ил. – На обл. загл.: Азбука золотая.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-aa1639754c714da8cdf4/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1lPEwmAajOUQNYUu63ptlWyTgmccrEOhC/view",
+  "scanPreview": "additions/book-drive-aa1639754c714da8cdf4/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Новейшая полная Российская азбука",
+    "ru": "Скан издания «Новейшая полная Российская азбука»"
+  }
+}

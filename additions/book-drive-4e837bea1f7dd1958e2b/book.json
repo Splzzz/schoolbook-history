@@ -1,0 +1,25 @@
+{
+  "id": "book-drive-4e837bea1f7dd1958e2b",
+  "title": "Елка. Часть 1",
+  "authors": [
+    "Дараган А. М."
+  ],
+  "year": "1874",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Дараган. А. М. Елка: Подарок на Рождество. Часть 1. Азбука и постепенное чтение / А.М. Дараган. – 9-е изд., испр., с рис. и французско-русским словарем. – Санкт-Петербург: М.О. Вольф, ценз. 1874. – 120 с. (фрагмент)",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-4e837bea1f7dd1958e2b/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1oRmg7z44bncsindyJwb0nN8My6uvFAoN/view",
+  "scanPreview": "additions/book-drive-4e837bea1f7dd1958e2b/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Елка. Часть 1",
+    "ru": "Скан издания «Елка. Часть 1»"
+  }
+}

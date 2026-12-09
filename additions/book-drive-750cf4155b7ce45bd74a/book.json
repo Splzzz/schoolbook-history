@@ -1,0 +1,31 @@
+{
+  "id": "book-drive-750cf4155b7ce45bd74a",
+  "title": "The Elson Readers. Primer",
+  "authors": [
+    "Elson W. H.",
+    "Runkel L. E."
+  ],
+  "year": "1920",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Elson W. H., Runkel L. E. The Elson Readers. Primer / William Elson, Lura Runkel. – New York: Scott, Foresman and Co. – Chicago, 1920. – 384 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-750cf4155b7ce45bd74a/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1Hv7qrfswShVd5VSmyAEk1tQW9lBtu5ql/view",
+  "scanPreview": "additions/book-drive-750cf4155b7ce45bd74a/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The Elson Readers. Primer",
+    "ru": "Скан издания «The Elson Readers. Primer»"
+  }
+}

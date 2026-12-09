@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-c9822a1b758dc1076e9e",
+  "title": "Cyr’s Fifth Reader",
+  "authors": [
+    "Cyr E. M."
+  ],
+  "year": "1899",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "Boston",
+  "publisher": "Ginn & Company",
+  "bibliography": "Cyr E. M. Cyr’s Fifth Reader / Ellen M. Cyr. – Boston: Ginn & Company, 1899. – 432 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-c9822a1b758dc1076e9e/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1Jt66pFuB1pDmVYj9B6B-5wUoQOJE9_MJ/view",
+  "scanPreview": "additions/book-drive-c9822a1b758dc1076e9e/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Cyr’s Fifth Reader",
+    "ru": "Скан издания «Cyr’s Fifth Reader»"
+  }
+}

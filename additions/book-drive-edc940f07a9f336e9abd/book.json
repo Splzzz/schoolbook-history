@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-edc940f07a9f336e9abd",
+  "title": "Мы в колхозе",
+  "authors": [
+    "Венгров Н."
+  ],
+  "year": "1931",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Новосибирск",
+  "publisher": "ОГИЗ, Запсиботделение",
+  "bibliography": "Венгров Н. Мы в колхозе: букварь для шк. Зап. Сибири: осен. семестр. / Н. Венгров, Н. Осмоловский; отв. ред. А. Ф. Поляков. – 11-е изд., заново перераб. – Новосибирск: ОГИЗ, Запсиботделение, 1931. – 64 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-edc940f07a9f336e9abd/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/12y0KH0tIQ-DB0gT5bFQlvjVdEA7FBCPF/view",
+  "scanPreview": "additions/book-drive-edc940f07a9f336e9abd/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Мы в колхозе",
+    "ru": "Скан издания «Мы в колхозе»"
+  }
+}

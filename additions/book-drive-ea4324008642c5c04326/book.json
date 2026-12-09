@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-ea4324008642c5c04326",
+  "title": "Das Neue Buchstabir",
+  "authors": [],
+  "year": "1848",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Sunnytaun",
+  "publisher": "Gedruckt von E. Benner für S. Diehl",
+  "bibliography": "Das Neue Buchstabir- und Lesebuch: zum Gebrauch deutscher Volksschulen in Pennsylvanien und andern Staaten. – Sunnytaun: Gedruckt von E. Benner für S. Diehl, 1848. – 144 p. Ill.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-ea4324008642c5c04326/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1TuBcLm4nLDJvpLuWTzbO5ZhtEFdmcaNQ/view",
+  "scanPreview": "additions/book-drive-ea4324008642c5c04326/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Das Neue Buchstabir",
+    "ru": "Скан издания «Das Neue Buchstabir»"
+  }
+}

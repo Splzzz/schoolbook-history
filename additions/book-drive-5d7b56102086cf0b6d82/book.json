@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-5d7b56102086cf0b6d82",
+  "title": "Primary school reader",
+  "authors": [
+    "Elson W. H."
+  ],
+  "year": "1913",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "Chicago",
+  "publisher": "Scott, Foresman and Co",
+  "bibliography": "Elson W. H. Primary school reader. Book tow / William H. Elson. – Chicago: Scott, Foresman and Co, 1913. – 384 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-5d7b56102086cf0b6d82/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1KK_Pa6ezBxyEEMsvDzzxaviEaY28jzic/view",
+  "scanPreview": "additions/book-drive-5d7b56102086cf0b6d82/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Primary school reader",
+    "ru": "Скан издания «Primary school reader»"
+  }
+}

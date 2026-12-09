@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-5f7be6509e994004f83e",
+  "title": "Практические уроки русского правописания",
+  "authors": [
+    "Эльрих А."
+  ],
+  "year": "1871",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Издание Русской книжной торговли",
+  "bibliography": "Эльрих А. Практические уроки русского правописания / А. Эльрих. – Санкт-Петербург: Издание Русской книжной торговли, 1871. – 171 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-5f7be6509e994004f83e/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1ci4e4NL0euozupcWn1O15EV9al2GQzWh/view",
+  "scanPreview": "additions/book-drive-5f7be6509e994004f83e/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Практические уроки русского правописания",
+    "ru": "Скан издания «Практические уроки русского правописания»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-2ce7a34e86b4638461e3",
+  "title": "Slovenska začetnica (fragment)",
+  "authors": [
+    "Möderndorfer V."
+  ],
+  "year": "1945",
+  "country": {
+    "ru": "Словения",
+    "en": "Slovenia"
+  },
+  "languages": [
+    {
+      "ru": "Словенский",
+      "en": "Slovenian"
+    }
+  ],
+  "place": "V Ljubljani",
+  "publisher": "Ministrstvo za prosveto, komisija za izdajo učnih knjig",
+  "bibliography": "Möderndorfer V. Slovenska začetnica. Ilustracije Maksim Sedej, Slavko Pengov, Marij Pregelj, Evgen Sajovic / Vinko Möderndorfer. – V Ljubljani: Ministrstvo za prosveto, komisija za izdajo učnih knjig, 1945. – 60 s. (fragment)",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-2ce7a34e86b4638461e3/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1eKtTpyfPCN4rArY3UFy9i-UTEBhGBJ0t/view",
+  "scanPreview": "additions/book-drive-2ce7a34e86b4638461e3/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Slovenska začetnica (fragment)",
+    "ru": "Скан издания «Slovenska začetnica (fragment)»"
+  }
+}

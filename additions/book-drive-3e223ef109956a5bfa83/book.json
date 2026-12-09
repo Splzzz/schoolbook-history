@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-3e223ef109956a5bfa83",
+  "title": "Родной мир: книга для чтения",
+  "authors": [
+    "Давис И. И."
+  ],
+  "year": "1911",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Рига",
+  "publisher": "К. Г. Зихман",
+  "bibliography": "Давис И. И. Родной мир: книга для обучения рус. яз. в инородч. училищах. Ч. 1-3 / сост. И. И. Давис. – Рига: К. Г. Зихман, 1911. Ч. 2. Вторая после азбуки книга для чтения с материалом для устных и письменных упражнений. – 92 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-3e223ef109956a5bfa83/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1yrq5v8-3bZDedvfCLvOXD31Sp4LBUfyG/view",
+  "scanPreview": "additions/book-drive-3e223ef109956a5bfa83/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Родной мир: книга для чтения",
+    "ru": "Скан издания «Родной мир: книга для чтения»"
+  }
+}

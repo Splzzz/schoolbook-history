@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-3a2e2fec8dfb159fd335",
+  "title": "Bebe saura bientot lire",
+  "authors": [
+    "Doudet M."
+  ],
+  "year": "1874",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "Paris",
+  "publisher": "Teodor Lefevre et Co",
+  "bibliography": "Doudet M. Bebe saura bientot lire. Nouvel Alfabet illustre / Mme Doudet. – Paris: Teodor Lefevre et Co, 1874. – 41 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-3a2e2fec8dfb159fd335/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1jU7yn7zmtHsyOlccpAzeHDizGtq6WmgS/view",
+  "scanPreview": "additions/book-drive-3a2e2fec8dfb159fd335/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Bebe saura bientot lire",
+    "ru": "Скан издания «Bebe saura bientot lire»"
+  }
+}

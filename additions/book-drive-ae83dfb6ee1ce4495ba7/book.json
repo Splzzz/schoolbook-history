@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-ae83dfb6ee1ce4495ba7",
+  "title": "Сам себя учу",
+  "authors": [
+    "Покровский М."
+  ],
+  "year": "1911",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Томск",
+  "publisher": "Т-во «Печатня С. П. Яковлева»",
+  "bibliography": "Покровский М. Сам себя учу / сост. М. Покровский. – Изд. 2-е. – Томск: Т-во «Печатня С. П. Яковлева», 1911. – 128 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-ae83dfb6ee1ce4495ba7/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1OKwoWhwLXJs8kj6lfMFhdT9gVbWhfRRp/view",
+  "scanPreview": "additions/book-drive-ae83dfb6ee1ce4495ba7/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Сам себя учу",
+    "ru": "Скан издания «Сам себя учу»"
+  }
+}

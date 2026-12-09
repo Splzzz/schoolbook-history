@@ -1,0 +1,31 @@
+{
+  "id": "book-drive-4181efebd745eb2479af",
+  "title": "Будем учиться. Букварь",
+  "authors": [
+    "Голант Е. Я.",
+    "Виссель Е. Ю."
+  ],
+  "year": "1927",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Долой неграмотность",
+  "bibliography": "Голант Е.Я., Виссель Е.Ю. Будем учиться: Городской букварь для взрослых / Е. Голант, Е. Виссель; Всерос. чрезвыч. комиссия по ликвидации неграмотности при Главполитпросвете. – Москва: Долой неграмотность, 1927. – 80 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-4181efebd745eb2479af/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1mX8avcO3GU3Tq4q0pU-6mStaEaQwZDy9/view",
+  "scanPreview": "additions/book-drive-4181efebd745eb2479af/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Будем учиться. Букварь",
+    "ru": "Скан издания «Будем учиться. Букварь»"
+  }
+}

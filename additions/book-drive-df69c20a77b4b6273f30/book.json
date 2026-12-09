@@ -1,0 +1,34 @@
+{
+  "id": "book-drive-df69c20a77b4b6273f30",
+  "title": "Abezédnik",
+  "authors": [
+    "Ravnikar M."
+  ],
+  "year": "1823",
+  "country": {
+    "ru": "Словения",
+    "en": "Slovenia"
+  },
+  "languages": [
+    {
+      "ru": "Словенский",
+      "en": "Slovenian"
+    },
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "V’ Ljublany Laibach",
+  "publisher": "na prodaj per Jurju Lihtu",
+  "bibliography": "Ravnikar M. Abezédnik sa şhole na kmétih po zesarskih kraljévih deshélah / Matevž Ravnikar. – V’ Ljublany Laibach: na prodaj per Jurju Lihtu, 1823. – 95 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-df69c20a77b4b6273f30/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1sToDxiqRFspJTHFOvClbbZfQiEG6jZz2/view",
+  "scanPreview": "additions/book-drive-df69c20a77b4b6273f30/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Abezédnik",
+    "ru": "Скан издания «Abezédnik»"
+  }
+}

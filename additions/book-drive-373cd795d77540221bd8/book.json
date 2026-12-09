@@ -1,0 +1,32 @@
+{
+  "id": "book-drive-373cd795d77540221bd8",
+  "title": "Fourth year language reader",
+  "authors": [
+    "Baker F. T.",
+    "Carpenter G. R.",
+    "Robbins I. E."
+  ],
+  "year": "1907",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "New York",
+  "publisher": "The Macmillan Company",
+  "bibliography": "Baker F. T., Carpenter G. R., Robbins I. E. Fourth year language reader / Franklin T. Baker, George R. Carpenter, Ida E. Robbins. – New York: The Macmillan Company, 1907. – 345 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-373cd795d77540221bd8/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/15bK5cFe3_FHLQjzqoDh4jxg_5HvKi3h7/view",
+  "scanPreview": "additions/book-drive-373cd795d77540221bd8/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Fourth year language reader",
+    "ru": "Скан издания «Fourth year language reader»"
+  }
+}

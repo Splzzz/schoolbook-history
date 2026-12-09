@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-d9f4cf1564190fb6b5d8",
+  "title": "Букварь для взрослых",
+  "authors": [
+    "Капралов Н. М."
+  ],
+  "year": "1919",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Капралов Н. М. Букварь для взрослых / Н. М. Капралов. – Н. Новгород, 1919. – 23 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-d9f4cf1564190fb6b5d8/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1-RLL9KfkiPLhUzYBQdnXAzGSKPu1d7pr/view",
+  "scanPreview": "additions/book-drive-d9f4cf1564190fb6b5d8/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь для взрослых",
+    "ru": "Скан издания «Букварь для взрослых»"
+  }
+}

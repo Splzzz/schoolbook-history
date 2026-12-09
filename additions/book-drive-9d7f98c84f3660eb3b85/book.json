@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-9d7f98c84f3660eb3b85",
+  "title": "Русская грамматика",
+  "authors": [
+    "Антонов А. А."
+  ],
+  "year": "1870",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "тип. Я.В. Писарева и К°",
+  "bibliography": "Антонов А. А. Русская грамматика. Мл. 3-х лет. гимназ. курс / Сост. А. Антонов. – 7-е изд., испр. – Санкт-Петербург: тип. Я.В. Писарева и К°, 1870. – 185 с.; 21.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-9d7f98c84f3660eb3b85/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/16X8Ak9RuutT9ZaB9YSF1sGxt91cVThm9/view",
+  "scanPreview": "additions/book-drive-9d7f98c84f3660eb3b85/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Русская грамматика",
+    "ru": "Скан издания «Русская грамматика»"
+  }
+}

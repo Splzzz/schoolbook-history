@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-3fd805eb83a13004785a",
+  "title": "Курс элементарной грамматики",
+  "authors": [
+    "Вертоградский И. А."
+  ],
+  "year": "1898",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "К.И. Тихомиров",
+  "bibliography": "Вертоградский И. А. Практический курс элементарной грамматики для начальных школ, городских училищ, приготов. и первого класса сред. учеб. завед.: С прил. задач для упражнений и диктантов / И. А. Вертоградский. – Москва: К.И. Тихомиров, 1898. – 172 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-3fd805eb83a13004785a/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1SPkiRD0TWWszguxWaogaw1wn5y1GVLeh/view",
+  "scanPreview": "additions/book-drive-3fd805eb83a13004785a/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Курс элементарной грамматики",
+    "ru": "Скан издания «Курс элементарной грамматики»"
+  }
+}

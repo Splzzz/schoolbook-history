@@ -1,0 +1,34 @@
+{
+  "id": "book-drive-c1972f4df691df2ef031",
+  "title": "Deutsch-krainisches Nahmnebüchlein für Landschulen in den kaiserl",
+  "authors": [
+    "Machner J."
+  ],
+  "year": "1829",
+  "country": {
+    "ru": "Словения",
+    "en": "Slovenia"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    },
+    {
+      "ru": "Словенский",
+      "en": "Slovenian"
+    }
+  ],
+  "place": "Laibach",
+  "publisher": "im Verlage der k.k. Volksschulbücher-Verschleissung des Laibacher-Gubernial-Gebietes im Lyceal-Gebäude",
+  "bibliography": "Machner J. Deutsch-krainisches Nahmnebüchlein für Landschulen in den kaiserl. königl. Staaten / Joseph Machner; prevajalec Franc Serafin Metelko. – Laibach: im Verlage der k.k. Volksschulbücher-Verschleissung des Laibacher-Gubernial-Gebietes im Lyceal-Gebäude, 1829. – 79 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-c1972f4df691df2ef031/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1ZW7j1YkHuoYZR6mVtImUqnF8AIXr2uQO/view",
+  "scanPreview": "additions/book-drive-c1972f4df691df2ef031/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Deutsch-krainisches Nahmnebüchlein für Landschulen in den kaiserl",
+    "ru": "Скан издания «Deutsch-krainisches Nahmnebüchlein für Landschulen in den kaiserl»"
+  }
+}

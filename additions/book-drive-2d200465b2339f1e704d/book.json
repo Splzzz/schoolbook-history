@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-2d200465b2339f1e704d",
+  "title": "Lesebuch für Kinderzum Lesenlernen",
+  "authors": [
+    "Schrader M. G."
+  ],
+  "year": "1823",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Leipzig",
+  "publisher": "bei Fr. Christ. Wilh. Vogel",
+  "bibliography": "Schrader M. G. Lesebuch für Kinderzum Lesenlernen / M. Gottfried Leopold Schrader, prediger in Gleina bei Freuburg. – Leipzig: bei Fr. Christ. Wilh. Vogel, 1823. – 148 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-2d200465b2339f1e704d/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1r3yHbs8a9Qm-ptndV0tj4Cd_OjKAQy3m/preview",
+  "scanPreview": "additions/book-drive-2d200465b2339f1e704d/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Lesebuch für Kinderzum Lesenlernen",
+    "ru": "Скан издания «Lesebuch für Kinderzum Lesenlernen»"
+  }
+}

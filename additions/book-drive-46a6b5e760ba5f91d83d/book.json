@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-46a6b5e760ba5f91d83d",
+  "title": "Красное солнышко. Первая книга для чтения",
+  "authors": [
+    "Горбунов-Посадов И. И."
+  ],
+  "year": "1907",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "типо-лит. Т-ва И. Кушнерев и К°",
+  "bibliography": "Горбунов-Посадов И. И. Красное солнышко. Первая книга для чтения со многими рисунками / Сост. И. Горбунов-Посадов и Я. Егоров. Акв. рис. Е. Бем. – Изд. 1907 г. – Москва: типо-лит. Т-ва И. Кушнерев и К°, 1907. – 78 с. : ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-46a6b5e760ba5f91d83d/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1sY3jZxUeKxBe9qJgjtomPUxU4nfXSjZE/view",
+  "scanPreview": "additions/book-drive-46a6b5e760ba5f91d83d/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Красное солнышко. Первая книга для чтения",
+    "ru": "Скан издания «Красное солнышко. Первая книга для чтения»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-aec41c2255c315241c34",
+  "title": "Азбука с картинками",
+  "authors": [
+    "Григорьев А."
+  ],
+  "year": "1876",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Баку",
+  "publisher": "Типография Арм. Человеколюбивого общества",
+  "bibliography": "Григорьев А. Азбука с картинками и прописью / А. Григорьев. – Баку: Типография Арм. Человеколюбивого общества, 1876. – 5 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-aec41c2255c315241c34/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1Fh6MHwbuD1WKJWDBw5x49mb3Jr2NofzL/view",
+  "scanPreview": "additions/book-drive-aec41c2255c315241c34/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Азбука с картинками",
+    "ru": "Скан издания «Азбука с картинками»"
+  }
+}

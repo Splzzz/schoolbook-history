@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-c28781b56823047c4bf4",
+  "title": "Российские прописи",
+  "authors": [],
+  "year": "1787",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Вольная типография А. Решетникова",
+  "bibliography": "Российские прописи, служащие для научения детей правильному и основательному чистописанию / Изданные и гравированные А. Решетниковым. – Москва: Вольная типография А. Решетникова, 1787. – 22 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-c28781b56823047c4bf4/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/14zYbZIxVd218JoR5ys2Xc_BAHA2Eot6R/view",
+  "scanPreview": "additions/book-drive-c28781b56823047c4bf4/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Российские прописи",
+    "ru": "Скан издания «Российские прописи»"
+  }
+}

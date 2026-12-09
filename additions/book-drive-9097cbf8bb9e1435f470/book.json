@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-9097cbf8bb9e1435f470",
+  "title": "Vier seltene Schriften des sechzehnten Jahrhunderts (1533-1534)",
+  "authors": [],
+  "year": "1882",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Berlin",
+  "publisher": "Wiegandt und Grieben",
+  "bibliography": "Vier seltene Schriften des sechzehnten Jahrhunderts… Mit Einer Bisher Ungedruckten Abhandlung Über Valentinus Ickelsamer Von Dr. F.L. Karl Weigand, Hrsg. / Ed. von Heinrich Fechner. – Berlin: Wiegandt und Grieben, 1882. – 254 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-9097cbf8bb9e1435f470/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1nDLOjhW2LF70blcz7VZ5EEWRzsVM3x1w/view",
+  "scanPreview": "additions/book-drive-9097cbf8bb9e1435f470/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Vier seltene Schriften des sechzehnten Jahrhunderts (1533-1534)",
+    "ru": "Скан издания «Vier seltene Schriften des sechzehnten Jahrhunderts (1533-1534)»"
+  }
+}

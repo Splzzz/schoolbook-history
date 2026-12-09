@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-112f8a17266306759faf",
+  "title": "Катехизические собеседования с детьми",
+  "authors": [
+    "Архиепископ Анатолий"
+  ],
+  "year": "1864",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "тип. духовного журнала «Странник»",
+  "bibliography": "Анатолий арх. Катехизические собеседования с детьми /Архиепископа Анатолия. – Санкт-Петербург: тип. духовного журнала «Странник», 1864. – 22с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-112f8a17266306759faf/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1iujuUVviHuBP1sAMBmC44O-4h4bS7-Xr/view",
+  "scanPreview": "additions/book-drive-112f8a17266306759faf/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Катехизические собеседования с детьми",
+    "ru": "Скан издания «Катехизические собеседования с детьми»"
+  }
+}

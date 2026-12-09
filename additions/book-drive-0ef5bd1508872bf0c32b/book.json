@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-0ef5bd1508872bf0c32b",
+  "title": "По предметам и по картинкам",
+  "authors": [
+    "Тарнавский А. И."
+  ],
+  "year": "1902",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "П.В. Луковников",
+  "bibliography": "Тарнавский А. И. По предметам и по картинкам: Первые уроки наглядного обучения инородцев русскому языку / Сост. Александр Тарнавский, дир. нар. уч-щ Оренбург. губ. – Санкт-Петербург: П.В. Луковников, 1902. – [4], 120 с. : ил.; 22.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-0ef5bd1508872bf0c32b/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1HJCkuMuV6wAgnh7-RiNOuB06SnKjqjiO/preview",
+  "scanPreview": "additions/book-drive-0ef5bd1508872bf0c32b/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of По предметам и по картинкам",
+    "ru": "Скан издания «По предметам и по картинкам»"
+  }
+}

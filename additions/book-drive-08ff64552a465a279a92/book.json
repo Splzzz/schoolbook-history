@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-08ff64552a465a279a92",
+  "title": "Κατήχησις, си есть греческое слово, а по русски именуется крестыанское учение",
+  "authors": [],
+  "year": "1628",
+  "country": {
+    "ru": "Швеция",
+    "en": "Sweden"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Стокгольм",
+  "publisher": "Печ. Петтер фан Селав",
+  "bibliography": "Κατήχησις, си есть греческое слово, а по русски именуется крестыанское учение. – Стокгольм: Печ. Петтер фан Селав, 1628. – [72] л.",
+  "keywords": [],
+  "pdf": "",
+  "cloudUrl": "https://drive.google.com/file/d/1nlWRYMJgzk_xsBQ3-BX1zwK9yuKTdy3l/preview",
+  "cover": "additions/book-drive-08ff64552a465a279a92/copy.jpg",
+  "scanPreview": "additions/book-drive-08ff64552a465a279a92/copy.jpg",
+  "coverAlt": {
+    "ru": "Изображение издания «Κατήχησις, си есть греческое слово, а по русски именуется крестыанское учение»",
+    "en": "Image from Κατήχησις, си есть греческое слово, а по русски именуется крестыанское учение"
+  }
+}

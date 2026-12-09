@@ -1,0 +1,31 @@
+{
+  "id": "book-drive-288195749ff0d105f020",
+  "title": "Св. пророк Наум, наставь на ум! Азбука. Выпуск 1",
+  "authors": [
+    "Елизавета Меркурьевна Бём"
+  ],
+  "year": "1913",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Париж",
+  "publisher": "И. С. Лапин",
+  "bibliography": "Бем Е. М. Св. пророк Наум, наставь на ум!: Азбука / Рис. Елиз. Бем; Виньетки Н. Иванова. Вып. 1. – Париж: И. С. Лапин, [1913]. – 8 л.: цв. ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-288195749ff0d105f020/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1Ypu1wTYQB4iFKTPTDUsRVG88DoQkR8Bz/view",
+  "scanPreview": "additions/book-drive-288195749ff0d105f020/copy.jpg",
+  "coverAlt": {
+    "ru": "Обложка первого выпуска «Азбуки» Елизаветы Бём",
+    "en": "Cover of the first issue of Elizaveta Böhm’s alphabet book"
+  },
+  "shortTitle": "Азбука Елизаветы Бём. Выпуск 1"
+}

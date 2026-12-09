@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-915bad111f97a0f2996a",
+  "title": "Fibel (fragment)",
+  "authors": [
+    "Fechner H."
+  ],
+  "year": "1907",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Berlin",
+  "publisher": "Wiegandt & Grieben",
+  "bibliography": "Fechner H. Fibel nach der reinen Schreiblesemethode. Auf phonetischer grundlage bearbeitet / Heinrich Fechner. – Berlin: Wiegandt & Grieben, 1907 (fragment).",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-915bad111f97a0f2996a/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1PtLT_hQxDUkXwcK0zRrD3ExGfSDXuV5z/view",
+  "scanPreview": "additions/book-drive-915bad111f97a0f2996a/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Fibel (fragment)",
+    "ru": "Скан издания «Fibel (fragment)»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-36cdf703b7cdb1c85f17",
+  "title": "Elemental-oder Lesebüchlein des Paul Helicz. Faksimiledruck",
+  "authors": [
+    "Paul Helicz"
+  ],
+  "year": "1929",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Breslau",
+  "publisher": "Verein Jüdisches Museum Breslau",
+  "bibliography": "Helicz P. Elemental-oder Lesebüchlein des Paul Helicz. Gedruckt in Hundsfeld 1534. Faksimiledruck nach dem Examplar der Stadtbibliothek in Breslau / Paul Helicz. – Breslau: Verein Jüdsches Museum Breslau, 1929. – 18 s.",
+  "keywords": [],
+  "pdf": "",
+  "cloudUrl": "https://drive.google.com/file/d/13TW6JQF761sokrfxBIVrIx_FJVmafLi0/view",
+  "cover": "additions/book-drive-36cdf703b7cdb1c85f17/copy.jpg",
+  "scanPreview": "additions/book-drive-36cdf703b7cdb1c85f17/copy.jpg",
+  "coverAlt": {
+    "ru": "Изображение издания «Elemental-oder Lesebüchlein des Paul Helicz. Faksimiledruck»",
+    "en": "Image from Elemental-oder Lesebüchlein des Paul Helicz. Faksimiledruck"
+  }
+}

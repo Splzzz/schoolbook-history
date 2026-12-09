@@ -1,0 +1,25 @@
+{
+  "id": "book-drive-75c56d4aa1c0768203b7",
+  "title": "Букварь (факсимиле)",
+  "authors": [
+    "Карион Истомин"
+  ],
+  "year": "1694",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Карион Истомин Букварь славеноросийских писмен уставных и скорописных, греческих же латинских и полских, со образованми вещей, и со нравоучительными стихами. – М., 1694. – 44 л.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-75c56d4aa1c0768203b7/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1UjklqYyf1hj9mSD2fCFEOT8gtkAw6eBK/view",
+  "scanPreview": "additions/book-drive-75c56d4aa1c0768203b7/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь (факсимиле)",
+    "ru": "Скан издания «Букварь (факсимиле)»"
+  }
+}

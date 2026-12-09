@@ -1,0 +1,31 @@
+{
+  "id": "book-drive-44f8a18b9b831ff1f2d3",
+  "title": "За работой",
+  "authors": [
+    "Фридлянд Ф.",
+    "Шалыт Е."
+  ],
+  "year": "1924",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Работник просвещения",
+  "bibliography": "Фридлянд Ф., Шалыт Е. За работой: Первая книга для чтения после букваря / Ф. Фридлянд, Е. Шалыт. – Москва: Работник просвещения, 1924. – 144 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-44f8a18b9b831ff1f2d3/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1BQw34YIqlYDzWN18J8mrDq4uJWjdioLu/view",
+  "scanPreview": "additions/book-drive-44f8a18b9b831ff1f2d3/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of За работой",
+    "ru": "Скан издания «За работой»"
+  }
+}

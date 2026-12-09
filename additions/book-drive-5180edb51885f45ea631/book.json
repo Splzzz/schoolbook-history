@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-5180edb51885f45ea631",
+  "title": "Златоцвет. Часть 1. кн. 2",
+  "authors": [
+    "Зачиняев А. И."
+  ],
+  "year": "1910",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Новая школа",
+  "bibliography": "Зачиняев А. И. Златоцвет: книга для чтения и для списывания / сост. А. И. Зачиняев; [ил. И. Билибина]. – Санкт-Петербург: Новая школа, 1910. – Ч. 1. Кн. 2. – 118, II с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-5180edb51885f45ea631/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1FncNXvpvDrV3iKWUSylT9OocfNoL-RVm/preview",
+  "scanPreview": "additions/book-drive-5180edb51885f45ea631/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Златоцвет. Часть 1. кн. 2",
+    "ru": "Скан издания «Златоцвет. Часть 1. кн. 2»"
+  }
+}

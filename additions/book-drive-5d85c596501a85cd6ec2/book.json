@@ -1,0 +1,31 @@
+{
+  "id": "book-drive-5d85c596501a85cd6ec2",
+  "title": "Lesebuch für Wolkschulen",
+  "authors": [
+    "Bummüler J.",
+    "Schuster J."
+  ],
+  "year": "1878",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Freiburg im Breisgau",
+  "publisher": "Zerbersche Verlag & Handlung",
+  "bibliography": "Bummüler J., Schuster J. Lesebuch für Wolkschulen / Johannes. Bummüler und Ignaz Schuster. – Freiburg im Breisgau: Zerbersche Verlag & Handlung, 1878 (fragment).",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-5d85c596501a85cd6ec2/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1NmD_wySqpo_JBRCuQIV-aF6dtYfPj67a/view",
+  "scanPreview": "additions/book-drive-5d85c596501a85cd6ec2/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Lesebuch für Wolkschulen",
+    "ru": "Скан издания «Lesebuch für Wolkschulen»"
+  }
+}

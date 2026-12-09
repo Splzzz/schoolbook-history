@@ -1,0 +1,34 @@
+{
+  "id": "book-drive-9aaac0772a1e812917b9",
+  "title": "Новичок",
+  "authors": [
+    "Железняк Н."
+  ],
+  "year": "1885",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    },
+    {
+      "ru": "Церковнославянский",
+      "en": "Church Slavonic"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "П. В. Луковников",
+  "bibliography": "Железняк Н. Новичок. Русский букварь для одновременного обучения чтению и письму по звуковому способу, с объяснением для преподавателя, с образцами для письма и рисования по клеткам, с отделом для упражнения в церковно-славянском чтении / сост. нар.учитель Н. Железняк. – Санкт-Петербург: П. В. Луковников, 1885. – 48 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-9aaac0772a1e812917b9/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1eTdZnWszqY41wjMhTYGcayYCDXGYixoc/view",
+  "scanPreview": "additions/book-drive-9aaac0772a1e812917b9/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Новичок",
+    "ru": "Скан издания «Новичок»"
+  }
+}

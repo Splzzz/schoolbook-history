@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-7933042c29f853b36636",
+  "title": "Моя любимая азбука",
+  "authors": [
+    "Скворцов Н. А."
+  ],
+  "year": "1914",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Тип. т-ва И. Д. Сытина",
+  "bibliography": "Скворцов Н. А. Моя любимая азбука / сост. Н. А. Скворцов. – Москва: Тип. т-ва И. Д. Сытина, 1914. – 88 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-7933042c29f853b36636/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1x46QKZE13dMki48M-hyzE57owO9BYr6q/view",
+  "scanPreview": "additions/book-drive-7933042c29f853b36636/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Моя любимая азбука",
+    "ru": "Скан издания «Моя любимая азбука»"
+  }
+}

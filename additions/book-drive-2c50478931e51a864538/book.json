@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-2c50478931e51a864538",
+  "title": "Азбука",
+  "authors": [
+    "Коробец И."
+  ],
+  "year": "1910",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Типо-литогр. т-ва И. Н. Кушнерев и К°",
+  "bibliography": "Коробец И. Азбука для школ и самоучек [Текст] / сост. И. Коробец. – [2-е изд. иллюстрир., заново перераб.] – Москва: Типо-литогр. т-ва И. Н. Кушнерев и К°, 1910. – 60 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-2c50478931e51a864538/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1CjHd7Mx5LPpjs_n-Wi87PhS_CMtu8sIr/view",
+  "scanPreview": "additions/book-drive-2c50478931e51a864538/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Азбука",
+    "ru": "Скан издания «Азбука»"
+  }
+}

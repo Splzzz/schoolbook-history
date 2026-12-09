@@ -1,0 +1,31 @@
+{
+  "id": "book-drive-9b2728afd61cebcdf101",
+  "title": "Будем учиться. Городской букварь для взрослых",
+  "authors": [
+    "Голант Е. Я.",
+    "Виссель Е. Ю."
+  ],
+  "year": "1929",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва; Ленинград",
+  "publisher": "Гос. изд-во",
+  "bibliography": "Голант Е.Я., Виссель Е.Ю. Будем учиться: Городской букварь для взрослых / Е. Голант, Е. Виссель. – 8-е изд., испр. и доп. – Москва; Ленинград: Гос. изд-во, 1929 (Москва: 1-я Образцовая тип.). – 96 с., [2] с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-9b2728afd61cebcdf101/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1G91pF2HXnDyibT_EV5gwLGzF6qJ2Vt4G/view",
+  "scanPreview": "additions/book-drive-9b2728afd61cebcdf101/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Будем учиться. Городской букварь для взрослых",
+    "ru": "Скан издания «Будем учиться. Городской букварь для взрослых»"
+  }
+}

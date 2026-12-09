@@ -1,0 +1,23 @@
+{
+  "id": "book-drive-8172b07889271b49e061",
+  "title": "Российский букварь",
+  "authors": [],
+  "year": "1804",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [],
+  "place": "Москва",
+  "publisher": "Синод. тип.",
+  "bibliography": "Российский букварь для обучения юношества церковному и гражданскому чтению. С полным каждого в особенности показанием. – Москва: Синод. тип., 1804. – 68 с., 1 л. фронт, 10 л. ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-8172b07889271b49e061/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1dpZvYp4AuIJSvu8TBiV0MxxjnBtlqZxf/view",
+  "scanPreview": "additions/book-drive-8172b07889271b49e061/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Российский букварь",
+    "ru": "Скан издания «Российский букварь»"
+  }
+}

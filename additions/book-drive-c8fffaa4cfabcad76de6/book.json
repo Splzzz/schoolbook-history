@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-c8fffaa4cfabcad76de6",
+  "title": "Учебник истории",
+  "authors": [
+    "С. Н. Васильковский"
+  ],
+  "year": "1875",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Издание бр. Салаевы",
+  "bibliography": "Васильковский. С Н. Учебник истории для военных гимназий: Курс 3 кл. / С. Н. Васильковский. – Москва: Издание бр. Салаевы, 1875. – 76 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-c8fffaa4cfabcad76de6/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1z_RWFWr90ZuoLBDUjdESD11nznXPBUll/preview",
+  "scanPreview": "additions/book-drive-c8fffaa4cfabcad76de6/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Учебник истории",
+    "ru": "Скан издания «Учебник истории»"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-a0c77197b875eec9b565",
+  "title": "The Confederate primer",
+  "authors": [],
+  "year": "1864",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "Richmond",
+  "publisher": "George L. Bidgood, Bookseller and Publisher",
+  "bibliography": "The Confederate primer. – Richmond: George L. Bidgood, Bookseller and Publisher, 1864. – 32 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-a0c77197b875eec9b565/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1KW1j_6zkNuhHkvmFK8-XLJk5gRxPM6_u/view",
+  "scanPreview": "additions/book-drive-a0c77197b875eec9b565/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The Confederate primer",
+    "ru": "Скан издания «The Confederate primer»"
+  }
+}

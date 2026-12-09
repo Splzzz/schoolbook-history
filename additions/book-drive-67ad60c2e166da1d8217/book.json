@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-67ad60c2e166da1d8217",
+  "title": "Lehr- und Gebethbüchlein für die lieben Kinder",
+  "authors": [
+    "Jais Ä."
+  ],
+  "year": "1830",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Augsburg",
+  "publisher": "herausgegeben von Simon Bucfelner, in der WolffscenVerlagsbuchhandlung",
+  "bibliography": "Jais Ä. Lehr- und Gebethbüchlein für die lieben Kinder / Ägidius Jais. – Augsburg: herausgegeben von Simon Bucfelner, in der WolffscenVerlagsbuchhandlung, 1830. – XIII, 134 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-67ad60c2e166da1d8217/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1r8avE45vfq0dOl4kOO5lKGb5ytJpxpU2/view",
+  "scanPreview": "additions/book-drive-67ad60c2e166da1d8217/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Lehr- und Gebethbüchlein für die lieben Kinder",
+    "ru": "Скан издания «Lehr- und Gebethbüchlein für die lieben Kinder»"
+  }
+}

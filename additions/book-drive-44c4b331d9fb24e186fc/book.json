@@ -1,0 +1,32 @@
+{
+  "id": "book-drive-44c4b331d9fb24e186fc",
+  "title": "Подросток. 2-е изд.",
+  "authors": [
+    "М. Г. Орлова",
+    "А. Д. Нарбеков"
+  ],
+  "year": "1930",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Ростов-на-Дону",
+  "publisher": "Северный Кавказ",
+  "bibliography": "Орлова М. Г., Нарбеков А. Д. Подросток: букварь для подростков. 2-е изд., перераб. Ростов-на-Дону: Северный Кавказ, 1930. 72 с.: ил., портр.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-44c4b331d9fb24e186fc/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/13yWC0FrHMUDtkmix7nYB4_lDImTaAe82/view",
+  "scanPreview": "additions/book-drive-44c4b331d9fb24e186fc/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Орлова Подросток 2-е изд.",
+    "ru": "Скан издания «Орлова Подросток 2-е изд.»"
+  },
+  "shortTitle": "Подросток. 2-е изд."
+}

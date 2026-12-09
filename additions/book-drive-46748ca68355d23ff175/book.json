@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-46748ca68355d23ff175",
+  "title": "Зеленый шум",
+  "authors": [
+    "Е. Е. Соловьева"
+  ],
+  "year": "1923",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва; Петроград",
+  "publisher": "Государственное издательство",
+  "bibliography": "Зеленый шум: хрестоматия для трудовой школы: Первый год / Сост. Е. Е. Соловьева [и др.]. – Москва; Петроград: Государственное издательство, 1923. – 228с. (Учебники и учебные пособия для школ I и II ступени).",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-46748ca68355d23ff175/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1tRoosiUtDSpi6Ph3O4wK7a-3EHOpEXjA/view",
+  "scanPreview": "additions/book-drive-46748ca68355d23ff175/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Зеленый шум",
+    "ru": "Скан издания «Зеленый шум»"
+  }
+}

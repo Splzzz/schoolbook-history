@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-f07be4060be81da95dfd",
+  "title": "Новая русская азбука с картинами (фрагмент)",
+  "authors": [],
+  "year": "1889",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "А. А. Абрамов",
+  "bibliography": "Новая русская азбука с картинами. – Москва: А. А. Абрамов, 1889. – 36 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-f07be4060be81da95dfd/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1Clml4SLm4aPh5iTLo1a9vFk42JhUOhLz/view",
+  "scanPreview": "additions/book-drive-f07be4060be81da95dfd/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Новая русская азбука с картинами (фрагмент)",
+    "ru": "Скан издания «Новая русская азбука с картинами (фрагмент)»"
+  }
+}

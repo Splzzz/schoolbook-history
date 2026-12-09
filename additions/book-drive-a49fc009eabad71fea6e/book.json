@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-a49fc009eabad71fea6e",
+  "title": "Азбука. Елка",
+  "authors": [],
+  "year": "1867",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Литогр. П. Душенкова",
+  "bibliography": "Азбука. Елка. Новый золотой подарок для миленьких друзей. – Москва: Литогр. П. Душенкова, 1867. – 1 с., 3 л. ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-a49fc009eabad71fea6e/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1hEmJLE7svYfzaCIOeys_VmqxD__pv_Jy/view",
+  "scanPreview": "additions/book-drive-a49fc009eabad71fea6e/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Азбука. Елка",
+    "ru": "Скан издания «Азбука. Елка»"
+  }
+}

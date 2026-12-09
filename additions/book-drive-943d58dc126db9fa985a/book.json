@@ -1,0 +1,32 @@
+{
+  "id": "book-drive-943d58dc126db9fa985a",
+  "title": "Букварь для вотских детей",
+  "authors": [],
+  "year": "1898",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    },
+    {
+      "ru": "Удмуртский",
+      "en": "Udmurt"
+    }
+  ],
+  "place": "Казань",
+  "publisher": "Православное миссионерское общество. Типолитография Императорского университета",
+  "bibliography": "Букварь для вотских детей. – Казань: Православное миссионерское общество. Типолитография Императорского университета, 1898. – 63 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-943d58dc126db9fa985a/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/18boem7ymd_Ao1TpGAhGTRWA0fkuXApqO/view",
+  "scanPreview": "additions/book-drive-943d58dc126db9fa985a/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь для вотских детей",
+    "ru": "Скан издания «Букварь для вотских детей»"
+  }
+}

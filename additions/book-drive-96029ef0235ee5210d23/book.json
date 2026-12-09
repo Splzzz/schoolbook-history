@@ -1,0 +1,34 @@
+{
+  "id": "book-drive-96029ef0235ee5210d23",
+  "title": "Народная азбука",
+  "authors": [
+    "Никольский В."
+  ],
+  "year": "1873",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    },
+    {
+      "ru": "Церковнославянский",
+      "en": "Church Slavonic"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "[б. и.]",
+  "bibliography": "Никольский В. Народная азбука. Для школьного и домашнего обучения. Новая звуковая метода с славянскою азбукою такой же методы В. Никольского / В. Никольский. – Изд. 2-е. – Москва: [б. и.], 1873. – 66 с., 1 л. табл.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-96029ef0235ee5210d23/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1YoWOgA8cz8Hqy3P57FuFwQZpTz0enFMM/view",
+  "scanPreview": "additions/book-drive-96029ef0235ee5210d23/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Народная азбука",
+    "ru": "Скан издания «Народная азбука»"
+  }
+}

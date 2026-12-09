@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-fc4917bd6968e0aefa31",
+  "title": "Первый шаг: букварь",
+  "authors": [
+    "Вахтеров В. П."
+  ],
+  "year": "1910",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Изд. Т-ва И.Д. Сытина",
+  "bibliography": "Вахтеров В. П. Первый шаг: букварь для письма и чтения / сост. В. П. Вахтеров. – Москва: Изд. Т-ва И.Д. Сытина, 1910. – 32 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-fc4917bd6968e0aefa31/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/16YvL-QB9K6I9Gr6ejqUSwMAdoXuAXQer/view",
+  "scanPreview": "additions/book-drive-fc4917bd6968e0aefa31/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Первый шаг: букварь",
+    "ru": "Скан издания «Первый шаг: букварь»"
+  }
+}

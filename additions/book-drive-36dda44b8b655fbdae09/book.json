@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-36dda44b8b655fbdae09",
+  "title": "Der deutsche Kinderfreund: ein Lesebuch für höhere Bürgerschulen",
+  "authors": [
+    "Wilmsen F. P."
+  ],
+  "year": "1839",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Berlin",
+  "publisher": "G. Reimer",
+  "bibliography": "Wilmsen F. P. Der deutsche Kinderfreund: ein Lesebuch für höhere Bürgerschulen und die unteren Klassen der Gymnasien / Friedrich Philipp Wilmsen. – Berlin: G. Reimer, 1839. – XIV, 328 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-36dda44b8b655fbdae09/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1iU-CvQBcskyAbCAnPaRInATmayJzpqth/view",
+  "scanPreview": "additions/book-drive-36dda44b8b655fbdae09/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Der deutsche Kinderfreund: ein Lesebuch für höhere Bürgerschulen",
+    "ru": "Скан издания «Der deutsche Kinderfreund: ein Lesebuch für höhere Bürgerschulen»"
+  }
+}

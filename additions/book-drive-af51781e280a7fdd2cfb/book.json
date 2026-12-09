@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-af51781e280a7fdd2cfb",
+  "title": "The Ontario readers: First reader. Part I.",
+  "authors": [],
+  "year": "1884",
+  "country": {
+    "ru": "Канада",
+    "en": "Canada"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "Toronto",
+  "publisher": "Canada Publishing Co",
+  "bibliography": "The Ontario readers: First reader. Part I. Authorized for use in the public schools of Ontario by the Minister of education. – Toronto: Canada Publishing Co, [1884]. – 64 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-af51781e280a7fdd2cfb/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/19q4ylTWk2DkU7qJ48z3yJ1_l2shb7DyB/view",
+  "scanPreview": "additions/book-drive-af51781e280a7fdd2cfb/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The Ontario readers: First reader. Part I.",
+    "ru": "Скан издания «The Ontario readers: First reader. Part I.»"
+  }
+}

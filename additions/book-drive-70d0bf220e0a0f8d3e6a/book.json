@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-70d0bf220e0a0f8d3e6a",
+  "title": "Азбука для неграмотных",
+  "authors": [],
+  "year": "1920",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Ковернин",
+  "publisher": "Ковернин. уезд. отд. просвещения",
+  "bibliography": "Азбука для неграмотных: сост. слушателями Ковернин. уезд. курсов крас. учителей, 1 нояб. – 1 дек. 1920 г.; под ред. А.И. Конборского. – Ковернин: Ковернин. уезд. отд. просвещения, 1920. – 8 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-70d0bf220e0a0f8d3e6a/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1WPwSSAXUERZ76qTMWhzzgUCI0-RNBdBw/view",
+  "scanPreview": "additions/book-drive-70d0bf220e0a0f8d3e6a/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Азбука для неграмотных",
+    "ru": "Скан издания «Азбука для неграмотных»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-7873a6e06d48fc878a1d",
+  "title": "Русская речь",
+  "authors": [
+    "Тростников М. А."
+  ],
+  "year": "1912",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Юрьев",
+  "publisher": "изд. авт., Типо-лит. Эд. Бергмана",
+  "bibliography": "Тростников М.А. Русская речь, чтение и письмо: Учебное руководство для упражнений в русской речи, чтении, письме (чистописании, орфографии). Вып. 1 / М.А. Тростников. – 7-е изд. – Юрьев: изд. авт., Типо-лит. Эд. Бергмана, 1912. – 112с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-7873a6e06d48fc878a1d/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1Po9fH_52uk2SCldEEa0YClPB196xdLwd/view",
+  "scanPreview": "additions/book-drive-7873a6e06d48fc878a1d/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Русская речь",
+    "ru": "Скан издания «Русская речь»"
+  }
+}

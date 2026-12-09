@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-edd03bbf6d6c7fee3bc8",
+  "title": "Азбука – маленький грамотей",
+  "authors": [],
+  "year": "1867",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Унив. тип.",
+  "bibliography": "Азбука – маленький грамотей : С руководством для наставников и родителей : Обучение чтению и письму. – Москва: Унив. тип., 1867. – 34 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-edd03bbf6d6c7fee3bc8/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/10BlccM1KI6iF3371Iwb6TVCi5rwvTcm5/view",
+  "scanPreview": "additions/book-drive-edd03bbf6d6c7fee3bc8/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Азбука – маленький грамотей",
+    "ru": "Скан издания «Азбука – маленький грамотей»"
+  }
+}

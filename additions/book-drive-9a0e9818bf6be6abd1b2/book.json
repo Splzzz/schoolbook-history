@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-9a0e9818bf6be6abd1b2",
+  "title": "Pervo Berilo in Slovnica",
+  "authors": [],
+  "year": "1868",
+  "country": {
+    "ru": "Австрия",
+    "en": "Austria"
+  },
+  "languages": [
+    {
+      "ru": "Словенский",
+      "en": "Slovenian"
+    }
+  ],
+  "place": "Na Dunaju",
+  "publisher": "V ces. kralj. Založbi šolskih bukev",
+  "bibliography": "Pervo Berilo in Slovnica za drugi razred slovenskih šol (s pesemsko prilogo). – Na Dunaju: V ces. kralj. Založbi šolskih bukev, 1868. – 182 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-9a0e9818bf6be6abd1b2/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/184qriVeQkg7TrBN-omS087T_YB2ED9vz/view",
+  "scanPreview": "additions/book-drive-9a0e9818bf6be6abd1b2/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Pervo Berilo in Slovnica",
+    "ru": "Скан издания «Pervo Berilo in Slovnica»"
+  }
+}

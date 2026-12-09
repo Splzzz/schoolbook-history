@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-da8abb43d8729e52aaa9",
+  "title": "Das erste Bilderbuch",
+  "authors": [],
+  "year": "1875",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Berlin",
+  "publisher": "August Riefe",
+  "bibliography": "Das erste Bilderbuch für Anschauung und verlehrung. Als erste Führung für das Zarte Kindesalter. – Berlin: August Riefe, 1875. – 14 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-da8abb43d8729e52aaa9/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1u4DZzvyjsjz1jC_n_E5l6Ae2k4Hg4Q8X/view",
+  "scanPreview": "additions/book-drive-da8abb43d8729e52aaa9/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Das erste Bilderbuch",
+    "ru": "Скан издания «Das erste Bilderbuch»"
+  }
+}

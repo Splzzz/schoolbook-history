@@ -1,0 +1,34 @@
+{
+  "id": "book-drive-dca43cd2fe2025645a82",
+  "title": "Русско-славянско-рукописная азбука",
+  "authors": [
+    "Пашковский П. Е."
+  ],
+  "year": "1878",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    },
+    {
+      "ru": "Церковнославянский",
+      "en": "Church Slavonic"
+    }
+  ],
+  "place": "Киев",
+  "publisher": "Ф.А. Иогансон",
+  "bibliography": "Пашковский П. Е. Русско-славянско-рукописная азбука для одновременного обучения чтению и письму: Учеб. пособие для обучающихся по звуковому способу бар. Н. Корфа / Сост. учитель Нар. уч-ща П. Пашковский. Ч. 1. – Киев: Ф.А. Иогансон, 1878. – 42 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-dca43cd2fe2025645a82/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1GUWU-0qQkj_9_ZmEfPmjuhJ4g60I87iT/preview",
+  "scanPreview": "additions/book-drive-dca43cd2fe2025645a82/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Русско-славянско-рукописная азбука",
+    "ru": "Скан издания «Русско-славянско-рукописная азбука»"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-7a27598e631e9eca843c",
+  "title": "Альбом-азбука",
+  "authors": [],
+  "year": "1907",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "т-во. И. Д. Сытина",
+  "bibliography": "Альбом – азбука: Народы России. – Москва: т-во. И. Д. Сытина, 1907. – 24 с. , илл.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-7a27598e631e9eca843c/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1mUTQlvy0OqjwSqkZLfIoqVNSHjdD8yYf/view",
+  "scanPreview": "additions/book-drive-7a27598e631e9eca843c/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Альбом-азбука",
+    "ru": "Скан издания «Альбом-азбука»"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-c8e2ec54d3b73b68f34b",
+  "title": "Новая русская азбука для всех",
+  "authors": [],
+  "year": "1883",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "",
+  "bibliography": "Новая русская азбука для всех. – Санкт-Петербург, 1883.",
+  "keywords": [],
+  "pdf": "",
+  "cloudUrl": "https://drive.google.com/file/d/1EqR-wgS0aRzMK7RAMErwiHjBFiIRQf7S/view",
+  "cover": "additions/book-drive-c8e2ec54d3b73b68f34b/copy.jpg",
+  "scanPreview": "additions/book-drive-c8e2ec54d3b73b68f34b/copy.jpg",
+  "coverAlt": {
+    "ru": "Изображение издания «Новая русская азбука для всех»",
+    "en": "Image from Новая русская азбука для всех"
+  }
+}

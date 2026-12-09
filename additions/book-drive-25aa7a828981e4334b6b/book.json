@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-25aa7a828981e4334b6b",
+  "title": "Fibel für öfterreichifche allgemeine Volksschulen",
+  "authors": [
+    "Wiesenberger Ir."
+  ],
+  "year": "1905",
+  "country": {
+    "ru": "Австрия",
+    "en": "Austria"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Wien",
+  "publisher": "Im Kaiserlich-königlichen Schulbücher-Verlage",
+  "bibliography": "Wiesenberger Ir. Fibel für öfterreichifche allgemeine Volksschulen – Zum Schreiblefeunterrichte nach der zerlegenden und zusammenfassenden Grundwörtermethode / Ir. Wiesenberger. – Wien: Im Kaiserlich-königlichen Schulbücher-Verlage, 1905. – 83 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-25aa7a828981e4334b6b/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1zgw_Cvm9626gW2yDNZNw9vgOUBn2gcdK/view",
+  "scanPreview": "additions/book-drive-25aa7a828981e4334b6b/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Fibel für öfterreichifche allgemeine Volksschulen",
+    "ru": "Скан издания «Fibel für öfterreichifche allgemeine Volksschulen»"
+  }
+}

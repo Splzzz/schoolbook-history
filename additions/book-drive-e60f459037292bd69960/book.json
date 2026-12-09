@@ -1,0 +1,31 @@
+{
+  "id": "book-drive-e60f459037292bd69960",
+  "title": "Slabikář pro školy obecné",
+  "authors": [
+    "Adolf Frumar",
+    "Jan Jursa"
+  ],
+  "year": "1912",
+  "country": {
+    "ru": "Чехия",
+    "en": "Czechia"
+  },
+  "languages": [
+    {
+      "ru": "Чешский",
+      "en": "Czech"
+    }
+  ],
+  "place": "Praha",
+  "publisher": "Císařský Královský Školní Knihosklad",
+  "bibliography": "Slabikář pro školy obecné / Složili Adolf Frumar, Jan Jursa. – Praha: Císařský Královský Školní Knihosklad, 1912. – 128 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-e60f459037292bd69960/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1sJjYkCdCx_lHW5TtH_zjpxqbx0prA4mj/view",
+  "scanPreview": "additions/book-drive-e60f459037292bd69960/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Slabikář pro školy obecné",
+    "ru": "Скан издания «Slabikář pro školy obecné»"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-0938da4950d86863b92f",
+  "title": "Die Karl-Stirner-fibel",
+  "authors": [],
+  "year": "1933",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Stuttgart",
+  "publisher": "Betulius verlag",
+  "bibliography": "Die Karl-Stirner-fibel. Lebensweg die Künstlers. Geschichte der Fibel. Verzeichnis der dargestellten Personen und Landschaften von Hermann Hauber. – Stuttgart: Betulius verlag,1933. – 127 S.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-0938da4950d86863b92f/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1P4EbFwjqHPpLVIBETn3V0fGiSLlBPXlW/view",
+  "scanPreview": "additions/book-drive-0938da4950d86863b92f/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Die Karl-Stirner-fibel",
+    "ru": "Скан издания «Die Karl-Stirner-fibel»"
+  }
+}

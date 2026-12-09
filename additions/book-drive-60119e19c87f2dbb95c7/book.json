@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-60119e19c87f2dbb95c7",
+  "title": "Zweites Sprachbüchlein für schweizerische Elementarschule. In neuer Rechtschreibung",
+  "authors": [
+    "H. R. Rüegg"
+  ],
+  "year": "1877",
+  "country": {
+    "ru": "Чехия",
+    "en": "Czechia"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Zürich und Bern",
+  "publisher": "Orell Füßli & Co.",
+  "bibliography": "Rüegg H. R. Zweites Sprachbuchlein für schweizerische Elementarschule. In neuer Rechtschreibung / H. R. Rüegg. – Zürich und Bern: Druck und Verlag von Orell Füßli & Co, 1877. – 136 s.",
+  "keywords": [],
+  "pdf": "",
+  "cloudUrl": "https://drive.google.com/file/d/1zsPfWKv8Wl4YBhPXQ7FJqHSmAdSpAE3E/view",
+  "cover": "additions/book-drive-60119e19c87f2dbb95c7/copy.jpg",
+  "scanPreview": "additions/book-drive-60119e19c87f2dbb95c7/copy.jpg",
+  "coverAlt": {
+    "ru": "Изображение издания «Zweites Sprachbüchlein für schweizerische Elementarschule. In neuer Rechtschreibung»",
+    "en": "Image from Zweites Sprachbüchlein für schweizerische Elementarschule. In neuer Rechtschreibung"
+  }
+}

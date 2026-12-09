@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-d92fbdbe0e9f039bdeb6",
+  "title": "Мир Божий",
+  "authors": [
+    "Гречушкин С. И."
+  ],
+  "year": "1904",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Кн. магазин. В. В. Думнова под фирмою «Наследники братьев Салаевых»",
+  "bibliography": "Гречушкин С. И. Мир Божий: вторая после букваря кн. для чтения в нач. училищах / сост. С. И. Гречушкин. – 2-е изд. – Москва: Кн. магазин. В. В. Думнова под фирмою «Наследники братьев Салаевых», 1904. – 60 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-d92fbdbe0e9f039bdeb6/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1WS0bPbHtTpvGKeV-Sw8xUR7relLRXHqh/preview",
+  "scanPreview": "additions/book-drive-d92fbdbe0e9f039bdeb6/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Мир Божий",
+    "ru": "Скан издания «Мир Божий»"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-d8cd028b66de6e85d746",
+  "title": "Abécédaire haïtien",
+  "authors": [],
+  "year": "1867",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "Paris",
+  "publisher": "imprimerie Dupray de la Mahérie",
+  "bibliography": "Abécédaire haïtien a l'usage de la jeunesse suivi d'un précis historique, chronologique et géographique sur l'île d'Haïti, jusqu'en 1866.Augmenté d'une сarte. – Paris: imprimerie Dupray de la Mahérie, 1867. – 45 p., 2 il.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-d8cd028b66de6e85d746/preview.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1-fNP2YDMjZTxakrc6I__txhZY1vuYyKO/view",
+  "scanPreview": "additions/book-drive-d8cd028b66de6e85d746/preview.jpg",
+  "coverAlt": {
+    "en": "Scan of Abécédaire haïtien",
+    "ru": "Скан издания «Abécédaire haïtien»"
+  }
+}

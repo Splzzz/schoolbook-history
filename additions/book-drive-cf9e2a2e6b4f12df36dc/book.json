@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-cf9e2a2e6b4f12df36dc",
+  "title": "The First Dixie Reader",
+  "authors": [
+    "Moore M. B."
+  ],
+  "year": "1864",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "Raleigh, N.C.",
+  "publisher": "Branson, Farrar & C°",
+  "bibliography": "Moore M. B. The First Dixie Reader: To succeed the Dixie Primer / By Mrs. Mollie Bransom Moore. – Second ed. – Raleigh, N.C.: Branson, Farrar & C°, 1864. – 63 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-cf9e2a2e6b4f12df36dc/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1zHn2FaHHlRZnqv3v6EHi-HJUMhyHUDev/view",
+  "scanPreview": "additions/book-drive-cf9e2a2e6b4f12df36dc/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The First Dixie Reader",
+    "ru": "Скан издания «The First Dixie Reader»"
+  }
+}

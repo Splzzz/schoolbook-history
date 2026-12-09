@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-0390522537f9e0666261",
+  "title": "Букварь языка славенска",
+  "authors": [],
+  "year": "1710",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Львов",
+  "publisher": "Тип. Ставропигийского братства, типограф Василий Ставницкий",
+  "bibliography": "Букварь языка славенска, писания, чтения, учения хотящим в полезное руковождение. – Львов: Тип. Ставропигийского братства, типограф Василий Ставницкий, 1710. – 32 л.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-0390522537f9e0666261/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/10rUhTB5n7EVzYaKepG0IH8QzVErC2F8l/preview",
+  "scanPreview": "additions/book-drive-0390522537f9e0666261/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь языка славенска",
+    "ru": "Скан издания «Букварь языка славенска»"
+  }
+}

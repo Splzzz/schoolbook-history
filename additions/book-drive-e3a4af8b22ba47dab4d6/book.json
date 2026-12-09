@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-e3a4af8b22ba47dab4d6",
+  "title": "Fibel in Rundschrift für Schweizerische Elementarschulen",
+  "authors": [
+    "H. R. Rüegg"
+  ],
+  "year": "1883",
+  "country": {
+    "ru": "Чехия",
+    "en": "Czechia"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Zürich, Bern",
+  "publisher": "Orell Füßli & Co.",
+  "bibliography": "Rüegg H. R. Fibel in Rundschrift für Schweizerische Elementarschulen / H. R. Rüegg. – Zürich, Bern: Druck und Verlag Orell Füßli & Co, 1883. – 51 s.",
+  "keywords": [],
+  "pdf": "",
+  "cloudUrl": "https://drive.google.com/file/d/1QI7G18cr2h2E3GR9-QukkBEqHXNjqe8F/view",
+  "cover": "additions/book-drive-e3a4af8b22ba47dab4d6/copy.jpg",
+  "scanPreview": "additions/book-drive-e3a4af8b22ba47dab4d6/copy.jpg",
+  "coverAlt": {
+    "ru": "Изображение издания «Fibel in Rundschrift für Schweizerische Elementarschulen»",
+    "en": "Image from Fibel in Rundschrift für Schweizerische Elementarschulen"
+  }
+}

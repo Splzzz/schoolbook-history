@@ -1,0 +1,31 @@
+{
+  "id": "book-drive-1fb82c74abe260b3d9ab",
+  "title": "Христоматия",
+  "authors": [
+    "Соловьев-Несмелов Н. А.",
+    "Волков А. А."
+  ],
+  "year": "1875",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Тип. В. Безобразова и К°",
+  "bibliography": "Соловьев-Несмелов Н. А., Волков А. А. Христоматия-сборник. По родному языку с материалом для внеклассных занятий / Н. А. Соловьев-Несмелов, А. А. Волков. Ч. 1-2. – Санкт-Петербург: Тип. В. Безобразова и К°, 1875. – 168 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-1fb82c74abe260b3d9ab/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1Cc11GZsOOrgYMXxN-OMNXGr6ttv28q1e/preview",
+  "scanPreview": "additions/book-drive-1fb82c74abe260b3d9ab/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Христоматия",
+    "ru": "Скан издания «Христоматия»"
+  }
+}

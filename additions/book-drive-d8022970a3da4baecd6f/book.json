@@ -1,0 +1,34 @@
+{
+  "id": "book-drive-d8022970a3da4baecd6f",
+  "title": "Русская азбука",
+  "authors": [
+    "Антонова П."
+  ],
+  "year": "1888",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    },
+    {
+      "ru": "Церковнославянский",
+      "en": "Church Slavonic"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Издание книгопродавца А.А. Холмушина",
+  "bibliography": "Антонова П. Русская азбука, содержащая в себе: гражданскую и церковно-славянскую азбуки, склады всех родов, молитвы, заповеди, краткую священную историю ветхого и нового завета, басни, краткий очерк истории России, анекдоты и таблицу умножения / П. Антонова – Санкт-Петербург: Издание книгопродавца А.А. Холмушина, 1888. – 36 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-d8022970a3da4baecd6f/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1SS8rtm3218cfIQXjSlvIWXTnDBQmkap5/view",
+  "scanPreview": "additions/book-drive-d8022970a3da4baecd6f/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Русская азбука",
+    "ru": "Скан издания «Русская азбука»"
+  }
+}

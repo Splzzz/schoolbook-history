@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-6b3ce955b55c8e24b600",
+  "title": "Ласточка",
+  "authors": [
+    "Борин Я."
+  ],
+  "year": "1922",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Краснодар",
+  "publisher": "Буревестник",
+  "bibliography": "Борин Я. Ласточка: Первая книга для классного чтения после букваря / Я. Борин [псевд.]. – 2-е изд., испр. и доп. – Краснодар: Буревестник, 1922. – IV, 120, IV с.: ил. – фамилия автора Борисов Я. В.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-6b3ce955b55c8e24b600/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1CPDgpjTLUmAYRMlDm80rcbrb1WNSjUY-/view",
+  "scanPreview": "additions/book-drive-6b3ce955b55c8e24b600/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Ласточка",
+    "ru": "Скан издания «Ласточка»"
+  }
+}

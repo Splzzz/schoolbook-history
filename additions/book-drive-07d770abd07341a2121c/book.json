@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-07d770abd07341a2121c",
+  "title": "Азбука",
+  "authors": [
+    "Ермин Н. Я."
+  ],
+  "year": "1913",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "СПб. учеб. маг.",
+  "bibliography": "Ермин Н. Я. Азбука совместного обучения чтению и письму: Для нач. уч-щ / Ермин и Некрасов. – 18-е изд. – Санкт-Петербург: СПб. учеб. маг., 1913. – 32 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-07d770abd07341a2121c/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1rvoqG7OJSqT3LKjWIiYxaJu43m8H60pV/view",
+  "scanPreview": "additions/book-drive-07d770abd07341a2121c/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Азбука",
+    "ru": "Скан издания «Азбука»"
+  }
+}

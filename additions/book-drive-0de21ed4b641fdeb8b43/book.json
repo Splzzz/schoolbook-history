@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-0de21ed4b641fdeb8b43",
+  "title": "Nouvel abécédaire des petits enfants",
+  "authors": [],
+  "year": "1890",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "Limoges",
+  "publisher": "éditeurs Eugène Ardant et Cie",
+  "bibliography": "Nouvel abécédaire des petits enfants avec gravures. – 6 série in-12. – Limoges: éditeurs Eugène Ardant et Cie, 1890. – 36 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-0de21ed4b641fdeb8b43/preview.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/15km0aUQsWtntJywSwe8F3wYXiVLH81Pm/view",
+  "scanPreview": "additions/book-drive-0de21ed4b641fdeb8b43/preview.jpg",
+  "coverAlt": {
+    "en": "Scan of Nouvel abécédaire des petits enfants",
+    "ru": "Скан издания «Nouvel abécédaire des petits enfants»"
+  }
+}

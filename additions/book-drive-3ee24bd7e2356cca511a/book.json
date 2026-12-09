@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-3ee24bd7e2356cca511a",
+  "title": "Азбука",
+  "authors": [
+    "Бунаков Н. Ф."
+  ],
+  "year": "1876",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Типография А. М. Котомина",
+  "bibliography": "Бунаков Н. Ф. Азбука и уроки чтения / Н. Ф. Бунаков. – Санкт-Петербург: Типография А. М. Котомина, 1876. – 63 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-3ee24bd7e2356cca511a/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1_xjnL9L9IGtzpZ3sA-C4RmLnQiKpxu8Y/view",
+  "scanPreview": "additions/book-drive-3ee24bd7e2356cca511a/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Азбука",
+    "ru": "Скан издания «Азбука»"
+  }
+}

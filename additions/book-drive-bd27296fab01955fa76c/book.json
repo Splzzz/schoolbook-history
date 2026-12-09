@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-bd27296fab01955fa76c",
+  "title": "American Class reader",
+  "authors": [
+    "Willson G."
+  ],
+  "year": "1836",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "Canandaigua (N. Y.)",
+  "publisher": "G. Morse",
+  "bibliography": "Willson G. American Class reader / G. Willson. – Canandaigua (N. Y.): G. Morse, 1836. – 240 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-bd27296fab01955fa76c/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1QnbBTzkf6e9vCsNdth2uKnCvDTbB1bLz/view",
+  "scanPreview": "additions/book-drive-bd27296fab01955fa76c/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of American Class reader",
+    "ru": "Скан издания «American Class reader»"
+  }
+}

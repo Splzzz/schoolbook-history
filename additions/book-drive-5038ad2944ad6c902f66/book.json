@@ -1,0 +1,34 @@
+{
+  "id": "book-drive-5038ad2944ad6c902f66",
+  "title": "Азбука",
+  "authors": [
+    "Криж В. О."
+  ],
+  "year": "1905",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    },
+    {
+      "ru": "Церковнославянский",
+      "en": "Church Slavonic"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Тип. Вильде",
+  "bibliography": "Криж В. О. Азбука для сельских школ, русская и церковно-славянская с разнообразным материалом для самостоятельных письменных работ и многими рисунками в тексте / сост. И. О. Жирков [В. О. Криж., псевд.]. – 4-е изд., печ. без перемен с 3-го изд. – Москва: Тип. Вильде, 1905. – 116 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-5038ad2944ad6c902f66/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1EMTTK8g520qudzOKadtmkA0IceNJYco5/view",
+  "scanPreview": "additions/book-drive-5038ad2944ad6c902f66/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Азбука",
+    "ru": "Скан издания «Азбука»"
+  }
+}

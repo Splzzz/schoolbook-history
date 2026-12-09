@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-73ea50fe2e6213adda1d",
+  "title": "За грамотный колхоз",
+  "authors": [
+    "Будный Г. И."
+  ],
+  "year": "1930",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "[Москва]",
+  "publisher": "Госиздат",
+  "bibliography": "Будный Г. И. За грамотный колхоз. Деревенский букварь для взрослых: на основании материалов деревен. букваря-газ. Нижневолж. краев. особой комис. ликбеза и букваря «Грамоту в колхозы» Северокавказ. Крайполитпросвета / сост. Г. И. Будный, Н. Г. Бугославская. – [Москва]: Госиздат,1930. – 48 с.: ил., портр., диагр.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-73ea50fe2e6213adda1d/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1zhLQ4gM2236YilVb2haOFJTs1TY_M-aL/view",
+  "scanPreview": "additions/book-drive-73ea50fe2e6213adda1d/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of За грамотный колхоз",
+    "ru": "Скан издания «За грамотный колхоз»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-813d2e12f3ac729eb871",
+  "title": "Новая русская азбука",
+  "authors": [
+    "Умнов А."
+  ],
+  "year": "1884",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Литогр. Гробовой",
+  "bibliography": "Умнов А. Новая русская азбука в картинках, приспособленная к звуковому обучению букв / А. Умнов. – Санкт-Петербург: Литогр. Гробовой, 1884. – 4 л.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-813d2e12f3ac729eb871/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1EnQcaxYNkuSN-X3Ux-JgLFPTanTylTvu/view",
+  "scanPreview": "additions/book-drive-813d2e12f3ac729eb871/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Новая русская азбука",
+    "ru": "Скан издания «Новая русская азбука»"
+  }
+}

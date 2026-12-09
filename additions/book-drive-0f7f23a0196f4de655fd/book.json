@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-0f7f23a0196f4de655fd",
+  "title": "Российская азбука",
+  "authors": [
+    "Екатерина II"
+  ],
+  "year": "1782",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Тип. При Императорской Академии наук",
+  "bibliography": "Екатерина II. Российская азбука для обучения юношества чтению: Напечатанная для общественных школ по высочайшему повелению. – Санкт-Петербург: Тип. При Императорской Академии наук, 1782. – 41 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-0f7f23a0196f4de655fd/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1ntNTkkQ0T6OTzNDXsRcPQHcOVK3jUZPc/view",
+  "scanPreview": "additions/book-drive-0f7f23a0196f4de655fd/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Российская азбука",
+    "ru": "Скан издания «Российская азбука»"
+  }
+}

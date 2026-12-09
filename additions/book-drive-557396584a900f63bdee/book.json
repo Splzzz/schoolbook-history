@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-557396584a900f63bdee",
+  "title": "McGuffey’s Eclectic Primer",
+  "authors": [
+    "William Holmes McGuffey"
+  ],
+  "year": "1909",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "New York",
+  "publisher": "John Wiley & Sons",
+  "bibliography": "McGuffey's Eclectic Primer / William Holmes McGuffey. – New York: John Wiley & Sons, 1909. – 64 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-557396584a900f63bdee/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/140RwYwE5bhp0G7Ne-LyvwgJvJXkyePDc/view",
+  "scanPreview": "additions/book-drive-557396584a900f63bdee/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of McGuffey’s Eclectic Primer",
+    "ru": "Скан издания «McGuffey’s Eclectic Primer»"
+  }
+}

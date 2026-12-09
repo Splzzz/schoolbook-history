@@ -1,0 +1,32 @@
+{
+  "id": "book-drive-cd0750f401a95773fd52",
+  "title": "Вперед!",
+  "authors": [
+    "Свилле П.",
+    "Кеббе К.",
+    "Нечаева А."
+  ],
+  "year": "1923",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Уфа",
+  "publisher": "Уфимский кантонный отд. нар. образ.",
+  "bibliography": "Свилле П., Кеббе К., Нечаева А. Вперед!: Первая ступень: (Букварь) / П. Свилле, К. Кеббе, А. Нечаева. – Уфа: Уфимский кантонный отд. нар. образ., 1923. – 24 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-cd0750f401a95773fd52/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1pRxJ6-YIxfIyU0AnKkNIwSpdgY9Qy9gu/view",
+  "scanPreview": "additions/book-drive-cd0750f401a95773fd52/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Вперед!",
+    "ru": "Скан издания «Вперед!»"
+  }
+}

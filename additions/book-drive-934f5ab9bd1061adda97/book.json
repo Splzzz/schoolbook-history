@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-934f5ab9bd1061adda97",
+  "title": "Народна школа. Буквар",
+  "authors": [],
+  "year": "1916",
+  "country": {
+    "ru": "Канада",
+    "en": "Canada"
+  },
+  "languages": [
+    {
+      "ru": "Украинский",
+      "en": "Ukrainian"
+    }
+  ],
+  "place": "Winnipeg, Canada",
+  "publisher": "Frank Dojacek, накладом «Канадийского Фармера»",
+  "bibliography": "Народна школа. Перша часть. Буквар для дiтий першого року науки. – Пяте виданє. – Winnipeg, Canada: Frank Dojacek, накладом «Канадийского Фармера», 1916. – 63 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-934f5ab9bd1061adda97/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/151F0F4ovCkuczQnKMBEEAaNWoJmO4xMT/view",
+  "scanPreview": "additions/book-drive-934f5ab9bd1061adda97/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Народна школа. Буквар",
+    "ru": "Скан издания «Народна школа. Буквар»"
+  }
+}

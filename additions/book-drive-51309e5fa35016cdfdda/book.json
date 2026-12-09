@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-51309e5fa35016cdfdda",
+  "title": "Первые уроки русского языка",
+  "authors": [
+    "Пешковский А. М."
+  ],
+  "year": "1931",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Государственное учебно-педагогические изд.",
+  "bibliography": "Пешковский А.М. Первые уроки русского языка. Грамматика, правописание, развитие речи, стиль. Второй год обучения. Книга для ученика / А.М. Пешковский, М.Н. Андреевская, А.П. Губская. – Изд-е 4-е – Москва: Государственное учебно-педагогические изд., 1931. – 72 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-51309e5fa35016cdfdda/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1fXaplIgaLDeOwKBnxm85C81jMS2wV7SH/view",
+  "scanPreview": "additions/book-drive-51309e5fa35016cdfdda/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Первые уроки русского языка",
+    "ru": "Скан издания «Первые уроки русского языка»"
+  }
+}

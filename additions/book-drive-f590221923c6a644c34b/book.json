@@ -1,0 +1,34 @@
+{
+  "id": "book-drive-f590221923c6a644c34b",
+  "title": "Orbis sensualium pictus. Herausgegeben von Johannes Kühnel",
+  "authors": [
+    "Johann Amos Comenius"
+  ],
+  "year": "1910",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Латинский",
+      "en": "Latin"
+    },
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Leipzig",
+  "publisher": "",
+  "bibliography": "Comenii J.A. Orbis sensualium pictus. Nurenberga, 1658 / Herausgegeben von Johannes Kühnel. – Leipzig, 1910. – [21] 287 [10] s.",
+  "keywords": [],
+  "pdf": "",
+  "cloudUrl": "https://drive.google.com/file/d/1226dZ1ybLkpiFYFFKBni1C02rhsef3Mb/preview",
+  "cover": "additions/book-drive-f590221923c6a644c34b/copy.jpg",
+  "scanPreview": "additions/book-drive-f590221923c6a644c34b/copy.jpg",
+  "coverAlt": {
+    "ru": "Изображение издания «Orbis sensualium pictus. Herausgegeben von Johannes Kühnel»",
+    "en": "Image from Orbis sensualium pictus. Herausgegeben von Johannes Kühnel"
+  }
+}

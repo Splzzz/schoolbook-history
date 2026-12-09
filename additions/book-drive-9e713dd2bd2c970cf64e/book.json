@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-9e713dd2bd2c970cf64e",
+  "title": "Орфографическая пропись. Выпуск 2",
+  "authors": [
+    "Зачиняев А. В."
+  ],
+  "year": "1914",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Изд. Журнала «Обновленная школа»",
+  "bibliography": "Зачиняев А.В. Орфографическая пропись. Выпуск 2 / А. В. Зачиняев. – Изд. 10-е, стереотип. – Санкт-Петербург: Изд. Журнала «Обновленная школа», 1914. – 160с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-9e713dd2bd2c970cf64e/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1zse5j7tGPapNeGEvUhapeIUB8lBtwKzW/view",
+  "scanPreview": "additions/book-drive-9e713dd2bd2c970cf64e/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Орфографическая пропись. Выпуск 2",
+    "ru": "Скан издания «Орфографическая пропись. Выпуск 2»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-ca43b34a1f73324482b6",
+  "title": "Елка ч.2",
+  "authors": [
+    "Дараган А. М."
+  ],
+  "year": "1865",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "издание книгопродавца и типографа М. О. Вольфа",
+  "bibliography": "Дараган А. М. Елка. Подарок на Рождество. Ч.2 / А. М. Дараган. – Санкт-Петербург: издание книгопродавца и типографа М. О. Вольфа, 1865. – 155с",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-ca43b34a1f73324482b6/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1sScCLmTXSn78UY9lBCCtHMo5A3rJOVcq/preview",
+  "scanPreview": "additions/book-drive-ca43b34a1f73324482b6/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Елка ч.2",
+    "ru": "Скан издания «Елка ч.2»"
+  }
+}

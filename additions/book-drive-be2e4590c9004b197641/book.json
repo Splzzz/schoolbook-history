@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-be2e4590c9004b197641",
+  "title": "Азбука",
+  "authors": [
+    "Дормидонтова З. Н."
+  ],
+  "year": "1921",
+  "country": {
+    "ru": "Эстония",
+    "en": "Estonia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Ревель",
+  "publisher": "ВАРРАК",
+  "bibliography": "Дормидонтова З.Н. Азбука / Сост. З.Н. Дормидонтова; Рис. Александра Гринева. – Ревель: ВАРРАК, 1921. – 80 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-be2e4590c9004b197641/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1QhzYqHiGqhZ-PiEfYIMqb8ujqLGRwv2i/view",
+  "scanPreview": "additions/book-drive-be2e4590c9004b197641/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Азбука",
+    "ru": "Скан издания «Азбука»"
+  }
+}

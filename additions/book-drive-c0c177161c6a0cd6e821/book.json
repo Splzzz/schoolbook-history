@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-c0c177161c6a0cd6e821",
+  "title": "Methode Amusante Pour Enseigner L' ABC",
+  "authors": [],
+  "year": "1813",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "Avignon",
+  "publisher": "J.-A. Joly",
+  "bibliography": "Methode Amusante Pour Enseigner L' ABC. – Avignon: J.-A. Joly, 1813. – 84 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-c0c177161c6a0cd6e821/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1-Bs-dt4M57lIkHd681bM4xgltc6cqqpg/view",
+  "scanPreview": "additions/book-drive-c0c177161c6a0cd6e821/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Methode Amusante Pour Enseigner L' ABC",
+    "ru": "Скан издания «Methode Amusante Pour Enseigner L' ABC»"
+  }
+}

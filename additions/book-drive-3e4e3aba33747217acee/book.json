@@ -1,0 +1,34 @@
+{
+  "id": "book-drive-3e4e3aba33747217acee",
+  "title": "Начальная рабочая книга по немецкому языку",
+  "authors": [
+    "Голохвастова А."
+  ],
+  "year": "1929",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    },
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Москва; Ленинград",
+  "publisher": "Гос. изд-во",
+  "bibliography": "Голохвастова А. Frisch an die arbeit! Начальная рабочая книга по немецкому языку... / А. Голохвастова, О. Тизенгольт; Иллюстрации: А. Боровская. – 3-е изд. – Москва; Ленинград: Гос. изд-во, 1929. – 91с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-3e4e3aba33747217acee/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1yOsPg-Ch9X0-DDQK-9QfWkqjdlhKehrg/view",
+  "scanPreview": "additions/book-drive-3e4e3aba33747217acee/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Начальная рабочая книга по немецкому языку",
+    "ru": "Скан издания «Начальная рабочая книга по немецкому языку»"
+  }
+}

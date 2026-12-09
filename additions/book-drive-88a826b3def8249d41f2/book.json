@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-88a826b3def8249d41f2",
+  "title": "Lesebuch für die Unterklassen schweizerischer Volksschulen. Fibel",
+  "authors": [
+    "Herold Eberhard"
+  ],
+  "year": "1873",
+  "country": {
+    "ru": "Чехия",
+    "en": "Czechia"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Zürich",
+  "publisher": "Friedrich Schultheiß",
+  "bibliography": "Eberhard H. Lesebuch für die Unterklassen schweizerischer Volksschulen. Fibel / Herold Eberhard. – Zürich: Druck und Verlag von Friedrich Schultheiß, 1873. – 46 s.",
+  "keywords": [],
+  "pdf": "",
+  "cloudUrl": "https://drive.google.com/file/d/1CEP7v0KDjyTW5wHirZT_s0jlbHlOcJmO/view",
+  "cover": "additions/book-drive-88a826b3def8249d41f2/copy.jpg",
+  "scanPreview": "additions/book-drive-88a826b3def8249d41f2/copy.jpg",
+  "coverAlt": {
+    "ru": "Изображение издания «Lesebuch für die Unterklassen schweizerischer Volksschulen. Fibel»",
+    "en": "Image from Lesebuch für die Unterklassen schweizerischer Volksschulen. Fibel"
+  }
+}

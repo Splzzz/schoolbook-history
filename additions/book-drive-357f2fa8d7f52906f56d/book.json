@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-357f2fa8d7f52906f56d",
+  "title": "Deutsches Lesebuch. Fragment",
+  "authors": [
+    "Hirts F."
+  ],
+  "year": "1903",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Breslau",
+  "publisher": "Königliche Universitäts- und Verlags-Buchhandlung",
+  "bibliography": "Hirts F. Deutsches Lesebuch. Ausgabe B: Für mehrklassige evangelische Schulen. Erster Teil. Schreib- und Lese-Fibel / Ferdinand Hirts. – Breslau: Königliche Universitäts- und Verlags-Buchhandlung, 1903. – 96 s. (Fragment)",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-357f2fa8d7f52906f56d/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1gyuhtTrj28Zfoy2eUYu31ifgYy9ROct5/view",
+  "scanPreview": "additions/book-drive-357f2fa8d7f52906f56d/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Deutsches Lesebuch. Fragment",
+    "ru": "Скан издания «Deutsches Lesebuch. Fragment»"
+  }
+}

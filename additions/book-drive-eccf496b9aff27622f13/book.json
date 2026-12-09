@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-eccf496b9aff27622f13",
+  "title": "Началное учение",
+  "authors": [],
+  "year": "1698",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Церковнославянский",
+      "en": "Church Slavonic"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Печатный двор",
+  "bibliography": "Началное учение человеком хотящим учитися книг божественнаго писания. – Москва: Печатный двор, 1698. – 8л.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-eccf496b9aff27622f13/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1uS62yNzOTpUA7mBBJgJh4O8PFLGs3Gmw/view",
+  "scanPreview": "additions/book-drive-eccf496b9aff27622f13/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Началное учение",
+    "ru": "Скан издания «Началное учение»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-8d08033e86a240fd7614",
+  "title": "Читай, пиши, считай.",
+  "authors": [
+    "Афанасьев П. О."
+  ],
+  "year": "1925",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва; Ленинград",
+  "publisher": "Госиздат",
+  "bibliography": "Афанасьев П. О. Читай, пиши, считай. Букварь с материалом для чтения, письма и счета / П. О. Афанасьев – Изд. 2-е. – Москва; Ленинград: Госиздат,1925. – 104 с.: ил., нот.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-8d08033e86a240fd7614/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/17uaZQKIi-rVdPfMGKzknZPQ_FyNQrTdq/view",
+  "scanPreview": "additions/book-drive-8d08033e86a240fd7614/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Читай, пиши, считай.",
+    "ru": "Скан издания «Читай, пиши, считай.»"
+  }
+}

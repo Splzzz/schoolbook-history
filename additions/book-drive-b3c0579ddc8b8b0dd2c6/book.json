@@ -1,0 +1,31 @@
+{
+  "id": "book-drive-b3c0579ddc8b8b0dd2c6",
+  "title": "The Elson Readers. Book One",
+  "authors": [
+    "Elson W. H.",
+    "Runkel L. E."
+  ],
+  "year": "1920",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "Chicago",
+  "publisher": "Scott, Foresman and Co",
+  "bibliography": "Elson W. H., Runkel L. E. The Elson Readers. Book One / William H. Elson, Lura E. Runkel. – Chicago: Scott, Foresman and Co, 1920. – 340 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-b3c0579ddc8b8b0dd2c6/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1n8xTbYHrhbycvKU_qWlb299X44iX-WPC/view",
+  "scanPreview": "additions/book-drive-b3c0579ddc8b8b0dd2c6/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The Elson Readers. Book One",
+    "ru": "Скан издания «The Elson Readers. Book One»"
+  }
+}

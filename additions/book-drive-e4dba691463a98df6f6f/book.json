@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-e4dba691463a98df6f6f",
+  "title": "Обучение русскому чтению инородцев",
+  "authors": [],
+  "year": "1893",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Казань",
+  "publisher": "Православное миссионерское общество",
+  "bibliography": "Обучение русскому чтению инородцев: Практические советы учителям инородческих училищ. – Казань: Православное миссионерское общество, 1893. – 26 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-e4dba691463a98df6f6f/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1N-BHvVZdTfMyWDL__x4swDe2F9Ek3rOU/view",
+  "scanPreview": "additions/book-drive-e4dba691463a98df6f6f/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Обучение русскому чтению инородцев",
+    "ru": "Скан издания «Обучение русскому чтению инородцев»"
+  }
+}

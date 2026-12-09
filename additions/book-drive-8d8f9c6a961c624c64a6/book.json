@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-8d8f9c6a961c624c64a6",
+  "title": "The royal readers",
+  "authors": [],
+  "year": "1877",
+  "country": {
+    "ru": "Великобритания",
+    "en": "Great Britain"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "London",
+  "publisher": "T. Nelson and Sons",
+  "bibliography": "The royal readers № II. – London: T. Nelson and Sons, 1877. – 114 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-8d8f9c6a961c624c64a6/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1aGuFXKUCSXm_GfAKsIFtO5N_ZmCQLC84/view",
+  "scanPreview": "additions/book-drive-8d8f9c6a961c624c64a6/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The royal readers",
+    "ru": "Скан издания «The royal readers»"
+  }
+}

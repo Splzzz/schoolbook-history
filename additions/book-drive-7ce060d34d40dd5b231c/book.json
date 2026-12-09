@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-7ce060d34d40dd5b231c",
+  "title": "Juvenile Lessons or the Child`s first reading book",
+  "authors": [
+    "Smith J. K."
+  ],
+  "year": "1833",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "Keene, N. H.",
+  "publisher": "J. and J. W. Prentiss",
+  "bibliography": "Smith J. K. Juvenile Lessons or the Child`s first reading book / J. K. Smith – Keene, N. H.: J. and J. W. Prentiss, 1833. – 83 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-7ce060d34d40dd5b231c/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1Vfca6hy72wLBl8FBWvYDbJc1FC7c_NQ7/view",
+  "scanPreview": "additions/book-drive-7ce060d34d40dd5b231c/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Juvenile Lessons or the Child`s first reading book",
+    "ru": "Скан издания «Juvenile Lessons or the Child`s first reading book»"
+  }
+}

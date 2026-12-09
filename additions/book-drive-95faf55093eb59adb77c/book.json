@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-95faf55093eb59adb77c",
+  "title": "Lesebuch",
+  "authors": [
+    "Kummer K."
+  ],
+  "year": "1916",
+  "country": {
+    "ru": "Австрия",
+    "en": "Austria"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Wien",
+  "publisher": "Schulbücherverlag",
+  "bibliography": "Kummer K. Lesebuch für österreichische allgemeine Volksschulen Erster Teil – Schrägschrift-Fibel / Karl Kummer. – Wien: Schulbücherverlag, 1916. – 113 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-95faf55093eb59adb77c/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1fHJ6q6AcWT8KwmKTLkZ2GdPWyNkDtMDM/view",
+  "scanPreview": "additions/book-drive-95faf55093eb59adb77c/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Lesebuch",
+    "ru": "Скан издания «Lesebuch»"
+  }
+}

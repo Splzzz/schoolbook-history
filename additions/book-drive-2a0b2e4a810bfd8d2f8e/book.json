@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-2a0b2e4a810bfd8d2f8e",
+  "title": "Азбука Золотой букет",
+  "authors": [
+    "Дмитриев Д. Н."
+  ],
+  "year": "1896",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "тип. Е. Гербек",
+  "bibliography": "Дмитриев Д. Н. Золотой букет: Азбука: Сост. по новейшей методе, принятой во всех школах грамотности, нар. учитель Д.Н. Дмитриев / С 8-ю хромо-лит. картинками, рис. и виньетками худож. И.И. Кланга. – Москва: тип. Е. Гербек, 1896. – 32 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-2a0b2e4a810bfd8d2f8e/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1eKHTdVWIGshd3FR2gIlOx-ukJFoXZbKV/view",
+  "scanPreview": "additions/book-drive-2a0b2e4a810bfd8d2f8e/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Азбука Золотой букет",
+    "ru": "Скан издания «Азбука Золотой букет»"
+  }
+}

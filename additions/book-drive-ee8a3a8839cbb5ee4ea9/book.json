@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-ee8a3a8839cbb5ee4ea9",
+  "title": "Читанка для шкiл народних",
+  "authors": [
+    "Попович О."
+  ],
+  "year": "1913",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Украинский",
+      "en": "Ukrainian"
+    }
+  ],
+  "place": "Відень",
+  "publisher": "Накладом ц. к. видавництва шкiльних книжок",
+  "bibliography": "Попович О. Читанка для шкiл народнихю Часть II (для 3. i 4. року науки) / Омелян Попович. – Вiдень: Накладом ц. к. видавництва шкiльних книжок, 1913. – 214 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-ee8a3a8839cbb5ee4ea9/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1OpQQCCzPlmmdzQsEaAv8JhXod7H06pTG/view",
+  "scanPreview": "additions/book-drive-ee8a3a8839cbb5ee4ea9/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Читанка для шкiл народних",
+    "ru": "Скан издания «Читанка для шкiл народних»"
+  }
+}

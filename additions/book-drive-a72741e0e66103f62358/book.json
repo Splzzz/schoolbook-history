@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-a72741e0e66103f62358",
+  "title": "Орфографическая пропись. Выпуск 4",
+  "authors": [
+    "Зачиняев А. В."
+  ],
+  "year": "1911",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "«Новая школа»",
+  "bibliography": "Зачиняев А. В. Орфографическая пропись. Выпуск 4 / А. В. Зачиняев. – Санкт-Петербург: «Новая школа», 1911. – 280 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-a72741e0e66103f62358/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1MWbyKm2aE3yAzJvlxxKMLiTNXe284wA1/preview",
+  "scanPreview": "additions/book-drive-a72741e0e66103f62358/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Орфографическая пропись. Выпуск 4",
+    "ru": "Скан издания «Орфографическая пропись. Выпуск 4»"
+  }
+}

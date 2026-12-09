@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-83d0fc2bf1cd9f3101ee",
+  "title": "Учебник русской грамматики",
+  "authors": [
+    "Смирновский П."
+  ],
+  "year": "1899",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Типография Торгового Дома М. Г. Волчанинова и Н. Н. Шарапова",
+  "bibliography": "Смирновский П. Учебник русской грамматики для младших классов средних учебных заведений. Часть 2. Элементарный синтаксис / П. Смирновский. – Москва: Типография Торгового Дома М. Г. Волчанинова и Н. Н. Шарапова, 1899. – 143 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-83d0fc2bf1cd9f3101ee/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/11L-2swdT9t5V5p7Q1mU1aTP8cJAuJ4dM/view",
+  "scanPreview": "additions/book-drive-83d0fc2bf1cd9f3101ee/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Учебник русской грамматики",
+    "ru": "Скан издания «Учебник русской грамматики»"
+  }
+}

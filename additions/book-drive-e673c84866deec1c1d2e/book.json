@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-e673c84866deec1c1d2e",
+  "title": "Учебник русской грамматики",
+  "authors": [
+    "Смирновский П. В."
+  ],
+  "year": "1915",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "б.и.",
+  "bibliography": "Смирновский П. В. Учебник русской грамматики: Для младш. классов сред. учеб. заведений / П. Смирновский. Ч. 1: Этимология. – Изд. 26-е. – Санкт-Петербург: б.и., [1915]. – IV, 102 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-e673c84866deec1c1d2e/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1KGMMGjn4xltBZtyEllZ3RR4XtmvoH240/view",
+  "scanPreview": "additions/book-drive-e673c84866deec1c1d2e/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Учебник русской грамматики",
+    "ru": "Скан издания «Учебник русской грамматики»"
+  }
+}

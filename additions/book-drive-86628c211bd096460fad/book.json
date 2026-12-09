@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-86628c211bd096460fad",
+  "title": "The Second Reader",
+  "authors": [
+    "Marcius Willson"
+  ],
+  "year": "1860",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "New York",
+  "publisher": "Harper and brothers",
+  "bibliography": "Willson Marcius The Second Reader Of The School And Family Series. – New York: Harper and brothers, 1860. – 154 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-86628c211bd096460fad/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/18WQoLdJ1iAPKPZN5E8jsUrG53x616fa6/view",
+  "scanPreview": "additions/book-drive-86628c211bd096460fad/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The Second Reader",
+    "ru": "Скан издания «The Second Reader»"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "book-drive-13bef81d5781529146f2",
+  "title": "Proverbs",
+  "authors": [
+    "Mavor W. F."
+  ],
+  "year": "1804",
+  "country": {
+    "ru": "Великобритания",
+    "en": "Great Britain"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    },
+    {
+      "ru": "Испанский",
+      "en": "Spanish"
+    },
+    {
+      "ru": "Французский",
+      "en": "French"
+    },
+    {
+      "ru": "Итальянский",
+      "en": "Italian"
+    }
+  ],
+  "place": "London",
+  "publisher": "printed for Tabart and Сo",
+  "bibliography": "Mavor W. F. Proverbs; or, the manual of wisdom: being an alphabetical arrangement of the best English, Spanish, French, Italian and other proverbs / William Fordyce Mavor. – Second edition. – London: printed for Tabart and Сo, 1804. – 111 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-13bef81d5781529146f2/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1cCKIjvBW-H2gC9sBoLO0zyfvqgojleea/view",
+  "scanPreview": "additions/book-drive-13bef81d5781529146f2/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Proverbs",
+    "ru": "Скан издания «Proverbs»"
+  }
+}

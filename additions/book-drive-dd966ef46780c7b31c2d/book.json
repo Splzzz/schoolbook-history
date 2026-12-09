@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-dd966ef46780c7b31c2d",
+  "title": "Букварь-ящик. Новое классное пособие (фрагмент)",
+  "authors": [
+    "Катанов В. Н."
+  ],
+  "year": "1910",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Минусинск",
+  "publisher": "тип. А. Ф. Метелкина",
+  "bibliography": "Катанов В. Н. Букварь-ящик. Новое классное пособие для начальной школы: Проспект и объяснительная записка / В. Катанов. – Минусинск: тип. А. Ф. Метелкина, 1910. – 103с., 1л. илл.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-dd966ef46780c7b31c2d/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/10QLNUyreoA-WQ0_vLnGGFoyIrWFsb5gR/view",
+  "scanPreview": "additions/book-drive-dd966ef46780c7b31c2d/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь-ящик. Новое классное пособие (фрагмент)",
+    "ru": "Скан издания «Букварь-ящик. Новое классное пособие (фрагмент)»"
+  }
+}

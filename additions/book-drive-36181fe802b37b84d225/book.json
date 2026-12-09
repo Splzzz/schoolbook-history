@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-36181fe802b37b84d225",
+  "title": "Méthode amusante ou abécédaire récréatif",
+  "authors": [],
+  "year": "1811",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "Lyon",
+  "publisher": "J. Ayné",
+  "bibliography": "Méthode amusante ou abécédaire récréatif, orné de vingt-six jolies gravures. – Lyon: J. Ayné, 1811. – 96 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-36181fe802b37b84d225/preview.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/18QIUHjOcXySvIB84SPSAUfC-8SW35BwH/view",
+  "scanPreview": "additions/book-drive-36181fe802b37b84d225/preview.jpg",
+  "coverAlt": {
+    "en": "Scan of Méthode amusante ou abécédaire récréatif",
+    "ru": "Скан издания «Méthode amusante ou abécédaire récréatif»"
+  }
+}

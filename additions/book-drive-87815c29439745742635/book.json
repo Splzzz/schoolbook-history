@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-87815c29439745742635",
+  "title": "Букварь",
+  "authors": [
+    "Головин Н. М."
+  ],
+  "year": "1937",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "М.",
+  "publisher": "Учпедгиз",
+  "bibliography": "Головин Н. М. Букварь: утв. Наркомпросом РСФСР / Н. М. Головин. – М. : Учпедгиз, 1937. – 72 с.: ил",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-87815c29439745742635/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1EKe-i77jfthyhPqyUT5PtBOaZIy4RWLp/view",
+  "scanPreview": "additions/book-drive-87815c29439745742635/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь",
+    "ru": "Скан издания «Букварь»"
+  }
+}

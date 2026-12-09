@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-9da411cbbf20d73b1e8a",
+  "title": "Elementarz",
+  "authors": [
+    "Kędzierski K."
+  ],
+  "year": "1914",
+  "country": {
+    "ru": "Польша",
+    "en": "Poland"
+  },
+  "languages": [
+    {
+      "ru": "Польский",
+      "en": "Polish"
+    }
+  ],
+  "place": "Łodz",
+  "publisher": "L. Fiszer",
+  "bibliography": "Kędzierski K. Elementarz i książka do czytania / K. Kędzierski. – Wyd. 20. – Łodz: L. Fiszer, 1914. – 206 S.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-9da411cbbf20d73b1e8a/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1Vgg-_U_jlpNdXyqIXAKBaX9VTY8GSNJ2/view",
+  "scanPreview": "additions/book-drive-9da411cbbf20d73b1e8a/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Elementarz",
+    "ru": "Скан издания «Elementarz»"
+  }
+}

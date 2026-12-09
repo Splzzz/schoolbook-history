@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-3a5c836de8ebddd5f2f0",
+  "title": "Рисовальная азбука",
+  "authors": [
+    "Крауз Г. М."
+  ],
+  "year": "1798",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Крауз Г.М. Рисовальная азбука Г-на Г.М. Крауза. Пер. с нем. яз. А.М. – Санкт-Петербург, 1798. – 26 с.: илл.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-3a5c836de8ebddd5f2f0/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1Jz-LJUr-MJt1kd7JmTGuGz9XX2Swc0Aa/view",
+  "scanPreview": "additions/book-drive-3a5c836de8ebddd5f2f0/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Рисовальная азбука",
+    "ru": "Скан издания «Рисовальная азбука»"
+  }
+}

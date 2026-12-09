@@ -1,0 +1,34 @@
+{
+  "id": "book-drive-cf9b681a4ac28e8d7f26",
+  "title": "Lugend knig",
+  "authors": [
+    "Bogdanov N."
+  ],
+  "year": "1936",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Вепсский",
+      "en": "Veps"
+    },
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Moskv, Leningrad",
+  "publisher": "Gos. opendus.-ped. izd.",
+  "bibliography": "Bogdanov N. Lugend-knig. Toine cast’. Nacal’nijan skolan / N.I. Bogatov, M. Loginov, G. Bol’sakov, V/ Romanov, I. Andrejeva, M. Sokolkv. – Moskv, Leningrad: Gos. opendus.-ped. izd., 1936. – 123 s. (Книга для чтения. Часть вторая. На вепсском языке. Отв. ред. Н.Ф. Андреев).",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-cf9b681a4ac28e8d7f26/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1RAiq7ai48bYmxPYnSqEYcRrYvDWotRCx/view",
+  "scanPreview": "additions/book-drive-cf9b681a4ac28e8d7f26/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Lugend knig",
+    "ru": "Скан издания «Lugend knig»"
+  }
+}

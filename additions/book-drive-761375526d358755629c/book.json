@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-761375526d358755629c",
+  "title": "Lesebuchfür die fähigere Jugend in Elementarschulen",
+  "authors": [
+    "Annegarn J."
+  ],
+  "year": "1832",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Münster",
+  "publisher": "Druck und Verlagder Soppenrathschen Buch und Kunfthandlung",
+  "bibliography": "Annegarn J. Lesebuchfür die fähigere Jugend in Elementarschulen oder Lesestückeaus der Natur- und Erdbeschreibung und der vaterländischen Geschichte / Joseph Annegarn. – Münster: Druck und Verlagder Soppenrathschen Buch und Kunfthandlung, 1832. – XII, 272 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-761375526d358755629c/preview.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/14ZvhET3QSR3c31cxhzFUexlo5K3XnM71/view",
+  "scanPreview": "additions/book-drive-761375526d358755629c/preview.jpg",
+  "coverAlt": {
+    "en": "Scan of Lesebuchfür die fähigere Jugend in Elementarschulen",
+    "ru": "Скан издания «Lesebuchfür die fähigere Jugend in Elementarschulen»"
+  }
+}

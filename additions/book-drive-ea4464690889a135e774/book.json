@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-ea4464690889a135e774",
+  "title": "Деревенский букварь-газета. № 2",
+  "authors": [
+    "Нижне-Волжская краевая особая комиссия по ликвидации неграмотности"
+  ],
+  "year": "",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Нижне-Волжскаякраевая особая комиссия по ликвидации неграмотности. Деревенский букварь-газета. №2. – Саратов: Нижне-Волжская краевая особая комиссия ликбеза, Б.г.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-ea4464690889a135e774/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1pgRvBHqEc8oaOFeEW-CcmpI8zO8ENh1I/view",
+  "scanPreview": "additions/book-drive-ea4464690889a135e774/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Деревенский букварь-газета. № 2",
+    "ru": "Скан издания «Деревенский букварь-газета. № 2»"
+  }
+}

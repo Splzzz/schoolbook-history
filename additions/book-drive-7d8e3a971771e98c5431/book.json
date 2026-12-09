@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-7d8e3a971771e98c5431",
+  "title": "К новой жизни",
+  "authors": [
+    "Ройтман В."
+  ],
+  "year": "1930",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Харьков",
+  "publisher": "Центриздат",
+  "bibliography": "Ройтман В. К новой жизни. Городской букварь для взрослых / В. Ройтман. – Харьков: Центриздат, 1930. – 72 с.: ил. [Допущено ГНМК как учебник для пунктов ликвидации неграмотности с рус. яз. преподвания].",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-7d8e3a971771e98c5431/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1HBiYDmiOBK9p_Hv0CcfB3PSmxR15I2PL/view",
+  "scanPreview": "additions/book-drive-7d8e3a971771e98c5431/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of К новой жизни",
+    "ru": "Скан издания «К новой жизни»"
+  }
+}

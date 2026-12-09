@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-6165b11feff2a864d696",
+  "title": "A Curious Hieroglyphick Bible",
+  "authors": [],
+  "year": "1788",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "[Worcester]",
+  "publisher": "Isaiah Thomas",
+  "bibliography": "A curious hieroglyphick Bible, or, Select passages in the Old and New Testaments, represented with emblematical figures, for the amusement of youth : designed chiefly to familiarize tender age, in a pleasing and diverting manner, with early ideas of the Holy Scriptures: to which are subjoined, a short account of the lives of the Evangelists, and other pieces. – [Worcester]: Printed at Worcester, Massachusetts, by Isaiah Thomas and sold ... at his bookstore, 1788. – 144 p.: ill",
+  "keywords": [],
+  "pdf": "",
+  "cloudUrl": "https://drive.google.com/file/d/1WM5zd9f6mQA_auzxqffF5lBnEmep3Stu/preview",
+  "cover": "additions/book-drive-6165b11feff2a864d696/copy.jpg",
+  "scanPreview": "additions/book-drive-6165b11feff2a864d696/copy.jpg",
+  "coverAlt": {
+    "ru": "Изображение издания «A Curious Hieroglyphick Bible»",
+    "en": "Image from A Curious Hieroglyphick Bible"
+  }
+}

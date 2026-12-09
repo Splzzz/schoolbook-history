@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-c07d6fee87c428d56e00",
+  "title": "L’étude et la récréation: abécédaire",
+  "authors": [],
+  "year": "1832",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "Paris",
+  "publisher": "Chez Ledentu, Libraire quai des augustins Imprimerie de Casimir",
+  "bibliography": "Ledentu Chez L’étude et la récréation: abécédaire physique et moral des jeux de l’enfance, orné de trente-cinq sujets gravés en taille-douce. – Second édition. – Paris: Chez Ledentu, Libraire quai des augustins Imprimerie de Casimir, 1832. – 96 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-c07d6fee87c428d56e00/preview.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1pbD2syY3Sw8Lpo1DJD1ynI4kukAX6DLz/view",
+  "scanPreview": "additions/book-drive-c07d6fee87c428d56e00/preview.jpg",
+  "coverAlt": {
+    "en": "Scan of L’étude et la récréation: abécédaire",
+    "ru": "Скан издания «L’étude et la récréation: abécédaire»"
+  }
+}

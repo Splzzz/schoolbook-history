@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-57558660c9712cdb0f50",
+  "title": "Nouvelle méthode de lecture",
+  "authors": [
+    "A. B."
+  ],
+  "year": "1843",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "Saint-Étienne",
+  "publisher": "publication E.-J. Constantin et Cie, imprimerie et lithographie de R. Pichon",
+  "bibliography": "Nouvelle méthode de lecture, applicable à tous les modes d'enseignement, avec laquelle on obtientautant de progrèsendeuxmoisqu'onpeutenobtenirenquatre avec la plupart des autres les plus renomméessuivie de lecture courante / A. B. – Saint-Étienne: publication E.-J. Constantin et Cie, imprimerie et lithographie de R. Pichon, 1843. – 35 p., 1p. ill.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-57558660c9712cdb0f50/preview.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/16cqdnMHQ2bRtlNd-rUExRJgQZepCpmHM/view",
+  "scanPreview": "additions/book-drive-57558660c9712cdb0f50/preview.jpg",
+  "coverAlt": {
+    "en": "Scan of Nouvelle méthode de lecture",
+    "ru": "Скан издания «Nouvelle méthode de lecture»"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-307acee927e9ec2842e6",
+  "title": "Neues ABC Buchstabir- und Lesebuch",
+  "authors": [],
+  "year": "1877",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Münster",
+  "publisher": "In der Alchendorffichen Buchhandlung",
+  "bibliography": "Neues ABC Buchstabieren und Lesebuch nach der im hochstifte Münster eingefürten Gebracht. – Münster: In der Alchendorffichen Buchhandlung, 1877. – 32 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-307acee927e9ec2842e6/preview.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1-l5bah7ZfkqtWipMl9KyeRRgBaV2mg6v/view",
+  "scanPreview": "additions/book-drive-307acee927e9ec2842e6/preview.jpg",
+  "coverAlt": {
+    "en": "Scan of Neues ABC Buchstabir- und Lesebuch",
+    "ru": "Скан издания «Neues ABC Buchstabir- und Lesebuch»"
+  }
+}

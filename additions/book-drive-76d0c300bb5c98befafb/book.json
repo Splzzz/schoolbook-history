@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-76d0c300bb5c98befafb",
+  "title": "Товарищ: азбука",
+  "authors": [
+    "Зюкова П. А."
+  ],
+  "year": "1903",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Ред. журн. «Всходы»",
+  "bibliography": "Зюкова П. А.Товарищ: азбука для обучения чтению и письму. – Санкт-Петербург: Ред. журн. «Всходы», 1903. – 52 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-76d0c300bb5c98befafb/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1knRYK11gFXMxPTi485jzib8WI3HqTWN-/view",
+  "scanPreview": "additions/book-drive-76d0c300bb5c98befafb/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Товарищ: азбука",
+    "ru": "Скан издания «Товарищ: азбука»"
+  }
+}

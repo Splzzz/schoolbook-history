@@ -1,0 +1,25 @@
+{
+  "id": "book-drive-e9c83bac7d787bb7d0a2",
+  "title": "Букварь для эстонских школ",
+  "authors": [
+    "Костин Н."
+  ],
+  "year": "1935",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [],
+  "place": "Москва",
+  "publisher": "Учпедгиз",
+  "bibliography": "Костин Н. Букварь для эстонских школ / Н. Костин, Э. Лемберг, А. Шпильвель. – Москва: Учпедгиз, 1935. – 74 с., 15 с. табл.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-e9c83bac7d787bb7d0a2/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1CyTBmu2nXl19SR3Nn0XhH-NeCBR4Qp-J/view",
+  "scanPreview": "additions/book-drive-e9c83bac7d787bb7d0a2/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь для эстонских школ",
+    "ru": "Скан издания «Букварь для эстонских школ»"
+  }
+}

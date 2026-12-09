@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-cf8aa01ac351895c31d5",
+  "title": "История СССР 3-4 кл",
+  "authors": [],
+  "year": "1938",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Учпедгиз",
+  "bibliography": "История СССР: Краткий курс: Учебник для 3 и 4 классов: Одобрен Всес. правительств. комиссией / Под ред. проф. А. В. Шестакова. – Москва: Учпедгиз, 1938. – 220 с., 9 вкл. л. портр., карт.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-cf8aa01ac351895c31d5/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/16Yl3R1RplSFIJppa6nq64iFej2Ti2lkg/view",
+  "scanPreview": "additions/book-drive-cf8aa01ac351895c31d5/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of История СССР 3-4 кл",
+    "ru": "Скан издания «История СССР 3-4 кл»"
+  }
+}

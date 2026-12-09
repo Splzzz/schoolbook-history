@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-889025d4771d5b392685",
+  "title": "Началное учение",
+  "authors": [],
+  "year": "1669",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Началное учение хотящим учитися книг божественнаго писания. – Б.м., 1669. – 8 л.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-889025d4771d5b392685/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1jHFjYp1F158iKtiZaaiwvxpz4Uy36G2O/view",
+  "scanPreview": "additions/book-drive-889025d4771d5b392685/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Началное учение",
+    "ru": "Скан издания «Началное учение»"
+  }
+}

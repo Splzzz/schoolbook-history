@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-ae3ec49415ce1f8bced1",
+  "title": "Zweites Sprachbüchlein für Schweizerische Elementarschulen",
+  "authors": [
+    "H. R. Rüegg"
+  ],
+  "year": "1880",
+  "country": {
+    "ru": "Чехия",
+    "en": "Czechia"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Zürich",
+  "publisher": "Orell Füßli & Co.",
+  "bibliography": "Rüegg H. R. Zweites Sprachbüchlein für Schweizerische Elementarschulen / H. R. Rüegg. – Zürich: Verlag von Orell Füßli&Co, 1880. – 136 s.",
+  "keywords": [],
+  "pdf": "",
+  "cloudUrl": "https://drive.google.com/file/d/1hhOYg5_P6ILe7ROyo5uaMp1iwv2jSQAf/view",
+  "cover": "additions/book-drive-ae3ec49415ce1f8bced1/copy.jpg",
+  "scanPreview": "additions/book-drive-ae3ec49415ce1f8bced1/copy.jpg",
+  "coverAlt": {
+    "ru": "Изображение издания «Zweites Sprachbüchlein für Schweizerische Elementarschulen»",
+    "en": "Image from Zweites Sprachbüchlein für Schweizerische Elementarschulen"
+  }
+}

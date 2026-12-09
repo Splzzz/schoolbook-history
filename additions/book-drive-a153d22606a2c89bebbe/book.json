@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-a153d22606a2c89bebbe",
+  "title": "Азбука для народных школ",
+  "authors": [
+    "Кренке В. Д."
+  ],
+  "year": "1880",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "кн. маг. «Новое время»",
+  "bibliography": "Кренке В. Д. Азбука для народных школ с наставлением для учителя / В.Д. Кренке. – Санкт-Петербург: кн. маг. «Новое время», 1880. – 32 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-a153d22606a2c89bebbe/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/12IHo71CO-dhSpf_PJueZnc7HHUwwaiZN/view",
+  "scanPreview": "additions/book-drive-a153d22606a2c89bebbe/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Азбука для народных школ",
+    "ru": "Скан издания «Азбука для народных школ»"
+  }
+}

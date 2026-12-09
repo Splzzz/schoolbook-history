@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-7ed73ba2f942cc5f9652",
+  "title": "Elementarz",
+  "authors": [
+    "Falski M."
+  ],
+  "year": "1937",
+  "country": {
+    "ru": "Польша",
+    "en": "Poland"
+  },
+  "languages": [
+    {
+      "ru": "Польский",
+      "en": "Polish"
+    }
+  ],
+  "place": "Lwów-Warszawa",
+  "publisher": "Książnica-Atlas",
+  "bibliography": "Falski M. Elementarz dla 1 klasy szkół powszechnych wiejskich. Z rysunkami Jana Miklaszewskiego. – Lwów-Warszawa: Książnica-Atlas, 1937. – 159 S.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-7ed73ba2f942cc5f9652/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1HwxeLR_Fp4o24BDkzo1WPrlFOY-v4UGh/view",
+  "scanPreview": "additions/book-drive-7ed73ba2f942cc5f9652/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Elementarz",
+    "ru": "Скан издания «Elementarz»"
+  }
+}

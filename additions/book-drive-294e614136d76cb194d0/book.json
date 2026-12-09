@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-294e614136d76cb194d0",
+  "title": "Букварь",
+  "authors": [
+    "Васильев Н. В."
+  ],
+  "year": "1911",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "[Изд. В. В. Думнова под фирмою «Наследники братьев Салаевых»]",
+  "bibliography": "Васильев Н. В. Букварь «Наше слово» для классного и домашнего обучения письму и чтению / сост. Н. В. Васильев. – Москва: [Изд. В. В. Думнова под фирмою «Наследники братьев Салаевых»], 1911. – 63 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-294e614136d76cb194d0/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1kq6sv2wveBP-sV4Hqy2cpqLSsHwE13Gm/view",
+  "scanPreview": "additions/book-drive-294e614136d76cb194d0/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь",
+    "ru": "Скан издания «Букварь»"
+  }
+}

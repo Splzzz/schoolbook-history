@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-47cc9b13b1a4ba04099a",
+  "title": "Ключ к задачам",
+  "authors": [
+    "Греч Н. И."
+  ],
+  "year": "1843",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Греч Н.И. Ключ к решению задач, содержащихся в руководстве к изучению Русской грамматики, Н. Греча. / Н. Греч. Санкт-Петербург: 1843. – 172 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-47cc9b13b1a4ba04099a/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1s4VzieB7OmMcKbaU-9NX6_IYsovuNT29/preview",
+  "scanPreview": "additions/book-drive-47cc9b13b1a4ba04099a/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Ключ к задачам",
+    "ru": "Скан издания «Ключ к задачам»"
+  }
+}

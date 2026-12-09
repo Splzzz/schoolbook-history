@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-ef2d68bcf8fac48d102e",
+  "title": "The Comprehensive Method of Teaching Reading",
+  "authors": [
+    "Gordon E. K."
+  ],
+  "year": "1910",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "Boston, New York, Chicago",
+  "publisher": "D.C. Heath & Co",
+  "bibliography": "Gordon E. K.The Comprehensive Method of Teaching Reading. Book one: first five month / Emma K. Gordon. – Boston, New York, Chicago: D.C. Heath & Co, 1910. – xlii, 102 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-ef2d68bcf8fac48d102e/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1S8di5Cmv8m75U2g8GTSYXVdlB_NYaASJ/view",
+  "scanPreview": "additions/book-drive-ef2d68bcf8fac48d102e/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The Comprehensive Method of Teaching Reading",
+    "ru": "Скан издания «The Comprehensive Method of Teaching Reading»"
+  }
+}

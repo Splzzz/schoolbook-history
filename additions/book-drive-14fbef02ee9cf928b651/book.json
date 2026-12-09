@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-14fbef02ee9cf928b651",
+  "title": "Русский букварь",
+  "authors": [
+    "Сатаров В. Н."
+  ],
+  "year": "1910",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Т-во И. Д. Сытина",
+  "bibliography": "Сатаров В. Н. Русский букварь для совместного обучения чтению и письму: с рис. в тексте, образцами письма и материалом для самостоят. работ: особым отд. Учен. Ком. М-ва Нар. Просвещения допущен к клас. употреблению в нач. нар. училищах / сост. В. Н. Сатаров. – Изд. 7-е. – Москва: Т-во И. Д. Сытина,1910. – 72 с., 1 л. разрезной азбуки.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-14fbef02ee9cf928b651/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1OCki5TXx7yjYfHKfBROvRnioV92-BGYC/view",
+  "scanPreview": "additions/book-drive-14fbef02ee9cf928b651/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Русский букварь",
+    "ru": "Скан издания «Русский букварь»"
+  }
+}

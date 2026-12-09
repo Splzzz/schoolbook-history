@@ -1,0 +1,31 @@
+{
+  "id": "book-drive-fb0d2f7606c1d71e8ac2",
+  "title": "Букварь",
+  "authors": [
+    "Ананьин В. И.",
+    "Чукаев Н."
+  ],
+  "year": "1918",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "т-во И. Д. Сытин",
+  "bibliography": "Ананьин В.И., Чукаев Н. Букварь для классного и домашнего обучения чтению и письму / Сост. В. Ананьин, Н. Чукаев. – 2-е изд., испр. и доп. – Москва: т-во И. Д. Сытин, 1918. – 58 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-fb0d2f7606c1d71e8ac2/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1BOTNhXJe0ZO8Xdov8gkbw9N7vTdCH0r7/view",
+  "scanPreview": "additions/book-drive-fb0d2f7606c1d71e8ac2/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь",
+    "ru": "Скан издания «Букварь»"
+  }
+}

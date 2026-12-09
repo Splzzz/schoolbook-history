@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-be42776f89525094471f",
+  "title": "Первый шаг",
+  "authors": [
+    "Вахтеров В. П."
+  ],
+  "year": "1923",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Орел",
+  "publisher": "Красная книга",
+  "bibliography": "Вахтеров В. П. Первый шаг: Букварь для чтения и письма / В. П. Вахтеров. – Изд. испр. – Орел: Красная книга, 1923. – 31 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-be42776f89525094471f/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1nvdsZ4axBiS_CZmq2a-QiIGxHaNYPmtP/view",
+  "scanPreview": "additions/book-drive-be42776f89525094471f/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Первый шаг",
+    "ru": "Скан издания «Первый шаг»"
+  }
+}

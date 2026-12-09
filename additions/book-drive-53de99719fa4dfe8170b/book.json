@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-53de99719fa4dfe8170b",
+  "title": "Lesebuch für die Unterklassen Schweizerischer Volksschulen. Zweiter Teil",
+  "authors": [
+    "Herold Eberhard"
+  ],
+  "year": "1888",
+  "country": {
+    "ru": "Чехия",
+    "en": "Czechia"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Zürich",
+  "publisher": "Friedrich Schultheiß",
+  "bibliography": "Eberhard H. Lesebuch für die Unterklassen Schweizerischer Volksschulen. Zweiter Teil / Herold Eberhard. – Zürich: Drück und Verlag von Friedrich Schultheiß, 1888. – 109 s.",
+  "keywords": [],
+  "pdf": "",
+  "cloudUrl": "https://drive.google.com/file/d/18iCQR9Wpjw3WaM5wCoxK7JuDiVR4v_lp/view",
+  "cover": "additions/book-drive-53de99719fa4dfe8170b/copy.jpg",
+  "scanPreview": "additions/book-drive-53de99719fa4dfe8170b/copy.jpg",
+  "coverAlt": {
+    "ru": "Изображение издания «Lesebuch für die Unterklassen Schweizerischer Volksschulen. Zweiter Teil»",
+    "en": "Image from Lesebuch für die Unterklassen Schweizerischer Volksschulen. Zweiter Teil"
+  }
+}

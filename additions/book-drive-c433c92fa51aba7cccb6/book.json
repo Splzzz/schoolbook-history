@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-c433c92fa51aba7cccb6",
+  "title": "Общая реторика",
+  "authors": [
+    "Кошанский Н."
+  ],
+  "year": "1830",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Тип. При Императорской Академии Наук",
+  "bibliography": "Кошанский Н. Общая реторика Н. Кошанского / Н. Кошанский. – Санкт-Петербург: Тип. При Императорской Академии Наук, 1830. – 125 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-c433c92fa51aba7cccb6/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1onuIFAfg61u4vvjnMp5XBDdEZwweida3/preview",
+  "scanPreview": "additions/book-drive-c433c92fa51aba7cccb6/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Общая реторика",
+    "ru": "Скан издания «Общая реторика»"
+  }
+}

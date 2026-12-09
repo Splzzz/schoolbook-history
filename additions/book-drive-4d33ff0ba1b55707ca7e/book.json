@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-4d33ff0ba1b55707ca7e",
+  "title": "Graded literature readers. First book",
+  "authors": [],
+  "year": "1899",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "New York",
+  "publisher": "Maynard Merrill & Co",
+  "bibliography": "Graded literature readers. First book / Ed. H.P. Judson, I.C. Bender. – New York: Maynard Merrill & Co, 1899. – 128 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-4d33ff0ba1b55707ca7e/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/176X0XpoPJba62jbu-5nND8Rq0Wa9kgf1/view",
+  "scanPreview": "additions/book-drive-4d33ff0ba1b55707ca7e/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Graded literature readers. First book",
+    "ru": "Скан издания «Graded literature readers. First book»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-4f684b62c345c4860923",
+  "title": "A new guide to the English tongue",
+  "authors": [
+    "Thomas Dilworth"
+  ],
+  "year": "1793",
+  "country": {
+    "ru": "Великобритания",
+    "en": "Great Britain"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "London",
+  "publisher": "printed and sold by Richard and Henry Causton",
+  "bibliography": "Dilworth Thomas A new guide to the English tongue: in 5 parts / Th. Dilworth. – London: printed and sold by Richard and Henry Causton, 1793. – 180 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-4f684b62c345c4860923/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1MNERgoWoxg3FABgT-BTjHLGsIhTQueKT/view",
+  "scanPreview": "additions/book-drive-4f684b62c345c4860923/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of A new guide to the English tongue",
+    "ru": "Скан издания «A new guide to the English tongue»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-03d41762921aad67d31a",
+  "title": "Букварь",
+  "authors": [
+    "Попов К. Н."
+  ],
+  "year": "1937",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Учпедгиз",
+  "bibliography": "Попов К. Н. Букварь. Макет / К. Н. Попов. – Москва: Учпедгиз, 1937. – 120 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-03d41762921aad67d31a/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1ty1ED0Ub746o4xdsLf6hGg7B4PH9Tfes/view",
+  "scanPreview": "additions/book-drive-03d41762921aad67d31a/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь",
+    "ru": "Скан издания «Букварь»"
+  }
+}

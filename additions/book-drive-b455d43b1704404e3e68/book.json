@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-b455d43b1704404e3e68",
+  "title": "First Eclectic Reader",
+  "authors": [
+    "McGuffey W. H."
+  ],
+  "year": "1920",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "New York",
+  "publisher": "John Wiley & Sons",
+  "bibliography": "McGuffey W.H. First Eclectic Reader. Revised Edition / W.H. McGuffey. – New York: John Wiley & Sons, 1920. – 96 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-b455d43b1704404e3e68/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1HVmFRBuY7cgNj3T5EGVZTDhdiCqhrRYq/view",
+  "scanPreview": "additions/book-drive-b455d43b1704404e3e68/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of First Eclectic Reader",
+    "ru": "Скан издания «First Eclectic Reader»"
+  }
+}

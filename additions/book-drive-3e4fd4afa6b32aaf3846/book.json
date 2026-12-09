@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-3e4fd4afa6b32aaf3846",
+  "title": "The Alphabet of Old Friends",
+  "authors": [
+    "Crane W."
+  ],
+  "year": "[1875]",
+  "country": {
+    "ru": "Великобритания",
+    "en": "Great Britain"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "London, New York",
+  "publisher": "George Routledge and Sons",
+  "bibliography": "Crane W. The Alphabet of Old Friends / Walter Crane. – London, New York: George Routledge and Sons, [1875]. – 6 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-3e4fd4afa6b32aaf3846/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/13xFx3jLoS5KWWURVHIZXIMi9zDlI2xud/view",
+  "scanPreview": "additions/book-drive-3e4fd4afa6b32aaf3846/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The Alphabet of Old Friends",
+    "ru": "Скан издания «The Alphabet of Old Friends»"
+  }
+}

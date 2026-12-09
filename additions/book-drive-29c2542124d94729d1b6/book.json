@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-29c2542124d94729d1b6",
+  "title": "Fibel (fragment)",
+  "authors": [
+    "Kindervater J."
+  ],
+  "year": "1921",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Braunschweig",
+  "publisher": "G. Wollermann",
+  "bibliography": "Kindervater J. Fibel Auf Grund des vereinigten Anschauungs., Sprech-, Schreib- und Leseunterrichts und der Phonetik für Niedersachsen bearbeitet von J. Kindervater. Ausgabe B. Gemischte Schreiblesemethode / J. Kindervater. – Braunschweig: G. Wollermann, 1921. – 120 s. (fragment)",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-29c2542124d94729d1b6/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/14CQ1asXQ8bcR9iyvW-7nXpHH97hp_Z0O/view",
+  "scanPreview": "additions/book-drive-29c2542124d94729d1b6/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Fibel (fragment)",
+    "ru": "Скан издания «Fibel (fragment)»"
+  }
+}

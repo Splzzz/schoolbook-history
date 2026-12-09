@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-2aa23fa97235e7549723",
+  "title": "Русская азбука",
+  "authors": [],
+  "year": "1865",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "тип. Ю. Штауфа",
+  "bibliography": "Русская азбука, составленная по легчайшей методе. – Санкт-Петербург: тип. Ю. Штауфа, 1865. – 65с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-2aa23fa97235e7549723/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1B2_OMChPVlZVcrKAzH2r9C9OjKf8FOOm/view",
+  "scanPreview": "additions/book-drive-2aa23fa97235e7549723/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Русская азбука",
+    "ru": "Скан издания «Русская азбука»"
+  }
+}

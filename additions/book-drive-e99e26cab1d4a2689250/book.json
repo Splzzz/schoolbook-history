@@ -1,0 +1,34 @@
+{
+  "id": "book-drive-e99e26cab1d4a2689250",
+  "title": "Новый русский букварь",
+  "authors": [
+    "Флеров В. А."
+  ],
+  "year": "1917",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    },
+    {
+      "ru": "Церковнославянский",
+      "en": "Church Slavonic"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "изд. автора",
+  "bibliography": "Флеров В. А. Новый русский букварь для обучения чтению и письму применительно к \"Новому способу обучения слиянию звуков\" того же автора: с рис., прописями, самостоятельными работами, церковно-славянским чтением и разрезной азбукой. / сост. В.А.Флеров – Изд. 26-е – Москва: изд. автора, 1917. – 64 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-e99e26cab1d4a2689250/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1VdG9gLl8njO5IQx4HlJjcel5B9jYdiNh/view",
+  "scanPreview": "additions/book-drive-e99e26cab1d4a2689250/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Новый русский букварь",
+    "ru": "Скан издания «Новый русский букварь»"
+  }
+}

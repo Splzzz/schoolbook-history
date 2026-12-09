@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-978a4a9e059901b7881a",
+  "title": "Орфографическая пропись. Выпуск 1",
+  "authors": [
+    "Зачиняев А. В."
+  ],
+  "year": "1911",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "«Новая школа»",
+  "bibliography": "Зачиняев А. В. Орфографическая пропись. Выпуск 1 / А. В. Зачиняев. – Изд. 4-е – Санкт-Петербург: «Новая школа», 1911. – 48 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-978a4a9e059901b7881a/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1XxTykIbgwl-Np9he81F6uSfNDC1u7zo6/view",
+  "scanPreview": "additions/book-drive-978a4a9e059901b7881a/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Орфографическая пропись. Выпуск 1",
+    "ru": "Скан издания «Орфографическая пропись. Выпуск 1»"
+  }
+}

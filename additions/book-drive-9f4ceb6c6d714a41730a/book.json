@@ -1,0 +1,32 @@
+{
+  "id": "book-drive-9f4ceb6c6d714a41730a",
+  "title": "Букварь гражданский и церковный",
+  "authors": [],
+  "year": "1866",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    },
+    {
+      "ru": "Церковнославянский",
+      "en": "Church Slavonic"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Общество распространения полезных книг",
+  "bibliography": "Букварь гражданский и церковный: С прил. молитв, статей для чтения, кратких сведений о России и прописей. – Москва: Общество распространения полезных книг, 1866. – 216 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-9f4ceb6c6d714a41730a/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1-KMH8vkTaFefAz8qG7regURGJxQEkR3e/view",
+  "scanPreview": "additions/book-drive-9f4ceb6c6d714a41730a/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь гражданский и церковный",
+    "ru": "Скан издания «Букварь гражданский и церковный»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-69137ed94b8e60080979",
+  "title": "Букварь",
+  "authors": [
+    "Фортунатова Е. Я."
+  ],
+  "year": "1935",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Учпедгиз",
+  "bibliography": "Фортунатова Е. Я. Букварь / Е. Я. Фортунатова, Л. Шлегер; пер.: В. С. Баюскин; ил.: М. М. Михаэлис, А. Н. Комаров, К. В. Кузнецов. – Изд. 3-е. – Москва: Учпедгиз, 1935. – 64 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-69137ed94b8e60080979/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1NFsm9MNQSF-bdEatVwncY1sqs2u5-WIW/view",
+  "scanPreview": "additions/book-drive-69137ed94b8e60080979/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь",
+    "ru": "Скан издания «Букварь»"
+  }
+}

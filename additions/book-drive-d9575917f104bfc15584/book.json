@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-d9575917f104bfc15584",
+  "title": "The Infant School",
+  "authors": [],
+  "year": "1829",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "New York",
+  "publisher": "A.W. Corey",
+  "bibliography": "The Infant School and Nursery Hymn Book: Being a Collection of Hymns, Original and Selected; with an Analysis of Each, Designed to Assist Mothers and Teachers in Developing the Infant Mind; to which are Added, Moral Songs and Pieces for Recitation. The Whole Adapted to the Capacity of Children Under Seven Years. – New York: A.W. Corey, 1829. – 125 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-d9575917f104bfc15584/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1UEhj2HsRSqa2hyJgLkrd_U16RHcU6sLM/view",
+  "scanPreview": "additions/book-drive-d9575917f104bfc15584/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The Infant School",
+    "ru": "Скан издания «The Infant School»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-24513f3e7bdc8206f7c0",
+  "title": "Lesebuch für die dritte Bildungsstufe der schweizerischen allgemeinen Volksschule. Erstes Heft",
+  "authors": [
+    "Thomas Scherr"
+  ],
+  "year": "1849",
+  "country": {
+    "ru": "Чехия",
+    "en": "Czechia"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Zürich",
+  "publisher": "Orell, Füßli und Comp.",
+  "bibliography": "Scherr, Thomas. Lesebuch für die dritte Bildungsstufe der schweizerischen allgemeinen Volksschule (Repetir- und Ergänzungsschule). Erstes Heft. – Zürich: Orell, Füßli und Comp., 1849.",
+  "keywords": [],
+  "pdf": "",
+  "cloudUrl": "https://drive.google.com/file/d/1EvOAd_LmMmjUBDViXgUKJ_O1I3zrXUEE/preview",
+  "cover": "additions/book-drive-24513f3e7bdc8206f7c0/copy.jpg",
+  "scanPreview": "additions/book-drive-24513f3e7bdc8206f7c0/copy.jpg",
+  "coverAlt": {
+    "ru": "Изображение издания «Lesebuch für die dritte Bildungsstufe der schweizerischen allgemeinen Volksschule. Erstes Heft»",
+    "en": "Image from Lesebuch für die dritte Bildungsstufe der schweizerischen allgemeinen Volksschule. Erstes Heft"
+  }
+}

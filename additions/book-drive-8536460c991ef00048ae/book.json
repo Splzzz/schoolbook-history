@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-8536460c991ef00048ae",
+  "title": "Boy and Girl Heroes",
+  "authors": [
+    "Farmer F. V."
+  ],
+  "year": "1912",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "New York",
+  "publisher": "The Macmillan Company",
+  "bibliography": "Farmer F. V. Boy and Girl Heroes / Florence Virginia Farmer. – New York: The Macmillan Company, 1912. – 137 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-8536460c991ef00048ae/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/10FBXpOTOOVUf4oq-D2QVhflYg2WCXBYU/view",
+  "scanPreview": "additions/book-drive-8536460c991ef00048ae/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Boy and Girl Heroes",
+    "ru": "Скан издания «Boy and Girl Heroes»"
+  }
+}

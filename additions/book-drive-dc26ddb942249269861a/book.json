@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-dc26ddb942249269861a",
+  "title": "Новая русская азбука",
+  "authors": [
+    "Гурин Е."
+  ],
+  "year": "1891",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Полтава",
+  "publisher": "Тип. Губ. правления",
+  "bibliography": "Гурин Е. Новая русская азбука для малого и старого / Е. Гурин. – Полтава: Тип. Губ. правления, 1891. – VI, 30 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-dc26ddb942249269861a/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1kNaOUuhVCT13EGvQG9-Iig0QjqpV28_v/view",
+  "scanPreview": "additions/book-drive-dc26ddb942249269861a/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Новая русская азбука",
+    "ru": "Скан издания «Новая русская азбука»"
+  }
+}

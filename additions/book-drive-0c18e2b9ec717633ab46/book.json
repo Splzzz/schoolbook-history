@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-0c18e2b9ec717633ab46",
+  "title": "Елка. Ч. 2",
+  "authors": [
+    "Дараган А. М."
+  ],
+  "year": "1874",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "изд. М. О. Вольф",
+  "bibliography": "Дараган А. М. Елка. Подарок на Рождество. Ч. 2. Восемнадцать уроков постепенного чтения для начинающих. – Изд. 6-е, испр. – Санкт-Петербург: изд. М. О. Вольф, 1874. – 155с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-0c18e2b9ec717633ab46/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1Sft-S4toc6d8w9gc8CnyOYk2RwGo2oth/preview",
+  "scanPreview": "additions/book-drive-0c18e2b9ec717633ab46/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Елка. Ч. 2",
+    "ru": "Скан издания «Елка. Ч. 2»"
+  }
+}

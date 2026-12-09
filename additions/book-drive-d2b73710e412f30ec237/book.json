@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-d2b73710e412f30ec237",
+  "title": "Kleiner deutscher Sprach-Katechismus",
+  "authors": [
+    "Engelbrecht A. E."
+  ],
+  "year": "1834",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "München",
+  "publisher": "George Jr. Gauer",
+  "bibliography": "Engelbrecht A. E. Kleiner deutscher Sprach-Katechismus: mit einer Anweisung und Rechtschreibung, zum Schul- und Privat-Unterrichte / Augustin Edmund Engelbrecht. – München: George Jr. Gauer, 1834. – IV, 116 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-d2b73710e412f30ec237/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1_jLZhUZ5hpmTeegakrxdKsJuFgLq6c0f/view",
+  "scanPreview": "additions/book-drive-d2b73710e412f30ec237/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Kleiner deutscher Sprach-Katechismus",
+    "ru": "Скан издания «Kleiner deutscher Sprach-Katechismus»"
+  }
+}

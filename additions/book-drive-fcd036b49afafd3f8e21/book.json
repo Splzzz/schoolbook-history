@@ -1,0 +1,25 @@
+{
+  "id": "book-drive-fcd036b49afafd3f8e21",
+  "title": "Первое учение отрокам",
+  "authors": [
+    "Феофан Прокопович"
+  ],
+  "year": "1723",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [],
+  "place": "Санкт-Петербург",
+  "publisher": "Тип. Троицкого Александро-Невского монастыря",
+  "bibliography": "Феофан [Прокопович] Первое учение отрокам в нем же буквы и слоги, а также: краткое толкование законного десятисловия, молитвы Господни, символа веры, и девяти блаженств / Феофан Прокопович. – Санкт-Петербург: Тип. Троицкого Александро-Невского монастыря, 1723. – 67 л.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-fcd036b49afafd3f8e21/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1GIA4d6deL8DkDIqEYBVLLjvCDKm7-2vp/preview",
+  "scanPreview": "additions/book-drive-fcd036b49afafd3f8e21/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Первое учение отрокам",
+    "ru": "Скан издания «Первое учение отрокам»"
+  }
+}

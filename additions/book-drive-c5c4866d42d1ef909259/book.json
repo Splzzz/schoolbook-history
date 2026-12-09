@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-c5c4866d42d1ef909259",
+  "title": "Азбука-творчество",
+  "authors": [
+    "Зачиняев А. И."
+  ],
+  "year": "1910",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Cанкт-Петербург",
+  "publisher": "Новая школа [Тип. т-ва А. Ф. Маркс.]",
+  "bibliography": "Зачиняев А. И. Азбука-творчество / сост. А. Зачиняев; рис. И. Я. Билибина, А. Л. Пятигорского и др.]. – Cанкт-Петербург: Новая школа [Тип. т-ва А. Ф. Маркс.], 1910. – 9 л. (Психологическая система обучения)",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-c5c4866d42d1ef909259/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/162bQMs0bw0W2F6oxUaCQPPInMRW54OM6/view",
+  "scanPreview": "additions/book-drive-c5c4866d42d1ef909259/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Азбука-творчество",
+    "ru": "Скан издания «Азбука-творчество»"
+  }
+}

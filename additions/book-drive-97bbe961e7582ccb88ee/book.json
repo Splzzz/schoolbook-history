@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-97bbe961e7582ccb88ee",
+  "title": "Новая русская канвовая азбука",
+  "authors": [],
+  "year": "1893",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "[Изд. т-ва И. Д. Сытина]",
+  "bibliography": "Новая русская канвовая азбука и монограммы. – Москва: [Изд. т-ва И. Д. Сытина], 1893. – 25 л. : ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-97bbe961e7582ccb88ee/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/15c8i2N4_wJiF5Ni_6Ncu8P0x0Cj6jEZO/view",
+  "scanPreview": "additions/book-drive-97bbe961e7582ccb88ee/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Новая русская канвовая азбука",
+    "ru": "Скан издания «Новая русская канвовая азбука»"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-f89b1add7c242bae7bae",
+  "title": "Новый букварь",
+  "authors": [],
+  "year": "1775",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "СПб.",
+  "publisher": "Типография Морского шляхетного кадетского корпуса",
+  "bibliography": "Новый российский букварь с краткими нравоучениями и повестями. Печатан иждивением книгопродавца К.В. Миллера. – СПб.: Типография Морского шляхетного кадетского корпуса, 1775. – 79 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-f89b1add7c242bae7bae/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/194_UQKJLJkSzdT_ce0oUCCyOiz6_n7gO/view",
+  "scanPreview": "additions/book-drive-f89b1add7c242bae7bae/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Новый букварь",
+    "ru": "Скан издания «Новый букварь»"
+  }
+}

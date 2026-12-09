@@ -1,0 +1,32 @@
+{
+  "id": "book-drive-5a4310a6210e766af642",
+  "title": "Новая деревня",
+  "authors": [
+    "В. И. Волынская",
+    "Е. Е. Соловьева",
+    "А. М. Смирнова"
+  ],
+  "year": "1925",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва; Ленинград",
+  "publisher": "Гос. изд-во",
+  "bibliography": "Новая деревня: Книга для чтения в 1 группе сельской школы / Сост. В. И. Волынская, Е. Е. Соловьева, А. М. Смирнова [и др.]. – Москва; Ленинград: Гос. изд-во, 1925. – 240 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-5a4310a6210e766af642/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1I1VzVgxsApJ6YS2HzVWSoYfQDL74GOB8/view",
+  "scanPreview": "additions/book-drive-5a4310a6210e766af642/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Новая деревня",
+    "ru": "Скан издания «Новая деревня»"
+  }
+}

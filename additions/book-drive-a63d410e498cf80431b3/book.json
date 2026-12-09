@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-a63d410e498cf80431b3",
+  "title": "Русский букварь",
+  "authors": [
+    "Воскресенская А. И."
+  ],
+  "year": "1940",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Алма-Ата",
+  "publisher": "Казгосиздат",
+  "bibliography": "Воскресенская А.И. Русский букварь для казахских школ. 1-й год обучения / А.И. Воскресенская, Г.А. Шумейко. – Изд. 3-е, испр. и доп. – Алма-Ата: Казгосиздат, 1940. – 116 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-a63d410e498cf80431b3/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1c_5D9NXXu0eeJISMne2NQWcEG8l9rtJI/view",
+  "scanPreview": "additions/book-drive-a63d410e498cf80431b3/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Русский букварь",
+    "ru": "Скан издания «Русский букварь»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-2a0634422433184a3611",
+  "title": "Comly's spelling and reading book",
+  "authors": [
+    "John Comly"
+  ],
+  "year": "1856",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "Philadelphia",
+  "publisher": "Uriah Hunt & Son",
+  "bibliography": "Comly John Comly's spelling and reading book. With notes for parents and teachers adapted to the USE of public schools, and private of family instraction. – Philadelphia: Uriah Hunt & Son, 1856. – 170 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-2a0634422433184a3611/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1rhhOvvhqlBRTYPZpacBgeAkP1oFWfr61/view",
+  "scanPreview": "additions/book-drive-2a0634422433184a3611/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Comly's spelling and reading book",
+    "ru": "Скан издания «Comly's spelling and reading book»"
+  }
+}

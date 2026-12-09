@@ -1,0 +1,34 @@
+{
+  "id": "book-drive-8b8e0ab7f36c8e069f71",
+  "title": "Книга для классного чтения",
+  "authors": [
+    "Баранов А."
+  ],
+  "year": "1907",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    },
+    {
+      "ru": "Чувашский",
+      "en": "Chuvash"
+    }
+  ],
+  "place": "Симбирск",
+  "publisher": "Губернская тип.",
+  "bibliography": "Баранов А. Книга для классного чтения в начальных школах А. Баранова. На чувашском языке / А. Баранов. – Симбирск: Губернская тип., 1907. – II, 267 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-8b8e0ab7f36c8e069f71/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1L7ANvRNTu0gGdcjfiewlAKgsba_jklvO/view",
+  "scanPreview": "additions/book-drive-8b8e0ab7f36c8e069f71/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Книга для классного чтения",
+    "ru": "Скан издания «Книга для классного чтения»"
+  }
+}

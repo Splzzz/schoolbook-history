@@ -1,0 +1,37 @@
+{
+  "id": "book-drive-9454981215ae0f7fd0ea",
+  "title": "Книга для чтения 3 кл.",
+  "authors": [
+    "Е. Е. Соловьева",
+    "В. И. Волынская",
+    "О. Г. Иванова",
+    "А. А. Канарская",
+    "Л. А. Карпинская",
+    "Т. Н. Попова",
+    "М. М. Топор",
+    "Н. Н. Щепетова"
+  ],
+  "year": "1938",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Учпедгиз",
+  "bibliography": "Книга для чтения: для 3-го кл. нач. шк. / Е. Е. Соловьева, В. И. Волынская, О. Г. Иванова, А. А. Канарская, Л. А. Карпинская, Т. Н. Попова, М. М. Топор, Н. Н. Щепетова. – Москва: Учпедгиз, 1938. – 96 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-9454981215ae0f7fd0ea/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1O1orIjQp2wc-fZpeUiS-v3TvcwpxJ9KC/preview",
+  "scanPreview": "additions/book-drive-9454981215ae0f7fd0ea/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Книга для чтения 3 кл.",
+    "ru": "Скан издания «Книга для чтения 3 кл.»"
+  }
+}

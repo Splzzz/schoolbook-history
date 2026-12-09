@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-b2c0bf0c996923753658",
+  "title": "Новая азбука",
+  "authors": [
+    "Толстой Л. Н."
+  ],
+  "year": "1889",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Тип. А.И.Мамонтов и К°",
+  "bibliography": "Толстой Л. Н. Новая азбука Л. Н. Толстого / Л. Н. Толстой. – Изд. 15-е. – Москва: Тип. А.И.Мамонтов и К°, 1889. – 95 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-b2c0bf0c996923753658/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1CK84f-_g-Nyekb_Ngk93lIqhe5mTCf_y/view",
+  "scanPreview": "additions/book-drive-b2c0bf0c996923753658/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Новая азбука",
+    "ru": "Скан издания «Новая азбука»"
+  }
+}

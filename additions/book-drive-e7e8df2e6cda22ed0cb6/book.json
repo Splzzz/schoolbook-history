@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-e7e8df2e6cda22ed0cb6",
+  "title": "Родной мирок",
+  "authors": [
+    "Руднев В."
+  ],
+  "year": "1907",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Башмаковы",
+  "bibliography": "Руднев В. Родной мирок: рус. букварь и первая после букваря книжка для чтения : учеб. рук. для первого года обучения в нар. шк. / сост. В. Руднев. – Изд. 21-е, стер. – Санкт-Петербург: Башмаковы, 1907. – 96 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-e7e8df2e6cda22ed0cb6/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/16oJzxNtnW2mb2m2wQ5mHnqlGP5BmyQPb/view",
+  "scanPreview": "additions/book-drive-e7e8df2e6cda22ed0cb6/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Родной мирок",
+    "ru": "Скан издания «Родной мирок»"
+  }
+}

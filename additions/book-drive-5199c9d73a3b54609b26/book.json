@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-5199c9d73a3b54609b26",
+  "title": "Первая зимка",
+  "authors": [
+    "Унковская С. А."
+  ],
+  "year": "1904",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Тип. Н. Я. Стойковой",
+  "bibliography": "Унковская С. А. Первая зимка. Азбука / сост. С. А. Унковская; рис. В. Герлит. – Санкт-Петербург: Тип. Н. Я. Стойковой, 1904. – 48 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-5199c9d73a3b54609b26/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1ggUVQACScxFDJnj84llsV2DqY5PYjNPt/view",
+  "scanPreview": "additions/book-drive-5199c9d73a3b54609b26/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Первая зимка",
+    "ru": "Скан издания «Первая зимка»"
+  }
+}

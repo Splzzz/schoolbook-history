@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-bd72084578b19892702f",
+  "title": "Primer and First Reader",
+  "authors": [
+    "Turner E. A."
+  ],
+  "year": "1885",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "Boston",
+  "publisher": "published by Ginn, Heath & Co, printed by J.S. Cushing & Co.",
+  "bibliography": "Turner E. A. Primer and First Reader / E. A. Turner. – Boston: published by Ginn, Heath & Co, printed by J.S. Cushing & Co., 1885. – 118p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-bd72084578b19892702f/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1P5gW_323AuJ8OCYnQNZPV-YMnYcNBa5t/view",
+  "scanPreview": "additions/book-drive-bd72084578b19892702f/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Primer and First Reader",
+    "ru": "Скан издания «Primer and First Reader»"
+  }
+}

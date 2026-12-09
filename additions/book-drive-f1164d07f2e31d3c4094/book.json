@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-f1164d07f2e31d3c4094",
+  "title": "Свободная Диктовка",
+  "authors": [
+    "Всеволод Флеров"
+  ],
+  "year": "1921",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Берлин",
+  "publisher": "Гос. изд-во РСФСР",
+  "bibliography": "Флеров В. А. Свободная диктовка: Опыт новой постановки письменных работ в школе: С прил. материала для свобод. диктовки творч. характера / Всеволод Флеров. – 6-е изд. – Берлин: Гос. изд-во РСФСР, 1921. – 94, [2] с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-f1164d07f2e31d3c4094/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1pi9O6QPJzSmHteinZk6LecYPZ4m6Nxnv/view",
+  "scanPreview": "additions/book-drive-f1164d07f2e31d3c4094/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Свободная Диктовка",
+    "ru": "Скан издания «Свободная Диктовка»"
+  }
+}

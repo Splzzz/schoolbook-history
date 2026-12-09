@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-80c7648990ff3e143211",
+  "title": "Русская азбука",
+  "authors": [],
+  "year": "1856",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Тип. ведомостей Московских",
+  "bibliography": "Русская азбука в 24 уроках. – Москва: Тип. ведомостей Московских, 1856. – 25 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-80c7648990ff3e143211/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/105-Po46jLUgtDkBd2PF21EZOT90MZCpo/view",
+  "scanPreview": "additions/book-drive-80c7648990ff3e143211/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Русская азбука",
+    "ru": "Скан издания «Русская азбука»"
+  }
+}

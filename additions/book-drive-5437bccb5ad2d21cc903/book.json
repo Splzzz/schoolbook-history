@@ -1,0 +1,32 @@
+{
+  "id": "book-drive-5437bccb5ad2d21cc903",
+  "title": "Cirilica: navodilo za čitanje in pisanje",
+  "authors": [],
+  "year": "1919",
+  "country": {
+    "ru": "Словения",
+    "en": "Slovenia"
+  },
+  "languages": [
+    {
+      "ru": "Словенский",
+      "en": "Slovenian"
+    },
+    {
+      "ru": "Сербский",
+      "en": "Serbian"
+    }
+  ],
+  "place": "Ljubljana",
+  "publisher": "Jugoslovanska knigarna",
+  "bibliography": "Cirilica: navodilo za čitanje in pisanje srbščine v cirilici. – Ljubljana: Jugoslovanska knigarna, 1919. – 31 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-5437bccb5ad2d21cc903/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1_io8oV3FjamO1avN2FEr0JTYShT120Cs/view",
+  "scanPreview": "additions/book-drive-5437bccb5ad2d21cc903/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Cirilica: navodilo za čitanje in pisanje",
+    "ru": "Скан издания «Cirilica: navodilo za čitanje in pisanje»"
+  }
+}

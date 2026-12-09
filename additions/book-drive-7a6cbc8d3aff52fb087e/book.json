@@ -1,0 +1,34 @@
+{
+  "id": "book-drive-7a6cbc8d3aff52fb087e",
+  "title": "Русская азбука в картинках",
+  "authors": [
+    "Кириллов К. М."
+  ],
+  "year": "1930",
+  "country": {
+    "ru": "Польша",
+    "en": "Poland"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    },
+    {
+      "ru": "Польский",
+      "en": "Polish"
+    }
+  ],
+  "place": "Варшава",
+  "publisher": "кн. маг. Л. Индицкого",
+  "bibliography": "Кириллов К.М. Русская азбука в картинках / К.М. Кириллов. – Варшава: кн. маг. Л. Индицкого, 1930. – 64 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-7a6cbc8d3aff52fb087e/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1l8F32spZG_jpRqOJfAQOCjSbg_h08IZK/view",
+  "scanPreview": "additions/book-drive-7a6cbc8d3aff52fb087e/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Русская азбука в картинках",
+    "ru": "Скан издания «Русская азбука в картинках»"
+  }
+}

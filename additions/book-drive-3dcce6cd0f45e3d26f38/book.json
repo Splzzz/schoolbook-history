@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-3dcce6cd0f45e3d26f38",
+  "title": "Детская учебная книжка или новая азбука фрагмент",
+  "authors": [],
+  "year": "1857",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Издание книгопродавца Свешникова",
+  "bibliography": "Детская учебная книжка или новая азбука, составленная из картинок. – Москва: Издание книгопродавца Свешникова, 1857. – 156 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-3dcce6cd0f45e3d26f38/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/19sYjEPaHEb4ksv3uU-mXCYTKm_9wttyM/preview",
+  "scanPreview": "additions/book-drive-3dcce6cd0f45e3d26f38/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Детская учебная книжка или новая азбука фрагмент",
+    "ru": "Скан издания «Детская учебная книжка или новая азбука фрагмент»"
+  }
+}

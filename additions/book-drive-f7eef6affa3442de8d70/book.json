@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-f7eef6affa3442de8d70",
+  "title": "Исследование о риторике",
+  "authors": [
+    "Зеленецкий К. П."
+  ],
+  "year": "1846",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Одесса",
+  "publisher": "Городская тип.",
+  "bibliography": "Зеленецкий К. П. Исследование о риторике. – Одесса: Городская тип., 1846. – 137 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-f7eef6affa3442de8d70/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1xznNv8RjT542EkNd3ZThgz58s0JZPnOT/view",
+  "scanPreview": "additions/book-drive-f7eef6affa3442de8d70/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Исследование о риторике",
+    "ru": "Скан издания «Исследование о риторике»"
+  }
+}

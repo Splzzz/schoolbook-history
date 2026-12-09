@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-11edba1e1abf5d7219ba",
+  "title": "Отечественная история",
+  "authors": [
+    "Титов Ф. И."
+  ],
+  "year": "1914",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Училищный Совет при Святейшем Синоде",
+  "bibliography": "Титов Ф. И. Отечественная история церковная и гражданская : составлена по программе для второклассных школ, утвержденной определением Святейшего Синода 20-27 мая 1903 года / протоиер. Ф. И. Титов. – 2-е изд. – Санкт-Петербург : Училищный Совет при Святейшем Синоде, 1914. – 304 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-11edba1e1abf5d7219ba/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1qqRXHVhNBaC6oLEkimyctrv53fZFL78t/preview",
+  "scanPreview": "additions/book-drive-11edba1e1abf5d7219ba/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Отечественная история",
+    "ru": "Скан издания «Отечественная история»"
+  }
+}

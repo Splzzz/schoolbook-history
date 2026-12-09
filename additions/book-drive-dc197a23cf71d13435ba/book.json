@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-dc197a23cf71d13435ba",
+  "title": "Критическая хрестоматия",
+  "authors": [
+    "Вейнберг П."
+  ],
+  "year": "1887",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Тип. В. Демакова",
+  "bibliography": "Вейнберг П. Критическая хрестоматия по истории русской литературы / П. Вейберг. – Санкт-Петербург: Тип. В. Демакова, 1887. – 80 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-dc197a23cf71d13435ba/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1ppwrjTGGH4FBKtgYkAaLWpx2atA7-xki/preview",
+  "scanPreview": "additions/book-drive-dc197a23cf71d13435ba/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Критическая хрестоматия",
+    "ru": "Скан издания «Критическая хрестоматия»"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-81836d46e50ca0318f29",
+  "title": "Начальное учение",
+  "authors": [],
+  "year": "1806",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Синодальная типография",
+  "bibliography": "Начальное учение человеком хотящим обучитися книге божественного писания [церк.-слав. – перс.]. – Москва: Синодальная типография, 1806. – 8 л.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-81836d46e50ca0318f29/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1IWH7Kuy8dbeOEr4AAR9q310QbGs4Geho/view",
+  "scanPreview": "additions/book-drive-81836d46e50ca0318f29/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Начальное учение",
+    "ru": "Скан издания «Начальное учение»"
+  }
+}

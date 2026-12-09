@@ -1,0 +1,31 @@
+{
+  "id": "book-drive-1e7d4885ee578d341470",
+  "title": "Wiener Kinder",
+  "authors": [
+    "Heeger J.",
+    "Legrün A."
+  ],
+  "year": "1923",
+  "country": {
+    "ru": "Австрия",
+    "en": "Austria"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Wien; Leipzig; New York",
+  "publisher": "Deutscher Verlag für Jugend und Volk",
+  "bibliography": "Heeger J., Legrün A. Wiener Kinder: 1. Buch / [Johann] Heeger, [Alois] Legrün. – Wein; Leipzig; New York: Deutscher Verlag für Jugend und Volk, [1923]. – 80 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-1e7d4885ee578d341470/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1a6-GXDg1H_QhsQ_f9bMA0ccwxBOAzPVQ/view",
+  "scanPreview": "additions/book-drive-1e7d4885ee578d341470/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Wiener Kinder",
+    "ru": "Скан издания «Wiener Kinder»"
+  }
+}

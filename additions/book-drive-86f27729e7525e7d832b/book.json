@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-86f27729e7525e7d832b",
+  "title": "Полный самоучитель русской азбуки",
+  "authors": [
+    "Кондратьев И. К."
+  ],
+  "year": "1896",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Типо-литогр. Е. Е. Ермакова",
+  "bibliography": "Кондратьев И. К. Полный самоучитель русской азбуки в зоологических картинах / И. К. Кондратьев – Москва: Типо-литогр. Е. Е. Ермакова, 1896. – 105 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-86f27729e7525e7d832b/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1k01emnNBd0m77DyvEBimFjhBnyhP9xZd/view",
+  "scanPreview": "additions/book-drive-86f27729e7525e7d832b/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Полный самоучитель русской азбуки",
+    "ru": "Скан издания «Полный самоучитель русской азбуки»"
+  }
+}

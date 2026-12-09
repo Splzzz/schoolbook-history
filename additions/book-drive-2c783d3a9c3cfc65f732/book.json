@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-2c783d3a9c3cfc65f732",
+  "title": "Словечко",
+  "authors": [
+    "Мироносицкий П. П."
+  ],
+  "year": "1909",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Мироносицкий П. П. Словечко: в 2-х кн. / сост. П. Мироносицкий. – Санкт-Петербург 1909-1910. – Кн. 1-я: Учебник грамоты. – 32 с., 4 л. азбуки",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-2c783d3a9c3cfc65f732/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1dnrqo5Jp2IM4TBNmPGQevyyJEIu7YC_O/preview",
+  "scanPreview": "additions/book-drive-2c783d3a9c3cfc65f732/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Словечко",
+    "ru": "Скан издания «Словечко»"
+  }
+}

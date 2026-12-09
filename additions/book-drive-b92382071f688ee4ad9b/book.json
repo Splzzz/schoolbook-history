@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-b92382071f688ee4ad9b",
+  "title": "Русская скоропись",
+  "authors": [
+    "Гербач В. С."
+  ],
+  "year": "1879",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Типолитогр. Гогенфельден и К°",
+  "bibliography": "Гербач В. С. Русская скоропись: упражнения для развития свободнаго движения руки и приобретения четкой скорописи: учебный материал для последней ступени обучения письму / составил В. С. Гербач. – Санкт-Петербург: Типолитогр. Гогенфельден и К°, 1879. – 29 с.: ил",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-b92382071f688ee4ad9b/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/19r7ULRfvftYwF3nfQTQ83ReT_DalrpZL/view",
+  "scanPreview": "additions/book-drive-b92382071f688ee4ad9b/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Русская скоропись",
+    "ru": "Скан издания «Русская скоропись»"
+  }
+}

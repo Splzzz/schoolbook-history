@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-e0c01dc1641fab2687ab",
+  "title": "Букварь взрослых",
+  "authors": [],
+  "year": "1921",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Саратов",
+  "publisher": "Госиздат",
+  "bibliography": "Букварь взрослых для обучения чтению и письму без слияния звуков. – Саратов: Госиздат,1921. – 16 с. – (Саратовская губернская чрезвычайная комиссия по ликвидации безграмотности). – Перед загл.: По букварю Вс. А. Флерова.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-e0c01dc1641fab2687ab/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1ol99YqZKV-_5PBxSEuFRcfBQ6u9McCAz/view",
+  "scanPreview": "additions/book-drive-e0c01dc1641fab2687ab/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь взрослых",
+    "ru": "Скан издания «Букварь взрослых»"
+  }
+}

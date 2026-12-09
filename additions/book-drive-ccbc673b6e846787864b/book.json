@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-ccbc673b6e846787864b",
+  "title": "Друг детей",
+  "authors": [
+    "Максимович П. П."
+  ],
+  "year": "1882",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Тип. В. Безобразова и К°",
+  "bibliography": "Максимович П. П. Друг детей. Книга для первоначального чтения : (сокр. изд.) / сие соч. сост. инспектором К.У.С. Петерб. учеб. окр. П. П. Максимовичем. – Изд. 19-е. – Санкт-Петербург: Тип. В. Безобразова и К°, 1882. – 120 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-ccbc673b6e846787864b/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/13XBnU0zNCSDAArzUjLns8MPZ_XouRmnW/preview",
+  "scanPreview": "additions/book-drive-ccbc673b6e846787864b/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Друг детей",
+    "ru": "Скан издания «Друг детей»"
+  }
+}

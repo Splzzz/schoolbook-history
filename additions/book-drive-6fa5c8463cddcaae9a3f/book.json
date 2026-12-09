@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-6fa5c8463cddcaae9a3f",
+  "title": "Erstes Lesebuch für die Baslerischen Schulen",
+  "authors": [],
+  "year": "1822",
+  "country": {
+    "ru": "Чехия",
+    "en": "Czechia"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Basel",
+  "publisher": "in der Schweighauferschen Buchhaltung",
+  "bibliography": "Erstes Lesebuch für die Baslerischen Schulen. – Basel: in der Schweighauferschen Buchhaltung, 1822. – 139 s.",
+  "keywords": [],
+  "pdf": "",
+  "cloudUrl": "https://drive.google.com/file/d/19O-0-wRG0UIBaULtHyrFN3LoS7d33ya1/view",
+  "cover": "additions/book-drive-6fa5c8463cddcaae9a3f/copy.jpg",
+  "scanPreview": "additions/book-drive-6fa5c8463cddcaae9a3f/copy.jpg",
+  "coverAlt": {
+    "ru": "Изображение издания «Erstes Lesebuch für die Baslerischen Schulen»",
+    "en": "Image from Erstes Lesebuch für die Baslerischen Schulen"
+  }
+}

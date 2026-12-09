@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-6c108d67e0297544ea31",
+  "title": "Petit manuel de l'enfance",
+  "authors": [],
+  "year": "1845",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "Lille",
+  "publisher": "L. Danel",
+  "bibliography": "Petit manuel de l'enfance, ou Abécédaire chrétien, a l'usage des petites classes des maisons de la Sainte-Union. – Lille: L. Danel, 1845. – 142 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-6c108d67e0297544ea31/preview.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1AL7oatTRBYlYcdox4wFVbprV72G-Tv-r/view",
+  "scanPreview": "additions/book-drive-6c108d67e0297544ea31/preview.jpg",
+  "coverAlt": {
+    "en": "Scan of Petit manuel de l'enfance",
+    "ru": "Скан издания «Petit manuel de l'enfance»"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "book-drive-a85a36e2a267124e6402",
+  "title": "Lesebuch",
+  "authors": [
+    "Weber L.",
+    "Reinhart J."
+  ],
+  "year": "1937",
+  "country": {
+    "ru": "Швейцария",
+    "en": "Switzerland"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Solothurn",
+  "publisher": "A.-G. Gassmann",
+  "bibliography": "Weber L., Reinhart J. Lesebuch für die dritte klasse der Primarschule / L. Weber, J. Reinhart – Zweite, neubearbeitete auflage, ausgabe für den Kanton Basel-Landschaft . – Solothurn: A.-G. Gassmann, 1937. – 184 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-a85a36e2a267124e6402/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1QTLmc2HAx_3HCXsV41OUFjE-TaFlogng/view",
+  "scanPreview": "additions/book-drive-a85a36e2a267124e6402/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Lesebuch",
+    "ru": "Скан издания «Lesebuch»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-4fe682de709f9c51ef91",
+  "title": "Всем неграмотным ребятам",
+  "authors": [
+    "Янковская-Байдина А. В."
+  ],
+  "year": "1930",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Работник просвещения",
+  "bibliography": "Янковская-Байдина А. В. Всем неграмотным ребятам : Букварь для гор. школ и Ф.З.С / А. В. Байдина. – Москва: Работник просвещения, 1930 (типо-лит. Центросоюза). – 80 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-4fe682de709f9c51ef91/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1o_sOG9YZBmScj1tyxY8oTOaJH0K35iyS/view",
+  "scanPreview": "additions/book-drive-4fe682de709f9c51ef91/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Всем неграмотным ребятам",
+    "ru": "Скан издания «Всем неграмотным ребятам»"
+  }
+}

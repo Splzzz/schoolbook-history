@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-60c555d33bdbb628dae4",
+  "title": "Азбука для обучения грамоте молодых солдат",
+  "authors": [
+    "Плахов П."
+  ],
+  "year": "1903",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Киев",
+  "publisher": "Издание Плахова",
+  "bibliography": "Плахов П. Азбука для обучения грамоте молодых солдат – Киев: Издание Плахова, 1903. – 32 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-60c555d33bdbb628dae4/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1f2hwo2_S0N_iB-hDlikrhF7pfJTzed1R/preview",
+  "scanPreview": "additions/book-drive-60c555d33bdbb628dae4/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Азбука для обучения грамоте молодых солдат",
+    "ru": "Скан издания «Азбука для обучения грамоте молодых солдат»"
+  }
+}

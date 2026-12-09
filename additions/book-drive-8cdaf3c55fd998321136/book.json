@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-8cdaf3c55fd998321136",
+  "title": "Боукварь съ различны пооученіѧ",
+  "authors": [
+    "Берович П. Х."
+  ],
+  "year": "1824",
+  "country": {
+    "ru": "Румыния",
+    "en": "Romania"
+  },
+  "languages": [
+    {
+      "ru": "Болгарский",
+      "en": "Bulgarian"
+    }
+  ],
+  "place": "Брашов",
+  "publisher": "Ѡаннович Антоньов",
+  "bibliography": "Берович П.Х. Боукварь съ различны пооученіѧ. Первый ​ново болгарскый учебникъ длѧ дѣтей. Содержитсѧ ѻбщая​информацїия ѻ природѣ, а также ѻсновы ариѳметикы​ и грамматикы. – Брашов: Ѡаннович Антоньов, 1824. – 156 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-8cdaf3c55fd998321136/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1Mz6eQ7r9lnfkNJ6t8QMlGpQYP_8pcRQY/preview",
+  "scanPreview": "additions/book-drive-8cdaf3c55fd998321136/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Боукварь съ различны пооученіѧ",
+    "ru": "Скан издания «Боукварь съ различны пооученіѧ»"
+  }
+}

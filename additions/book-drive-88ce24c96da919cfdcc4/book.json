@@ -1,0 +1,31 @@
+{
+  "id": "book-drive-88ce24c96da919cfdcc4",
+  "title": "Друг",
+  "authors": [
+    "Озолина О. Х.",
+    "Озолин Э. П."
+  ],
+  "year": "1940",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Рига",
+  "publisher": "Педгиз Латвийской ССР",
+  "bibliography": "Озолина О. Х., Озолин Э. П. Друг: азбука и первое чтение после азбуки. – Рига: Педгиз Латвийской ССР, 1940. – 152 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-88ce24c96da919cfdcc4/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1GiTS2AgJii--G5HJMfAYBI89Zcx5ay_e/view",
+  "scanPreview": "additions/book-drive-88ce24c96da919cfdcc4/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Друг",
+    "ru": "Скан издания «Друг»"
+  }
+}

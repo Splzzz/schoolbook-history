@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-7f288b10815ce75de11a",
+  "title": "Hansa Fibel (fragment)",
+  "authors": [
+    "Zimermann O."
+  ],
+  "year": "1914",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Hamburg, Braunschweig und Berlin",
+  "publisher": "G. Westermann",
+  "bibliography": "Zimermann O. Hansa Fibel. Erstes Lesebuch für Hamburger Kinder / Otto Zimermann. – Hamburg, Braunschweig und Berlin: G. Westermann, 1914. – 79 s. (fragment)",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-7f288b10815ce75de11a/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1bSE-KyISkiM_tw1eIzZfdn-PLWf4s9Mj/view",
+  "scanPreview": "additions/book-drive-7f288b10815ce75de11a/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Hansa Fibel (fragment)",
+    "ru": "Скан издания «Hansa Fibel (fragment)»"
+  }
+}

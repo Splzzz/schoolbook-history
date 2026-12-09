@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-2b8a19d17b037b804f65",
+  "title": "Поучительная азбучная игра",
+  "authors": [
+    "Бруннер Ф."
+  ],
+  "year": "1855",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "изд. И печатано в лит. Конгревск. Тип. Э. Шеффера",
+  "bibliography": "Бруннер Ф. Поучительная азбучная игра, или Ящик для чтения, для всякого возраста / Соч. Ф. Бруннера. – Санкт-Петербург: изд. И печатано в лит. Конгревск. Тип. Э. Шеффера,1855. – 8 с., 1л. ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-2b8a19d17b037b804f65/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1Lt81r6euEl9inTl4ZIAVpPbjQ-on_Afz/view",
+  "scanPreview": "additions/book-drive-2b8a19d17b037b804f65/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Поучительная азбучная игра",
+    "ru": "Скан издания «Поучительная азбучная игра»"
+  }
+}

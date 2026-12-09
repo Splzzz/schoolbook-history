@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-737d4b07abc0239911b9",
+  "title": "Пространный катехизис",
+  "authors": [
+    "Ф. И. Янкович де Мириево"
+  ],
+  "year": "1797",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Тип. Ф. Брункова",
+  "bibliography": "Янкович де Мириево Ф. И. Пространный катехизис для обучения юношества Православному закону христианскому / Ф. И. Янкович де Мириево – Санкт-Петербург: Тип. Ф. Брункова, 1797. – 228 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-737d4b07abc0239911b9/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1lSbKVEk_OTYfL_L5a345Ozo6is0gFeWk/view",
+  "scanPreview": "additions/book-drive-737d4b07abc0239911b9/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Пространный катехизис",
+    "ru": "Скан издания «Пространный катехизис»"
+  }
+}

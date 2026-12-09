@@ -1,0 +1,34 @@
+{
+  "id": "book-drive-5b691325ea053a2fce9f",
+  "title": "Orbis Sensualium Pictus",
+  "authors": [
+    "Comenii J. A."
+  ],
+  "year": "1810",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    },
+    {
+      "ru": "Латынь",
+      "en": "Latin"
+    }
+  ],
+  "place": "New York",
+  "publisher": "T. & J. Swords",
+  "bibliography": "Comenii J. A. Orbis Sensualium Pictus / Johan Amos Comenii. – New York: T. & J. Swords, 1810. – 213, [7] p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-5b691325ea053a2fce9f/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1NrfeCcxswERU9zJyDZmgDq1Uiz5WNWj2/view",
+  "scanPreview": "additions/book-drive-5b691325ea053a2fce9f/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Orbis Sensualium Pictus",
+    "ru": "Скан издания «Orbis Sensualium Pictus»"
+  }
+}

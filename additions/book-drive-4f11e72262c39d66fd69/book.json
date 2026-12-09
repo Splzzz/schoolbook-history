@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-4f11e72262c39d66fd69",
+  "title": "ABC: des Kindes erster Unterricht in Bild und Wort",
+  "authors": [],
+  "year": "1870",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Stuttgart",
+  "publisher": "Gebert & Veigel",
+  "bibliography": "ABC: des Kindes erster Unterricht in Bild und Wort. – Stuttgart: Gebert & Veigel, 1870. – 24 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-4f11e72262c39d66fd69/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1expK3JoV1_w-H8gXqaJZuDaqUwPXEs2b/view",
+  "scanPreview": "additions/book-drive-4f11e72262c39d66fd69/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of ABC: des Kindes erster Unterricht in Bild und Wort",
+    "ru": "Скан издания «ABC: des Kindes erster Unterricht in Bild und Wort»"
+  }
+}

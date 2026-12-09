@@ -1,0 +1,32 @@
+{
+  "id": "book-drive-e658851fb4b8ff2328dc",
+  "title": "Kleines Lesebuch für slovenisch-deutsche Schulen",
+  "authors": [],
+  "year": "1860",
+  "country": {
+    "ru": "Австрия",
+    "en": "Austria"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    },
+    {
+      "ru": "Словенский",
+      "en": "Slovenian"
+    }
+  ],
+  "place": "Wien",
+  "publisher": "Jm k. k. Schulbücher- Verlage",
+  "bibliography": "Kleines Lesebuch für slovenisch-deutsche Schulen /gedrucktbei Leopold Grund. – Wien: Jm k. k. Schulbücher- Verlage, 1860. – 240 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-e658851fb4b8ff2328dc/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1cA_twELh8DdgzTRrMetKNJb0e_QuqixK/view",
+  "scanPreview": "additions/book-drive-e658851fb4b8ff2328dc/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Kleines Lesebuch für slovenisch-deutsche Schulen",
+    "ru": "Скан издания «Kleines Lesebuch für slovenisch-deutsche Schulen»"
+  }
+}

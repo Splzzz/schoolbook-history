@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-f4189b7cb5472421a62a",
+  "title": "Katechismus der deutschen sprachlehre mit praktischen Beispielen",
+  "authors": [
+    "Schubert G. M."
+  ],
+  "year": "1829",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Dettingen",
+  "publisher": "verlag Kempten, T. Dannheimer",
+  "bibliography": "Schubert G.M. Katechismus der deutschen sprachlehre mit praktischen Beispielen: mitprakt. Beispielen: e. Handbuchfür d. Jugend in Volksschulen, auch für Schulpräparanden u. jeden Anfänger überhaupt zur Selbstbelehrung / bearbeiten von Georg Michael Schubert. – Dettingen: verlag Kempten, T. Dannheimer, 1829. – VIII, 144 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-f4189b7cb5472421a62a/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1GPCzgP7UI1IhD2Urr22Mvr5KWIqnATu2/view",
+  "scanPreview": "additions/book-drive-f4189b7cb5472421a62a/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Katechismus der deutschen sprachlehre mit praktischen Beispielen",
+    "ru": "Скан издания «Katechismus der deutschen sprachlehre mit praktischen Beispielen»"
+  }
+}

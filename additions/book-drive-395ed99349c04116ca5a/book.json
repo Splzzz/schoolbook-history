@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-395ed99349c04116ca5a",
+  "title": "Букварь языка славенскаго",
+  "authors": [],
+  "year": "1767",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Вильна",
+  "publisher": "Тип. Свято-Троицкого монастыря чина св. Василия Великого",
+  "bibliography": "Букварь языка славенскаго чтения и писания учитися хотящим, в полезное руковождение. – Вильна: Тип. Свято-Троицкого монастыря чина св. Василия Великого, 1767. – [39 л.].",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-395ed99349c04116ca5a/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1dKhh7ttfKVoowB3YhHdQzjI0sz6n1wuS/view",
+  "scanPreview": "additions/book-drive-395ed99349c04116ca5a/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь языка славенскаго",
+    "ru": "Скан издания «Букварь языка славенскаго»"
+  }
+}

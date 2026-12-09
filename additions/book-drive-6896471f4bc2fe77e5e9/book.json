@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-6896471f4bc2fe77e5e9",
+  "title": "Наглядный русский букварь",
+  "authors": [
+    "Гудков Н."
+  ],
+  "year": "1929",
+  "country": {
+    "ru": "Латвия",
+    "en": "Latvia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Рига",
+  "publisher": "Н. Гудков",
+  "bibliography": "Гудков Н. Наглядный русский букварь по новой орфографии / Н. Гудков. – Рига: Н. Гудков, 1929-1930. – 64 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-6896471f4bc2fe77e5e9/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/12NX6dOP41W9ItwQrhPIBx8_ENWT-NxV5/view",
+  "scanPreview": "additions/book-drive-6896471f4bc2fe77e5e9/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Наглядный русский букварь",
+    "ru": "Скан издания «Наглядный русский букварь»"
+  }
+}

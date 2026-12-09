@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-c5e94fe33cdf17e175c8",
+  "title": "Alphabet géographique et pittoresque",
+  "authors": [],
+  "year": "1879",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "Paris",
+  "publisher": "imprimeur Lith. Ch. Fernique et éditeur Martinet",
+  "bibliography": "Alphabet géographique et pittoresque. – Paris: imprimeur Lith. Ch. Fernique et éditeur Martinet, 1879. – 24 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-c5e94fe33cdf17e175c8/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1eOZ2cj3sINCbNtr0bs6Ib-_pMC7OLQLI/view",
+  "scanPreview": "additions/book-drive-c5e94fe33cdf17e175c8/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Alphabet géographique et pittoresque",
+    "ru": "Скан издания «Alphabet géographique et pittoresque»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-a70b9fb8e2e46b00bc25",
+  "title": "Русская азбука",
+  "authors": [
+    "Золотов В. А."
+  ],
+  "year": "1861",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Т-во «Общественная польза»",
+  "bibliography": "Золотов В. А. Русская азбука с наставлением, как должно учить / В. А. Золотов. – Изд. 3-е, знач. доп. – Санкт-Петербург: Т-во «Общественная польза», 1861. – 47 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-a70b9fb8e2e46b00bc25/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1EaiNc6H1aktobF5Lde0kLJAd0nub0LQu/view",
+  "scanPreview": "additions/book-drive-a70b9fb8e2e46b00bc25/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Русская азбука",
+    "ru": "Скан издания «Русская азбука»"
+  }
+}

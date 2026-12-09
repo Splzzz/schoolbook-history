@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-5c529dcb6a525f7f29b7",
+  "title": "Мир Божий",
+  "authors": [
+    "Гречушкин С. И."
+  ],
+  "year": "1918",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва; Петроград",
+  "publisher": "Наследники Салаевых",
+  "bibliography": "Гречушкин С. И. Мир божий. Первая после букваря книга для чтения в начальных училищах / сост. С. И. Гречушкин. – Изд. 18-е. – Москва; Петроград: Наследники Салаевых, 1918. – 64 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-5c529dcb6a525f7f29b7/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1j4DGL5xfkLlU324cgcS5vHDtyRW2d1yo/view",
+  "scanPreview": "additions/book-drive-5c529dcb6a525f7f29b7/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Мир Божий",
+    "ru": "Скан издания «Мир Божий»"
+  }
+}

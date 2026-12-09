@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-df2cced88c462c009a31",
+  "title": "Metrische Gebete für Schulen und Schüler",
+  "authors": [
+    "Volkhardt С. H."
+  ],
+  "year": "1836",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Nürnberg",
+  "publisher": "Ringel und Wiesner",
+  "bibliography": "Volkhardt С.H. Metrische Gebete für Schulen und Schüler / Carl Heinrich Volkhardt. – Nürnberg: Ringel und Wiesner, 1836. – XIV, 150 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-df2cced88c462c009a31/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1DMGD3SBr9xOlut-oYlMDiH24R_5HeQuU/view",
+  "scanPreview": "additions/book-drive-df2cced88c462c009a31/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Metrische Gebete für Schulen und Schüler",
+    "ru": "Скан издания «Metrische Gebete für Schulen und Schüler»"
+  }
+}

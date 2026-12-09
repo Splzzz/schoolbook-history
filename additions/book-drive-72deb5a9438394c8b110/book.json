@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-72deb5a9438394c8b110",
+  "title": "Букварь",
+  "authors": [],
+  "year": "1637",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "[Букварь]. Началное учение человеком хотящим разумети божественнаго писания. – Москва: Печатный двор Печ. В.Ф. Бурцов, 8 февраля 1637 [29.01. – 08.02.7145]. – [1]-[108] л.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-72deb5a9438394c8b110/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/19dSXOc9CefkpsGwqDnk2BE6_xloaUaCG/view",
+  "scanPreview": "additions/book-drive-72deb5a9438394c8b110/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь",
+    "ru": "Скан издания «Букварь»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-3326341c50f4d96ac6a5",
+  "title": "The English reader",
+  "authors": [
+    "Murray L."
+  ],
+  "year": "1836",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "New London",
+  "publisher": "W. & J. Balles; New York: Collins, Keese & Co",
+  "bibliography": "Murray L. The English reader; or peaces in prose and verse from the best writers / Lindley Murray. – New London: W. & J. Balles; New York: Collins, Keese & Co, 1836. – 252 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-3326341c50f4d96ac6a5/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1WmSgtRcjwZ3y213nPTE3LdYd2rC41k5l/view",
+  "scanPreview": "additions/book-drive-3326341c50f4d96ac6a5/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The English reader",
+    "ru": "Скан издания «The English reader»"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-72397a486cb3fba2dbcc",
+  "title": "Букварь для взрослых",
+  "authors": [],
+  "year": "1917",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Одесса",
+  "publisher": "[б. и.]",
+  "bibliography": "Букварь для взрослых / Сост. под ред. деятелей секций внешкольнаго образования и нач. школы Одесск. отд. Всерос. союза учителей. – Одесса : [б. и.], 1917. – 43 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-72397a486cb3fba2dbcc/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1Mc9LflA8_E1_MjKcBk3XCKeqOjaF7MbW/view",
+  "scanPreview": "additions/book-drive-72397a486cb3fba2dbcc/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь для взрослых",
+    "ru": "Скан издания «Букварь для взрослых»"
+  }
+}

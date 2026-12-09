@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-53e23d777d6a80f6d625",
+  "title": "Moje prvo berilo",
+  "authors": [
+    "Wider K."
+  ],
+  "year": "1913",
+  "country": {
+    "ru": "Словения",
+    "en": "Slovenia"
+  },
+  "languages": [
+    {
+      "ru": "Словенский",
+      "en": "Slovenian"
+    }
+  ],
+  "place": "V Ljubljani",
+  "publisher": "Učiteljska tiskarna",
+  "bibliography": "Wider K. Moje prvo berilo. Za obče ljudske šole / Karel Wider. – V Ljubljani: Učiteljska tiskarna, 1913. – 95 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-53e23d777d6a80f6d625/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1WT6ln93NBQGZMhumYcEfYHVrZ_qVGXfn/view",
+  "scanPreview": "additions/book-drive-53e23d777d6a80f6d625/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Moje prvo berilo",
+    "ru": "Скан издания «Moje prvo berilo»"
+  }
+}

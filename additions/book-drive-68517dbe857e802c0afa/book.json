@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-68517dbe857e802c0afa",
+  "title": "Aapinen ja ensimainen lukukirja",
+  "authors": [
+    "Tuurala U."
+  ],
+  "year": "1928",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Финский",
+      "en": "Finnish"
+    }
+  ],
+  "place": "Petroskoi",
+  "publisher": "Kirja",
+  "bibliography": "Tuurala U. Aapinen ja ensimäinen lukukirja / U. Tuurala ja M. Gylling. – Petroskoi: Kirja, [1928]. – 251 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-68517dbe857e802c0afa/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1Uu4wrwpI9_i78OOMRzMN9Z9k2xikqgvE/view",
+  "scanPreview": "additions/book-drive-68517dbe857e802c0afa/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Aapinen ja ensimainen lukukirja",
+    "ru": "Скан издания «Aapinen ja ensimainen lukukirja»"
+  }
+}

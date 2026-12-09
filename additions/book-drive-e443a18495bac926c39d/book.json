@@ -1,0 +1,31 @@
+{
+  "id": "book-drive-e443a18495bac926c39d",
+  "title": "Школа и деревня",
+  "authors": [
+    "Фортунатова Е. Я.",
+    "Шлегер Л. К."
+  ],
+  "year": "1928",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва; Ленинград",
+  "publisher": "Гос. изд-во",
+  "bibliography": "Фортунатова Е.Я., Шлегер Л.К. Школа и деревня: Первая книга после букваря для чтения и работы в деревенской школе / Составили Е. Фортунатова и Л. Шлегер; Под ред. С. Шацкого. – 5-е изд., стер. – Москва; Ленинград: Гос. изд-во, 1928. – 144 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-e443a18495bac926c39d/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1ovjOtRyrYMosEIEx_-yJG9XEu_keQn26/view",
+  "scanPreview": "additions/book-drive-e443a18495bac926c39d/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Школа и деревня",
+    "ru": "Скан издания «Школа и деревня»"
+  }
+}

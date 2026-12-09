@@ -1,0 +1,38 @@
+{
+  "id": "book-drive-822813149858ce34398f",
+  "title": "Abezéda ali Asbuka",
+  "authors": [
+    "Vodnik V."
+  ],
+  "year": "1812",
+  "country": {
+    "ru": "Словения",
+    "en": "Slovenia"
+  },
+  "languages": [
+    {
+      "ru": "Словенский",
+      "en": "Slovenian"
+    },
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    },
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "V’ Ljublani",
+  "publisher": "Vilhelm Korn",
+  "bibliography": "Vodnik V. Abezéda ali Asbuka, Das ABC Buch, L’ Abécé / Valentin Vodnik. – V’ Ljublani: Vilhelm Korn, 1812. – 16 c.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-822813149858ce34398f/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1MW2K6iE-Lw0AY_ZfL3x2vMsT7fLM1s-0/view",
+  "scanPreview": "additions/book-drive-822813149858ce34398f/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Abezéda ali Asbuka",
+    "ru": "Скан издания «Abezéda ali Asbuka»"
+  }
+}

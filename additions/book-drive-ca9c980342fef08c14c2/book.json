@@ -1,0 +1,36 @@
+{
+  "id": "book-drive-ca9c980342fef08c14c2",
+  "title": "Зрелище Вселенной",
+  "authors": [],
+  "year": "1788",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    },
+    {
+      "ru": "Латынь",
+      "en": "Latin"
+    },
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Тип. Брейткопфа",
+  "bibliography": "Зрелище Вселенной на Латинском, Российском и Немецком языках, изданное для народных училищ Российской империи по высочайшему повелению царствующей императрицы Екатерины Второй. – Санкт-Петербург: Тип. Брейткопфа, 1788. – 142 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-ca9c980342fef08c14c2/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1GUq-yDMiH8Cusp851GeBI4NinCx_REs0/view",
+  "scanPreview": "additions/book-drive-ca9c980342fef08c14c2/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Зрелище Вселенной",
+    "ru": "Скан издания «Зрелище Вселенной»"
+  }
+}

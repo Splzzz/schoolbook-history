@@ -1,0 +1,31 @@
+{
+  "id": "book-drive-b538811e99bc0aeed9e9",
+  "title": "The Elson Readers. Book Two",
+  "authors": [
+    "Elson W. H.",
+    "Runkel L. E."
+  ],
+  "year": "1920",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "Chicago",
+  "publisher": "Scott, Foresman and Co",
+  "bibliography": "Elson W. H., Runkel L. E. The Elson Readers. Book Two / William H. Ellison, Lura E. Runkel. – Chicago: Scott, Foresman and Co, 1920. – 436 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-b538811e99bc0aeed9e9/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1JYfv_SvYR6lQlnNQ5P8KXfw8KG9aXrAm/view",
+  "scanPreview": "additions/book-drive-b538811e99bc0aeed9e9/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The Elson Readers. Book Two",
+    "ru": "Скан издания «The Elson Readers. Book Two»"
+  }
+}

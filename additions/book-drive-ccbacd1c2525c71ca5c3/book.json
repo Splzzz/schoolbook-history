@@ -1,0 +1,34 @@
+{
+  "id": "book-drive-ccbacd1c2525c71ca5c3",
+  "title": "Lesebuch",
+  "authors": [
+    "Kelen-Fried J."
+  ],
+  "year": "1934",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    },
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Moskau",
+  "publisher": "Staatsverlag für Lehrbücher und Pädagogik",
+  "bibliography": "Kelen-Fried J. Lesebuch. Erstes Schuljahr / Отв. ред. И. Зауэр. – Moskau: Staatsverlag für Lehrbücher und Pädagogik, 1934. – 103 s. (Келен-Фрид И. Книга для чтения. 1-й год обучения. Учебник для детей иностранных рабочих. На немецком языке).",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-ccbacd1c2525c71ca5c3/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1PUJC9XQiPN15BnGe7YANCYVFk62He31j/view",
+  "scanPreview": "additions/book-drive-ccbacd1c2525c71ca5c3/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Lesebuch",
+    "ru": "Скан издания «Lesebuch»"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-4eebfccf9f59cb47ee9c",
+  "title": "Abécédaire et syllabaire gymnastique",
+  "authors": [],
+  "year": "1830",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Abécédaire et syllabaire gymnastique. Jeux de l'enfance. – Lyon, 1830. – 72 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-4eebfccf9f59cb47ee9c/preview.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1gr7vlYCarTB4yVMpp2B36evo5w1JGzBo/view",
+  "scanPreview": "additions/book-drive-4eebfccf9f59cb47ee9c/preview.jpg",
+  "coverAlt": {
+    "en": "Scan of Abécédaire et syllabaire gymnastique",
+    "ru": "Скан издания «Abécédaire et syllabaire gymnastique»"
+  }
+}

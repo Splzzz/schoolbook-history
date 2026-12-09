@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-e31993ceab9dda353229",
+  "title": "Splohin nauk od kranjſkih Zherk",
+  "authors": [
+    "Zalokar J."
+  ],
+  "year": "1825",
+  "country": {
+    "ru": "Словения",
+    "en": "Slovenia"
+  },
+  "languages": [
+    {
+      "ru": "Словенский",
+      "en": "Slovenian"
+    }
+  ],
+  "place": "V’ Ljubljani",
+  "publisher": "Janesi Kleménzi",
+  "bibliography": "Zalokar J. Splohin nauk od kranjſkih Zherk / Janez Zalokar. – V’ Ljubljani: Janesi Kleménzi, 1825. – 11 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-e31993ceab9dda353229/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/19IQ_VMMpUCDeXy9CN2FFYL7Exn0b0LHn/view",
+  "scanPreview": "additions/book-drive-e31993ceab9dda353229/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Splohin nauk od kranjſkih Zherk",
+    "ru": "Скан издания «Splohin nauk od kranjſkih Zherk»"
+  }
+}

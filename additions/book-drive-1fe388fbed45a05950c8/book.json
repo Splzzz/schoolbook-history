@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-1fe388fbed45a05950c8",
+  "title": "Zweckmäßige Hausaufgaben",
+  "authors": [
+    "Engelbrecht A. E."
+  ],
+  "year": "1831",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Passau",
+  "publisher": "Druck und Verlag von Ambroflus Ambroft",
+  "bibliography": "Engelbrecht A.E. Zweckmäßige Haus auf gaben für die niedere und höhere Klasse der Volksschulen / Augustin Edmund Engelbrecht. – Passau: Druck und Verlag von Ambroflus Ambroft, 1831. – 143 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-1fe388fbed45a05950c8/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1Tm5pkBPF_KlZvPvRMmZvTTxMhl_Tc3Yu/view",
+  "scanPreview": "additions/book-drive-1fe388fbed45a05950c8/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Zweckmäßige Hausaufgaben",
+    "ru": "Скан издания «Zweckmäßige Hausaufgaben»"
+  }
+}

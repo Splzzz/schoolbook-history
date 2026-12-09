@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-35e382e0f05fd1b7943f",
+  "title": "Наша сила - советы",
+  "authors": [
+    "Ансон А."
+  ],
+  "year": "1924",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Новониколаевск; Омск",
+  "publisher": "Сибкрайиздат",
+  "bibliography": "Ансон А. Наша сила – советы. Сибирский букварь для взрослых: допущен ГУСом / сост. А. Ансон, В. Пупышев при участии т.т. Воробьева, Дьяконовой и др. – Новониколаевск; Омск: Сибкрайиздат,1924. – 48 с. – (Всероссийская чрезвычайная комиссия по ликвидации неграмотности. Сибполитпросвет).",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-35e382e0f05fd1b7943f/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1lAfzYK745gCx1U22GApYevhhk5vnlymo/view",
+  "scanPreview": "additions/book-drive-35e382e0f05fd1b7943f/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Наша сила - советы",
+    "ru": "Скан издания «Наша сила - советы»"
+  }
+}

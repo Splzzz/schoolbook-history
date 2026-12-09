@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-26cadfd82116e7cae958",
+  "title": "Хрестоматия",
+  "authors": [
+    "П. М. Бицилли"
+  ],
+  "year": "1931",
+  "country": {
+    "ru": "Болгария",
+    "en": "Bulgaria"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "София",
+  "publisher": "Земгор",
+  "bibliography": "Хрестоматия по истории русской литературы. Часть 1. Народная словесность и литература допетровского времени / Сост. Проф. П.М. Бицилли. – София: Земгор, 1931. – 111 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-26cadfd82116e7cae958/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1WfN5IFvRuwHhMvpVfr2vbFdLj7VBtVMO/view",
+  "scanPreview": "additions/book-drive-26cadfd82116e7cae958/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Хрестоматия",
+    "ru": "Скан издания «Хрестоматия»"
+  }
+}

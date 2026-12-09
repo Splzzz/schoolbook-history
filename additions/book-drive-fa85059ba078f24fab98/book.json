@@ -1,0 +1,32 @@
+{
+  "id": "book-drive-fa85059ba078f24fab98",
+  "title": "Новая деревня. Книга для работы в IV группе",
+  "authors": [
+    "В. И. Волынская",
+    "Е. Е. Соловьева",
+    "А. М. Смирнова"
+  ],
+  "year": "1928",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва; Ленинград",
+  "publisher": "Госиздат",
+  "bibliography": "Новая деревня. Книга для работы в IV группе сельской школы / сост. В. И. Волынская, Е. Е. Соловьева, А. М. Смирнова и др.; ред. агрон. отд. Н. К.Борисов. – Изд. 2-е – Москва; Ленинград: Госиздат, 1928. – 432 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-fa85059ba078f24fab98/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/11qGhLG_fWUiF826LljA0epCm3G0aVlh6/preview",
+  "scanPreview": "additions/book-drive-fa85059ba078f24fab98/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Новая деревня. Книга для работы в IV группе",
+    "ru": "Скан издания «Новая деревня. Книга для работы в IV группе»"
+  }
+}

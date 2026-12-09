@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-dd16bc82735817acbaa4",
+  "title": "Атлас для обучения русскому языку",
+  "authors": [
+    "Тростников М. А."
+  ],
+  "year": "1907",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Юрьев",
+  "publisher": "тип. Э. Бергмана",
+  "bibliography": "Тростников М.А. Атлас для обучения русскому языку, чтению и письму по картинам: Для эстов / М.А. Тростников. – 2-е изд. – Юрьев: тип. Э. Бергмана, 1907. – 40 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-dd16bc82735817acbaa4/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1s60FOeguzwZ2Ov-x3m4loVFw3_c6wC0T/view",
+  "scanPreview": "additions/book-drive-dd16bc82735817acbaa4/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Атлас для обучения русскому языку",
+    "ru": "Скан издания «Атлас для обучения русскому языку»"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "book-drive-97149084afca04b6a720",
+  "title": "Букварь для мордвы-эрзи с присоединением молитв и русской азбуки",
+  "authors": [],
+  "year": "1884",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Эрзянский",
+      "en": "Erzya"
+    },
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Казань",
+  "publisher": "Православное миссионерское общество",
+  "bibliography": "Букварь для мордвы-эрзи с присоединением молитв и русской азбуки. – Казань: издание Православного миссионерского общества, 1884.",
+  "keywords": [],
+  "pdf": "",
+  "cloudUrl": "https://drive.google.com/file/d/1ospbFeNcF1dl0z0qCgrZJfwJ5FMSbPjI/view",
+  "cover": "additions/book-drive-97149084afca04b6a720/copy.jpg",
+  "scanPreview": "additions/book-drive-97149084afca04b6a720/copy.jpg",
+  "coverAlt": {
+    "ru": "Изображение издания «Букварь для мордвы-эрзи с присоединением молитв и русской азбуки»",
+    "en": "Image from Букварь для мордвы-эрзи с присоединением молитв и русской азбуки"
+  }
+}

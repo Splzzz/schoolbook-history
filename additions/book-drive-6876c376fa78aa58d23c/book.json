@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-6876c376fa78aa58d23c",
+  "title": "The New School Reader",
+  "authors": [
+    "Sander Ch. W."
+  ],
+  "year": "1860",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "New-York",
+  "publisher": "Ivison, Prinney & Co",
+  "bibliography": "Sander Ch. W. The New School Reader: fourth book. Embracing, a comprehensive system of instruction in the principles of elocution; with a choice collection of reading lessons in prose and poetry, from the most approved authors; for the use of academies, and the higher classes in schools, etc. / Charles W. Sanders. – New-York: Ivison, Prinney & Co, 1860. – 384 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-6876c376fa78aa58d23c/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1-V3QPZESX3H5JQp-qICjyejutPhGl7xG/view",
+  "scanPreview": "additions/book-drive-6876c376fa78aa58d23c/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The New School Reader",
+    "ru": "Скан издания «The New School Reader»"
+  }
+}

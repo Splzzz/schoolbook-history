@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-37d03fdf54fb96430b33",
+  "title": "Catechism of general knowledge",
+  "authors": [
+    "Mavor W. F."
+  ],
+  "year": "1819",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "New-York",
+  "publisher": "published by Samuel Wood & Sons",
+  "bibliography": "Mavor W.F. Catechism of general knowledge, or a brief introduction to theaArts and sciences: for the use of schools and families / William Fordyce Mavor. – New-York: published by Samuel Wood & Sons, 1819. – 71 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-37d03fdf54fb96430b33/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1EDGBFQ__0MLVKNGs--fxtleYFcPbvRbC/view",
+  "scanPreview": "additions/book-drive-37d03fdf54fb96430b33/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Catechism of general knowledge",
+    "ru": "Скан издания «Catechism of general knowledge»"
+  }
+}

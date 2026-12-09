@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-321b12b791ee65d34d4d",
+  "title": "Букварь Пашкова",
+  "authors": [
+    "Пашков И. И."
+  ],
+  "year": "1896",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Типо-литогр. И. И. Пашкова",
+  "bibliography": "Пашков И. И. Букварь Пашкова. Изучение по картинкам / И. И. Пашков. – Москва: Типо-литогр. И. И. Пашкова, 1896. – 48 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-321b12b791ee65d34d4d/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1CQRyq0O4678LRsTu-BsGprbsNnvWmNPk/preview",
+  "scanPreview": "additions/book-drive-321b12b791ee65d34d4d/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь Пашкова",
+    "ru": "Скан издания «Букварь Пашкова»"
+  }
+}

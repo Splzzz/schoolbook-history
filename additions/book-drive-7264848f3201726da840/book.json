@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-7264848f3201726da840",
+  "title": "Азбука кн.2",
+  "authors": [
+    "Толстой Л. Н."
+  ],
+  "year": "1872",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Тип. Замысловского",
+  "bibliography": "Толстой Л. Н. Азбука. Кн. 1-4 / Л. Н. Толстой. – Санкт-Петербург: Тип. Замысловского, 1872. – Кн. 2. Ч. 1-3: Для учителя. – [2], IV, 159 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-7264848f3201726da840/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/12IXnRqHNYL8jcuSbg5dIdlT4cTJYrJ7F/preview",
+  "scanPreview": "additions/book-drive-7264848f3201726da840/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Азбука кн.2",
+    "ru": "Скан издания «Азбука кн.2»"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "book-drive-9d16745addf5a709604e",
+  "title": "Букварь для вотских детей",
+  "authors": [
+    "Михеев И. С."
+  ],
+  "year": "1907",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [],
+  "place": "Казань",
+  "publisher": "Центр. тип.",
+  "bibliography": "Михеев И. С. Букварь для вотских детей / И. С. Михеев. – Казань: Центр. тип., 1907. – 48 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-9d16745addf5a709604e/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/11ncfSeFYB9YRHOj1-Imo2-5aNzozZMud/view",
+  "scanPreview": "additions/book-drive-9d16745addf5a709604e/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь для вотских детей",
+    "ru": "Скан издания «Букварь для вотских детей»"
+  }
+}

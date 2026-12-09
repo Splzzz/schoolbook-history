@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-9841e81a4a059601ae7d",
+  "title": "The English spelling-book",
+  "authors": [
+    "Mavor W."
+  ],
+  "year": "1843",
+  "country": {
+    "ru": "Великобритания",
+    "en": "Great Britain"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "London",
+  "publisher": "Longsman, Brown, Green & Longsmans, printed by A. Spotiswoode",
+  "bibliography": "Mavor W. The English spelling-book, accompanied by a progressive series of easy and familiar lesons / W. Mavor. – London: Longsman, Brown, Green & Longsmans, printed by A. Spotiswoode, 1843. – 166 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-9841e81a4a059601ae7d/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1LHk0SfkOQxDqiF8xn2w3Bn-Pvlm0O1sq/view",
+  "scanPreview": "additions/book-drive-9841e81a4a059601ae7d/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The English spelling-book",
+    "ru": "Скан издания «The English spelling-book»"
+  }
+}

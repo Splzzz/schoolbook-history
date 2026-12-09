@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-964815c0726888adc061",
+  "title": "The Easy primer",
+  "authors": [
+    "Buckwalter G."
+  ],
+  "year": "1905",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "New York",
+  "publisher": "Parker P. Simmons",
+  "bibliography": "Buckwalter G. The Easy primer / Geoffrey Buckwalter. – New York: Parker P. Simmons, 1905. – 112 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-964815c0726888adc061/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/184DZ4WnJhueT862gvvgWl4yxKJJWcy3d/view",
+  "scanPreview": "additions/book-drive-964815c0726888adc061/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The Easy primer",
+    "ru": "Скан издания «The Easy primer»"
+  }
+}

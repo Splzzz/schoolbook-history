@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-e16d97274ec9ccd647e7",
+  "title": "Ребята-октябрята",
+  "authors": [
+    "Щербакова Н. А."
+  ],
+  "year": "1931",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "[Ленинград]",
+  "publisher": "ОГИЗ",
+  "bibliography": "Щербакова Н. А. Ребята-октябрята: [букварь] / Н. А. Щербакова; ил.: Л. Б. Гольденберг, М. М. Штерн. – [Ленинград]: ОГИЗ, [1931]. – 80 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-e16d97274ec9ccd647e7/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1rWWH4e-z20pywfTjGNA9uBIka9TA49ly/view",
+  "scanPreview": "additions/book-drive-e16d97274ec9ccd647e7/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Ребята-октябрята",
+    "ru": "Скан издания «Ребята-октябрята»"
+  }
+}

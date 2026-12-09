@@ -1,0 +1,34 @@
+{
+  "id": "book-drive-b3ef4aa114149f1b950a",
+  "title": "Азбука (фрагмент)",
+  "authors": [
+    "Криж В. О."
+  ],
+  "year": "1904",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    },
+    {
+      "ru": "Церковнославянский",
+      "en": "Church Slavonic"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Тип. Вильде",
+  "bibliography": "Криж В. О. Азбука для сельских школ, русская и церковно-славянская с разнообразным материалом для самостоятельных письменных работ и многими рисунками в тексте / сост. И. О. Жирков [В. О. Криж., псевд.]. – 3-е изд. – Москва: Тип. Вильде, 1904. – 116 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-b3ef4aa114149f1b950a/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1gYKRlJYDXijEvT7AzAYD7VC8GPWZmHT5/view",
+  "scanPreview": "additions/book-drive-b3ef4aa114149f1b950a/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Азбука (фрагмент)",
+    "ru": "Скан издания «Азбука (фрагмент)»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-0c9f1db9aa0472fd4282",
+  "title": "Erstes Lesebuch",
+  "authors": [
+    "Scholderer J. C."
+  ],
+  "year": "1851",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Frankfurt a. M.",
+  "publisher": "Verlag der Jäger'schen Buch",
+  "bibliography": "Scholderer J.C. Erstes Lesebuch für Elementarschulen. – Frankfurt a. M.: Verlag der Jäger'schen Buch, 1851. – 256 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-0c9f1db9aa0472fd4282/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/14lt41twC-SsyrZeSSKDyZ1IynxuFZjb3/view",
+  "scanPreview": "additions/book-drive-0c9f1db9aa0472fd4282/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Erstes Lesebuch",
+    "ru": "Скан издания «Erstes Lesebuch»"
+  }
+}

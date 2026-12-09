@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-059e3b2b63f032c9f6d1",
+  "title": "Читай. Пиши. Считай",
+  "authors": [
+    "Афанасьев П. О."
+  ],
+  "year": "1929",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва; Ленинград",
+  "publisher": "Гос. изд-во",
+  "bibliography": "Афанасьев П.О. Читай, пиши, считай: Букварь с материалом для чтения, письма и счета / П. О. Афанасьев. – 22-е изд. – Москва; Ленинград: Гос. изд-во, 1929 (Москва: 1-я Образцовая тип.). – 79 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-059e3b2b63f032c9f6d1/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1LdZyyotUFi9fGsLL5yBI1zH4qth67zhV/view",
+  "scanPreview": "additions/book-drive-059e3b2b63f032c9f6d1/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Читай. Пиши. Считай",
+    "ru": "Скан издания «Читай. Пиши. Считай»"
+  }
+}

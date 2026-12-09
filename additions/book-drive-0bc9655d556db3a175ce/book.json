@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-0bc9655d556db3a175ce",
+  "title": "Пространный катехизис",
+  "authors": [
+    "Ф. И. Янкович де Мириево"
+  ],
+  "year": "1816",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Синодальная тип.",
+  "bibliography": "Янкович де Мириево Ф. И. Пространный Катехизис для обучения юношества православному закону христианскому, изданный при учреждении народных училищ в Российской Империи, в царствование Благочестивейшей Государыни Императрицы Екатерины Второй. – Москва: Синодальная тип., 1816. – 124 c.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-0bc9655d556db3a175ce/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/18VyyX61Omjz4gWzz4XB-0WL7y-w-p6UM/view",
+  "scanPreview": "additions/book-drive-0bc9655d556db3a175ce/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Пространный катехизис",
+    "ru": "Скан издания «Пространный катехизис»"
+  }
+}

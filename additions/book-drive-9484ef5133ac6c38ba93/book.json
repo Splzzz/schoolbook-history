@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-9484ef5133ac6c38ba93",
+  "title": "Abécédaire des arts et métiers",
+  "authors": [
+    "Blanchard M. A."
+  ],
+  "year": "1869",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "Paris",
+  "publisher": "libraire-éditeur L. Mulo et imprimerie de Corbeil,typ. et stér. de Crété fils",
+  "bibliography": "Blanchard M. A. Abécédaire des arts et métiers illustré. – 12 édition. – Paris: libraire-éditeur L. Mulo et imprimerie de Corbeil,typ. et stér. de Crété fils, 1869. – 1 il., 71 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-9484ef5133ac6c38ba93/preview.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/12Q3lvCItXD5ZvXAuppMTWvazBCZiTKJ7/view",
+  "scanPreview": "additions/book-drive-9484ef5133ac6c38ba93/preview.jpg",
+  "coverAlt": {
+    "en": "Scan of Abécédaire des arts et métiers",
+    "ru": "Скан издания «Abécédaire des arts et métiers»"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-dd2d4cf797d384ae4221",
+  "title": "Новый российский букварь",
+  "authors": [],
+  "year": "1779",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "СПб.",
+  "publisher": "Тип. Вейтбрехта и Шнора",
+  "bibliography": "Новый российский букварь с краткими нравоучениями и повестями. – Изд. 2-ое напечатанное иждивением книгопродавца К. В. Миллера. – СПб.: Тип. Вейтбрехта и Шнора, 1779. – 79 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-dd2d4cf797d384ae4221/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/127WJjAEcVuTceOMOxdtzh85-B5jLdfhQ/view",
+  "scanPreview": "additions/book-drive-dd2d4cf797d384ae4221/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Новый российский букварь",
+    "ru": "Скан издания «Новый российский букварь»"
+  }
+}

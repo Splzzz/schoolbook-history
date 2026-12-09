@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-db60d75375def4bcd96c",
+  "title": "Abécédaire monosyllabique",
+  "authors": [
+    "J.-C. Docteur"
+  ],
+  "year": "1832",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "Épinal",
+  "publisher": "a senones shez l`ayteur",
+  "bibliography": "Docteur J.-C. Abécédaire monosyllabique, a l'usage des écoles primaires / J.-C. Docteur. – Seconde edition. – Épinal: a senones shez l`ayteur, 1832. – 23 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-db60d75375def4bcd96c/preview.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1wzDq8K1e8qQx5-5idJ8pvj8C3ZSjirxl/view",
+  "scanPreview": "additions/book-drive-db60d75375def4bcd96c/preview.jpg",
+  "coverAlt": {
+    "en": "Scan of Abécédaire monosyllabique",
+    "ru": "Скан издания «Abécédaire monosyllabique»"
+  }
+}

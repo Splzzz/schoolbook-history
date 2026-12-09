@@ -1,0 +1,34 @@
+{
+  "id": "book-drive-e8dde8fcfe2e0a7703e9",
+  "title": "Русский наглядный букварь",
+  "authors": [
+    "Греков Ф. В."
+  ],
+  "year": "1908",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    },
+    {
+      "ru": "Церковнославянский",
+      "en": "Church Slavonic"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Тип. т-ва И. Д. Сытина",
+  "bibliography": "Греков Ф. В. Русский наглядный букварь, составленный согласно с требованиями школьной гигиены, с приложением карточек с буквами и рисунками: обучение чтению граждан., церковнославян., письму, рисованию и правописанию / сост. Ф. В. Греков. – Москва: Тип. т-ва И. Д. Сытина, 1908. – 108 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-e8dde8fcfe2e0a7703e9/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1Hy2aRoS1VD5w29Nu4SLIaymK2_YtgmhL/view",
+  "scanPreview": "additions/book-drive-e8dde8fcfe2e0a7703e9/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Русский наглядный букварь",
+    "ru": "Скан издания «Русский наглядный букварь»"
+  }
+}

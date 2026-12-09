@@ -1,0 +1,34 @@
+{
+  "id": "book-drive-917b28640a9b428a548b",
+  "title": "Первая вепсская азбука",
+  "authors": [
+    "Богданов Г."
+  ],
+  "year": "1932",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Вепсский",
+      "en": "Veps"
+    },
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Ленинград",
+  "publisher": "Кирья",
+  "bibliography": "Богданов Г. Первая вепсская азбука и книга для чтения / Г. Богданов, М. Хямяляйнен, Л. Мижкиен. – Ленинград: Кирья, 1932. – 77 с., табл.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-917b28640a9b428a548b/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1EhtoxrVMmQf1k-Yz1_EK3oE9gmYp5OOD/view",
+  "scanPreview": "additions/book-drive-917b28640a9b428a548b/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Первая вепсская азбука",
+    "ru": "Скан издания «Первая вепсская азбука»"
+  }
+}

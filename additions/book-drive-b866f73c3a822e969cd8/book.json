@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-b866f73c3a822e969cd8",
+  "title": "Deutsches Lesebuch",
+  "authors": [
+    "Bock E."
+  ],
+  "year": "1881",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Breslau",
+  "publisher": "Königliche Universitäts und Verlags Buchhandlung",
+  "bibliography": "Bock E. Deutsches Lesebuch für Bedürfnisse des Doltschulunterrichts / Eduard Bock. – Breslau: Königliche Universitäts und Verlags Buchhandlung, 1881 (fragment).",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-b866f73c3a822e969cd8/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1-sKfTWypg8EPYYEKESuWhqrvH5Dk87iL/view",
+  "scanPreview": "additions/book-drive-b866f73c3a822e969cd8/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Deutsches Lesebuch",
+    "ru": "Скан издания «Deutsches Lesebuch»"
+  }
+}

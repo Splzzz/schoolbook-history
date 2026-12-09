@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-cd9c4aa949f4c9ed57ba",
+  "title": "Новая первинка",
+  "authors": [
+    "Деркачев И. П."
+  ],
+  "year": "1901",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "изд. А.Д. Ступина",
+  "bibliography": "Деркачев И. П. Новая первинка: Первые вопросы ребенка. – 3-е изд. – Москва: изд. А.Д. Ступина, 1901. – 31 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-cd9c4aa949f4c9ed57ba/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/10icZQAUADOgnX5FnMD21z0tI-ZoP0ZPj/view",
+  "scanPreview": "additions/book-drive-cd9c4aa949f4c9ed57ba/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Новая первинка",
+    "ru": "Скан издания «Новая первинка»"
+  }
+}

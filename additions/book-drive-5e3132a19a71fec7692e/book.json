@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-5e3132a19a71fec7692e",
+  "title": "Lesen und schreiben im Zwergenland",
+  "authors": [
+    "Kolar H."
+  ],
+  "year": "1929",
+  "country": {
+    "ru": "Австрия",
+    "en": "Austria"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Wien und Leipzig",
+  "publisher": "Österr Bundesverlag für Unterricht, Wissenschaft und Kuns",
+  "bibliography": "Kolar H. Lesen und schreiben im Zwergenland: Lesebuch / Heinrich Kolar, bilder von E. Kutzer. – Wien und Leipzig: Österr Bundesverlag für Unterricht, Wissenschaft und Kuns,1929. – 96 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-5e3132a19a71fec7692e/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1mVsF2PsuM2nFeYIHcwT7GYLD7tsx-yj_/view",
+  "scanPreview": "additions/book-drive-5e3132a19a71fec7692e/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Lesen und schreiben im Zwergenland",
+    "ru": "Скан издания «Lesen und schreiben im Zwergenland»"
+  }
+}

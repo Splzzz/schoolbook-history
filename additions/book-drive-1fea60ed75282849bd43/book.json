@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-1fea60ed75282849bd43",
+  "title": "Sequel to the English reader",
+  "authors": [
+    "Murray L."
+  ],
+  "year": "1825",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "Boston",
+  "publisher": "Published by T. Bedlington",
+  "bibliography": "Murray L. Sequel to the English reader: or, Elegant selections in prose and poetry / Lindley Murray. – Boston: Published by T. Bedlington, 1825. – 299 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-1fea60ed75282849bd43/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/150uZ75UTKGcIu-f8UTBhTi-Gos7l09Hc/view",
+  "scanPreview": "additions/book-drive-1fea60ed75282849bd43/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Sequel to the English reader",
+    "ru": "Скан издания «Sequel to the English reader»"
+  }
+}

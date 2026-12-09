@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-00b6ac624914e4b313f1",
+  "title": "Азбука.",
+  "authors": [],
+  "year": "1894",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Азбука, составленная Комиссиею учителей Екатеринбургского уезда. – Екатеринбург: Екатеринбургская земская управа. – Изд. 4-е, испр. и доп. – 1894. – 20 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-00b6ac624914e4b313f1/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1s-hAbvBX_k2SlqRG2tJwcine7nJtbgiD/view",
+  "scanPreview": "additions/book-drive-00b6ac624914e4b313f1/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Азбука.",
+    "ru": "Скан издания «Азбука.»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-d59669acc34871fde4bd",
+  "title": "Lesebuch fur Judische Kinder",
+  "authors": [
+    "Mendelsohn M."
+  ],
+  "year": "1779",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Berlin",
+  "publisher": "Christian Friedrich Voβ und Sohn",
+  "bibliography": "Mendelsohn M. Lesebuch fur Judische Kinder. – Berlin: Christian Friedrich Voβ und Sohn, 1779. – 29 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-d59669acc34871fde4bd/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1AEu58BrGVf7BiWkcJskNlEMonOO-po9k/view",
+  "scanPreview": "additions/book-drive-d59669acc34871fde4bd/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Lesebuch fur Judische Kinder",
+    "ru": "Скан издания «Lesebuch fur Judische Kinder»"
+  }
+}

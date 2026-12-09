@@ -1,0 +1,32 @@
+{
+  "id": "book-drive-f93ebee5303015857e37",
+  "title": "Новая деревня. Книга для чтения во 2 группе",
+  "authors": [
+    "В. И. Волынская",
+    "Е. Е. Соловьева",
+    "А. М. Смирнова"
+  ],
+  "year": "1928",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва; Ленинград",
+  "publisher": "Госиздат",
+  "bibliography": "Новая деревня. Книга для чтения во второй группе сельской школы / сост. В. И. Волынская, Е. Е. Соловьева, А. М. Смирнова и др. – Изд. 16-е, стереотип. – Москва; Ленинград: Госиздат, 1928. – 208 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-f93ebee5303015857e37/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1iMgoZvoz12WekFpj0HXoByli_Uhoyvh1/view",
+  "scanPreview": "additions/book-drive-f93ebee5303015857e37/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Новая деревня. Книга для чтения во 2 группе",
+    "ru": "Скан издания «Новая деревня. Книга для чтения во 2 группе»"
+  }
+}

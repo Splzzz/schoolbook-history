@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-43be2f25867a6eefeb54",
+  "title": "The Elson Readers. Book Three",
+  "authors": [
+    "Ellison W. H."
+  ],
+  "year": "1920",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "Chicago",
+  "publisher": "Scott, Foresman and Co",
+  "bibliography": "Ellison W. H. The Elson Readers. Book Three / William H. Ellison. – Chicago: Scott, Foresman and Co, 1920. – 340 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-43be2f25867a6eefeb54/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1KDpjXQfkeycBrcdzvmagb7LkAtKaECGf/view",
+  "scanPreview": "additions/book-drive-43be2f25867a6eefeb54/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The Elson Readers. Book Three",
+    "ru": "Скан издания «The Elson Readers. Book Three»"
+  }
+}

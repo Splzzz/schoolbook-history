@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-823d69357c8f1b4cdf9e",
+  "title": "Я могу читать",
+  "authors": [
+    "Дудышкина А. В."
+  ],
+  "year": "1908",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Тип. М. И. Акинфиева",
+  "bibliography": "Дудышкина А. В. Я могу читать!: букварь, составл. по амер. системе / А. Дудышкина. – Санкт-Петербург: Тип. М. И. Акинфиева, 1908. – 72 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-823d69357c8f1b4cdf9e/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1bmJDle4mBPZrE7_6NS1JeZGc7n6JbgPR/preview",
+  "scanPreview": "additions/book-drive-823d69357c8f1b4cdf9e/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Я могу читать",
+    "ru": "Скан издания «Я могу читать»"
+  }
+}

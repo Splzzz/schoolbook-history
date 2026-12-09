@@ -1,0 +1,32 @@
+{
+  "id": "book-drive-727b7859a48b18dffa14",
+  "title": "Букварь для самоедов",
+  "authors": [],
+  "year": "1895",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    },
+    {
+      "ru": "Самодийский",
+      "en": "Samoyedic"
+    }
+  ],
+  "place": "Архангельск",
+  "publisher": "Типо-литогр. С. М. Павлова",
+  "bibliography": "Букварь для самоедов, живущих в Архангельской губернии / Православ. Миссионер. о-во. – Архангельск: Типо-литогр. С. М. Павлова, 1895. – 20 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-727b7859a48b18dffa14/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1424dbpz9UAaHnkT9kXYuUh80RSUiNGtw/view",
+  "scanPreview": "additions/book-drive-727b7859a48b18dffa14/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь для самоедов",
+    "ru": "Скан издания «Букварь для самоедов»"
+  }
+}

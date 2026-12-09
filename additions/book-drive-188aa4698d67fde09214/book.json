@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-188aa4698d67fde09214",
+  "title": "Елка. Ч. 1 (альбом)",
+  "authors": [
+    "Дараган А. М."
+  ],
+  "year": "1874",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Дараган А.М. Елка: Подарок на Рождество. – 10-е изд., с 120 политипажами Плетча, Фрелиха и др. и 8 раскраш. табл. по рис. Г. Пилатти. – Санкт-Петербург: М.О. Вольф, ценз. 1874. [Ч. 1]. – 90 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-188aa4698d67fde09214/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/194txel-aM4YJWxIJvzCSleQT2Qcyir8v/preview",
+  "scanPreview": "additions/book-drive-188aa4698d67fde09214/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Елка. Ч. 1 (альбом)",
+    "ru": "Скан издания «Елка. Ч. 1 (альбом)»"
+  }
+}

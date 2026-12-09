@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-479b0dd7e1ccb4a55a10",
+  "title": "Русская азбука",
+  "authors": [
+    "Троицкий Н. Н."
+  ],
+  "year": "1922",
+  "country": {
+    "ru": "Эстония",
+    "en": "Estonia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Ревель",
+  "publisher": "Изд. книжного магазина Ф. Вассерман",
+  "bibliography": "Троицкий Н. Н. Русская азбука: чтение и письмо (с ударениями) по новой орфографии / Н. Н. Троицкий. – Ревель: Изд. книжного магазина Ф. Вассерман, 1922. – 70 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-479b0dd7e1ccb4a55a10/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1UNyf7aPspwi9-_r9d2zWV8iUqGesyQk_/view",
+  "scanPreview": "additions/book-drive-479b0dd7e1ccb4a55a10/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Русская азбука",
+    "ru": "Скан издания «Русская азбука»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-3e818ca8aad020a11807",
+  "title": "Наша грамота (фрагмент)",
+  "authors": [
+    "Ерошенко Н. М."
+  ],
+  "year": "1889",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Кишинев",
+  "publisher": "М. О. Шах",
+  "bibliography": "Ерошенко Н. М. Наша грамота: букварь для нар. шк.: пособие при обучении чтению и письму по звуковому способу: год 1-й / Н. М. Ерошенко. – Кишинев: М. О. Шах, 1889. – 88 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-3e818ca8aad020a11807/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1-bplHyYdG8YUzoSasVjuhWyNoxlmcnM5/view",
+  "scanPreview": "additions/book-drive-3e818ca8aad020a11807/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Наша грамота (фрагмент)",
+    "ru": "Скан издания «Наша грамота (фрагмент)»"
+  }
+}

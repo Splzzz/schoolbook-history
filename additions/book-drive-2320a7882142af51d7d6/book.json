@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-2320a7882142af51d7d6",
+  "title": "Heimatkunde der Stadt Basel",
+  "authors": [
+    "Kommission der freiwilligen Schulsynode"
+  ],
+  "year": "1903",
+  "country": {
+    "ru": "Швейцария",
+    "en": "Switzerland"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Zürich",
+  "publisher": "Institut Orell Füssli",
+  "bibliography": "Heimatkunde der Stadt Basel / Kommission der freiwilligen Schulsynode. – Zürich: Institut Orell Füssli, 1903. – 139 S.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-2320a7882142af51d7d6/preview.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1cq1iHjGO8uG1whXcCw7qn9-CuUfxxf-C/view",
+  "scanPreview": "additions/book-drive-2320a7882142af51d7d6/preview.jpg",
+  "coverAlt": {
+    "en": "Scan of Heimatkunde der Stadt Basel",
+    "ru": "Скан издания «Heimatkunde der Stadt Basel»"
+  }
+}

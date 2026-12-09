@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-d244c9d44d67f6082275",
+  "title": "В стране свободного труда",
+  "authors": [
+    "Гусева А. Г."
+  ],
+  "year": "1927",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Гусева А. Г. В стране свободного труда. Рабочая книга для городских школ малограмотных / А. Гусева; под ред. Д. Бондарева, Л. Фрид; ВЧК по ликвидации неграмотности при Главполитпросвете. Москва; Ленинград: Долой неграмотность, 1927 – 245 с.: ил., 1 л . карт.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-d244c9d44d67f6082275/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/18JbCXMun5_uUNOp5Nglr8xH3f3IryxdG/view",
+  "scanPreview": "additions/book-drive-d244c9d44d67f6082275/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of В стране свободного труда",
+    "ru": "Скан издания «В стране свободного труда»"
+  }
+}

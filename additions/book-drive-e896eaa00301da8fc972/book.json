@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-e896eaa00301da8fc972",
+  "title": "Second Reading-book",
+  "authors": [],
+  "year": "1843",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "Boston",
+  "publisher": "W.D. Ticknor & C°",
+  "bibliography": "Second Reading-book in the Primary School: Designed to Follow the Reading Lessons of «My First School-book». – Boston: W.D. Ticknor & C°, 1843. – 162 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-e896eaa00301da8fc972/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1jclLH6Kqx5d1tq98HCsDHHF5ODauBe59/view",
+  "scanPreview": "additions/book-drive-e896eaa00301da8fc972/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Second Reading-book",
+    "ru": "Скан издания «Second Reading-book»"
+  }
+}

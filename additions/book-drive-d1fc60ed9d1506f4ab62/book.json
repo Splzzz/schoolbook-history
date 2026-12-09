@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-d1fc60ed9d1506f4ab62",
+  "title": "The Galloping Guide to the ABC",
+  "authors": [],
+  "year": "",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "Banbury",
+  "publisher": "J. G. Rusher",
+  "bibliography": "The Galloping Guide to the ABC, or the Child’s Agreeable Introduction to a knowledge of the Gentlemen of the Alfphabet. – Banbury: J. G. Rusher, 1830s. – 18 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-d1fc60ed9d1506f4ab62/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1cIwwEtihYai-yLL6YWZW_D6V0Yaob5wJ/view",
+  "scanPreview": "additions/book-drive-d1fc60ed9d1506f4ab62/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The Galloping Guide to the ABC",
+    "ru": "Скан издания «The Galloping Guide to the ABC»"
+  }
+}

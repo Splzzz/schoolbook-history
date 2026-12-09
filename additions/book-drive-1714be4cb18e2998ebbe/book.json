@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-1714be4cb18e2998ebbe",
+  "title": "Азбука гражданская с нравоучениями (фототип. С изд. 1710)",
+  "authors": [],
+  "year": "1877",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "светопечать В. Я. Рейнгарта",
+  "bibliography": "Азбука гражданская с нравоучениями: Правлена рукою Петра Великого. – Санкт-Петербург: светопечать В. Я. Рейнгарта, 1877. – [4], 19с. Фототип. с изд. 1710.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-1714be4cb18e2998ebbe/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1q-AXu_BZVyFdrfHLn5lGI-Nq-t_yDotY/view",
+  "scanPreview": "additions/book-drive-1714be4cb18e2998ebbe/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Азбука гражданская с нравоучениями (фототип. С изд. 1710)",
+    "ru": "Скан издания «Азбука гражданская с нравоучениями (фототип. С изд. 1710)»"
+  }
+}

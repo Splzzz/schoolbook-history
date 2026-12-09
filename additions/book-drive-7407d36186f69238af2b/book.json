@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-7407d36186f69238af2b",
+  "title": "Abécédaire religieux",
+  "authors": [],
+  "year": "1830",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "Paris",
+  "publisher": "chez Belin-Le Prieur",
+  "bibliography": "Abécédaire religieux, moral, instructif et amusant :suivid'élémentsd'arithmétique, à la portée des enfants. – Paris: chez Belin-Le Prieur, 1830. – 84 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-7407d36186f69238af2b/preview.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1jxyjgMM38wPWHa3XvoWmPR0ULhp-DM_Z/view",
+  "scanPreview": "additions/book-drive-7407d36186f69238af2b/preview.jpg",
+  "coverAlt": {
+    "en": "Scan of Abécédaire religieux",
+    "ru": "Скан издания «Abécédaire religieux»"
+  }
+}

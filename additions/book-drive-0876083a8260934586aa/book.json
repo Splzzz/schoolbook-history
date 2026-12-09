@@ -1,0 +1,31 @@
+{
+  "id": "book-drive-0876083a8260934586aa",
+  "title": "Fröhlicher Anfang (fragment)",
+  "authors": [
+    "Eckhardt K.",
+    "Lüllwitz A."
+  ],
+  "year": "1913",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Frankfurt am Main",
+  "publisher": "Moritz Diesterweg",
+  "bibliography": "Eckhardt K., Lüllwitz A. Fröhlicher Anfang: Ein erstes Lesebuch / Karl Eckhardt, Adolf Lüllwitz. – Frankfurt am Main: Moritz Diesterweg, 1913. – 93 s. (fragment)",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-0876083a8260934586aa/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/11dzfgVbbcU562dgLg41zg96RZ2rUFaBU/view",
+  "scanPreview": "additions/book-drive-0876083a8260934586aa/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Fröhlicher Anfang (fragment)",
+    "ru": "Скан издания «Fröhlicher Anfang (fragment)»"
+  }
+}

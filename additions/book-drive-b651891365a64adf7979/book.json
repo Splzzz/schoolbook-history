@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-b651891365a64adf7979",
+  "title": "The fifth reader. Butler’s Series",
+  "authors": [],
+  "year": "1883",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "Philadelphia",
+  "publisher": "E. H. Butler & Co.",
+  "bibliography": "The fifth reader. Butler’s Series. – Philadelphia: E. H. Butler & Co., 1883. – 384 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-b651891365a64adf7979/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1PhygpMEhqWP7zmT3x-hy6oKEVFhd495_/view",
+  "scanPreview": "additions/book-drive-b651891365a64adf7979/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The fifth reader. Butler’s Series",
+    "ru": "Скан издания «The fifth reader. Butler’s Series»"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-3ca38912ac365ac6700a",
+  "title": "Русская азбука в картинках",
+  "authors": [],
+  "year": "1911",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Т-во И. Д. Сытина",
+  "bibliography": "Русская азбука в картинках. – Москва: Т-во И. Д. Сытина, 1911. – 8 с., 6 л. цв. ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-3ca38912ac365ac6700a/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1InBgqKzaNxXdbvz8EiKdpen8seVBqXTk/view",
+  "scanPreview": "additions/book-drive-3ca38912ac365ac6700a/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Русская азбука в картинках",
+    "ru": "Скан издания «Русская азбука в картинках»"
+  }
+}

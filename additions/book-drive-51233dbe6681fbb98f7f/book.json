@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-51233dbe6681fbb98f7f",
+  "title": "Учебник русской грамматики",
+  "authors": [
+    "Буслаев Ф. И."
+  ],
+  "year": "1869",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "бр. Салаевы",
+  "bibliography": "Буслаев Ф. И. Учебник русской грамматики, сближенной с церковно-славянскою, с приложением образцов грамматического разбора: Для сред. учеб. заведений / Сост. Ф. Буслаев. – Москва: бр. Салаевы, 1869. – VIII, 286 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-51233dbe6681fbb98f7f/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/14WxtIo6Y2LOI-VbcIZ9Ty4cAmhGFqi9Y/view",
+  "scanPreview": "additions/book-drive-51233dbe6681fbb98f7f/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Учебник русской грамматики",
+    "ru": "Скан издания «Учебник русской грамматики»"
+  }
+}

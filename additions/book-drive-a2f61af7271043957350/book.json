@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-a2f61af7271043957350",
+  "title": "A new guide to the English tongue",
+  "authors": [
+    "Thomas Dilworth"
+  ],
+  "year": "1816",
+  "country": {
+    "ru": "Канада",
+    "en": "Canada"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "Montreal",
+  "publisher": "Nahum Mower",
+  "bibliography": "Dilworth Thomas A new guide to the English tongue: in five parts / Th. Dilworth. – Montreal: Nahum Mower, 1816. – 156 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-a2f61af7271043957350/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1cfOF-A2AJ-eU9_yXGiQwlc8cULSGUGrj/view",
+  "scanPreview": "additions/book-drive-a2f61af7271043957350/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of A new guide to the English tongue",
+    "ru": "Скан издания «A new guide to the English tongue»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-142c4d9346903867f60b",
+  "title": "Азбука (перенабор)",
+  "authors": [
+    "Василий Фёдорович Бурцов-Протопопов"
+  ],
+  "year": "1885",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Бурцов-Протопопов Василий Фёдорович Азбука. – 1-е изд. – Москва: Тип. Единоверцев, 22 августа 1885. – 110, [2 п.] л.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-142c4d9346903867f60b/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1ZliWtIidX5YVfTbmdiP-mh1ZW_tPsaqv/view",
+  "scanPreview": "additions/book-drive-142c4d9346903867f60b/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Азбука (перенабор)",
+    "ru": "Скан издания «Азбука (перенабор)»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-68f42650af9ebfdf7dca",
+  "title": "Книжка-беседа",
+  "authors": [
+    "Трескин А. Ф."
+  ],
+  "year": "1898",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Одесса",
+  "publisher": "Е. П. Распопов",
+  "bibliography": "Трескин А. Ф. Книжка-беседа: учеб. пособие, применен. к обучению рус. яз. в инородч. нач. училищах Юга России. Ч. 1-2 / А. Ф. Трескин. – Одесса: Е. П. Распопов, 1898-1899. – Ч. 1: Курс 1-го года обучения. – 1898. – 48 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-68f42650af9ebfdf7dca/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1Eaj0HvOWX2DkyujGAvCIgWGJLG4e8d_S/view",
+  "scanPreview": "additions/book-drive-68f42650af9ebfdf7dca/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Книжка-беседа",
+    "ru": "Скан издания «Книжка-беседа»"
+  }
+}

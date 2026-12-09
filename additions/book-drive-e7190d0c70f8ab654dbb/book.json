@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-e7190d0c70f8ab654dbb",
+  "title": "Азбука",
+  "authors": [
+    "Ермин Н. Я."
+  ],
+  "year": "1902",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Петербург. учеб. магазин",
+  "bibliography": "Ермин Н. Я. Азбука совместного обучения чтению и письму [Текст] / сост. Н. Я. Ермин, Н. Некрасов. – Изд.12-е, испр. – Санкт-Петербург: Петербург. учеб. магазин,1902. – 32 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-e7190d0c70f8ab654dbb/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1lsrwh76mojE1jdP8Pb2u5IR6Fd1Si_7Q/view",
+  "scanPreview": "additions/book-drive-e7190d0c70f8ab654dbb/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Азбука",
+    "ru": "Скан издания «Азбука»"
+  }
+}

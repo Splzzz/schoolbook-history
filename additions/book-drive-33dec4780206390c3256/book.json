@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-33dec4780206390c3256",
+  "title": "Азбука по новому способу",
+  "authors": [
+    "Викторин [Любимов]"
+  ],
+  "year": "1871",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Тип. А. Траншеля",
+  "bibliography": "Викторин [Любимов] [В. Д.] Азбука по новому способу обучать детей грамоте Архимандрита Викторина / [В. Д.] Викторин [Любимов]. – Изд. 3-е, вновь доп. – Санкт-Петербург: Тип. А. Траншеля, 1871. – 132с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-33dec4780206390c3256/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1K9QzK0JNZztXSZYCkPvDt5FYzV3qOG5U/view",
+  "scanPreview": "additions/book-drive-33dec4780206390c3256/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Азбука по новому способу",
+    "ru": "Скан издания «Азбука по новому способу»"
+  }
+}

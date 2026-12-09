@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-870ebcc222808f099042",
+  "title": "Азбука",
+  "authors": [
+    "Бунаков Н. Ф."
+  ],
+  "year": "1907",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Паровая скоропечатня М. М. Гутзаца",
+  "bibliography": "Бунаков Н. Ф. Азбука и уроки чтения и письма в 3-х книжках. Учебное пособие / Бунаков Н. – 87-е изд. – Санкт-Петербург: Паровая скоропечатня М. М. Гутзаца, 1907. – 41с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-870ebcc222808f099042/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1mL2u5olC4QO9HO28EbmnNA07gEThqqMw/view",
+  "scanPreview": "additions/book-drive-870ebcc222808f099042/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Азбука",
+    "ru": "Скан издания «Азбука»"
+  }
+}

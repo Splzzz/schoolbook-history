@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-c5378540fe6ffee1979c",
+  "title": "Mein erstes Schulbuch",
+  "authors": [],
+  "year": "1936",
+  "country": {
+    "ru": "Швейцария",
+    "en": "Switzerland"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Einsiedeln",
+  "publisher": "verlagsanstalt Benziger & Co",
+  "bibliography": "Mein erstes Schulbuch. Im Auftrage des Erziehungsdepartements des Kantons Wallis. – Einsiedeln: verlagsanstalt Benziger & Co, 1936. – 92 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-c5378540fe6ffee1979c/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1pNSpJWB-FameJzIRIUOY3d0IKgeShtaI/view",
+  "scanPreview": "additions/book-drive-c5378540fe6ffee1979c/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Mein erstes Schulbuch",
+    "ru": "Скан издания «Mein erstes Schulbuch»"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-2465b8124f6f04dbbdd3",
+  "title": "Blumen-Alphabet, ein Strauß gemüthlicher Erzählungen",
+  "authors": [],
+  "year": "1833",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Nürnberg",
+  "publisher": "G.N. Renner & Comp.",
+  "bibliography": "Blumen-Alphabet, ein Strauß gemüthlicher Erzählungen, zur Bildun gjugendlicher Seelen gewunden: Mit 24 feinen Blumen-Abbildungen. – Nürnberg: G.N. Renner & Comp., 1833. – 80 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-2465b8124f6f04dbbdd3/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1MAOnNWf49UqqmyTldcW3Z1qVL7S5_skD/view",
+  "scanPreview": "additions/book-drive-2465b8124f6f04dbbdd3/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Blumen-Alphabet, ein Strauß gemüthlicher Erzählungen",
+    "ru": "Скан издания «Blumen-Alphabet, ein Strauß gemüthlicher Erzählungen»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-9b26aa6dfe9a1f9c517a",
+  "title": "Новая краткая азбука",
+  "authors": [
+    "Васин"
+  ],
+  "year": "1917",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Васин. Новая краткая азбука: с рис. / сост. Васин, учитель. – Москва, 1917. – 64 с. – На обл.: Народная азбука.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-9b26aa6dfe9a1f9c517a/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/15ZgPBV4kAsKLfyd6wcfsYwSohdBmo-gi/view",
+  "scanPreview": "additions/book-drive-9b26aa6dfe9a1f9c517a/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Новая краткая азбука",
+    "ru": "Скан издания «Новая краткая азбука»"
+  }
+}

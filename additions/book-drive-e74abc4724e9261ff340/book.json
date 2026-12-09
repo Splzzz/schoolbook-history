@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-e74abc4724e9261ff340",
+  "title": "Будем учиться",
+  "authors": [
+    "Голант Е. Я."
+  ],
+  "year": "1930",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Ленинград",
+  "publisher": "Долой неграмотность",
+  "bibliography": "Голант Е. Я. Будем учиться. Городской букварь для взрослых / Е. Я. Голант, Е. Виссель. – Изд. 12-е, перераб. – Ленинград: Долой неграмотность, 1930. – 63 с.: ил. – (Всероссийская Чрезвычайная Комиссия по ликвидации неграмотности при Главполитпросвете).",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-e74abc4724e9261ff340/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1zXxdgJIKp4oWO-MRwiI7YhaDGLpstetB/view",
+  "scanPreview": "additions/book-drive-e74abc4724e9261ff340/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Будем учиться",
+    "ru": "Скан издания «Будем учиться»"
+  }
+}

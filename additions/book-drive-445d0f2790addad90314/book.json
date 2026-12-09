@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-445d0f2790addad90314",
+  "title": "Abécédaire a l'usage des écoles chrétiennes",
+  "authors": [],
+  "year": "1813",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "Paris",
+  "publisher": "Pierre Blanchard",
+  "bibliography": "Abécédaire a l'usage des écoles chrétiennes, ou Leçons de lecture tirées de l'Histoire sainte. Avec des gravures coloriées. – Seconde édition. – Paris: Pierre Blanchard, 1813. – 35 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-445d0f2790addad90314/preview.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1eoUiRa2qyzurFiWmRrMy92TZNcUo5mZJ/view",
+  "scanPreview": "additions/book-drive-445d0f2790addad90314/preview.jpg",
+  "coverAlt": {
+    "en": "Scan of Abécédaire a l'usage des écoles chrétiennes",
+    "ru": "Скан издания «Abécédaire a l'usage des écoles chrétiennes»"
+  }
+}

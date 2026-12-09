@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-1d0a045f03963d4b1a10",
+  "title": "Хрестоматия ч. 1",
+  "authors": [
+    "Браиловская С. М."
+  ],
+  "year": "1935",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Учпедгиз",
+  "bibliography": "Браиловская С. М. Хрестоматия по литературе для начальной школы. Ч. 1: 3-й год обучения / С. М. Браиловская, М. А. Рыбникова; ил.: Д. Н. Кардовский, Б. А. Дегтярев, П. В. Мальков, Д. А. Шмаринов. – Изд. 3-е. – Москва: Учпедгиз, 1935. – 128 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-1d0a045f03963d4b1a10/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1Hn94RlcP0TlNOvWvVCCmGGHkl4AqxtOZ/view",
+  "scanPreview": "additions/book-drive-1d0a045f03963d4b1a10/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Хрестоматия ч. 1",
+    "ru": "Скан издания «Хрестоматия ч. 1»"
+  }
+}

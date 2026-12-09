@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-7e1f982e240608ae741c",
+  "title": "Bei uns zu Haus (fragment)",
+  "authors": [
+    "Gansberg F."
+  ],
+  "year": "1924",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Gansberg F. Bei uns zu Haus: Eine Fibel für kleine Stadtleute / Friz Gansberg. –Leipzig: R. Voigtländer, 1924. – 103 s. (fragment)",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-7e1f982e240608ae741c/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1nBGYmuFLlv02BgFghKWQu4vhjQ7Hn_sy/view",
+  "scanPreview": "additions/book-drive-7e1f982e240608ae741c/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Bei uns zu Haus (fragment)",
+    "ru": "Скан издания «Bei uns zu Haus (fragment)»"
+  }
+}

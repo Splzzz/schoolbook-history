@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-2778f7dda497cfe06126",
+  "title": "Школа и город",
+  "authors": [
+    "Богоявленский Л. П."
+  ],
+  "year": "1930",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва; Ленинград",
+  "publisher": "Гос. изд-во",
+  "bibliography": "Богоявленский Л.П. Школа и город: Букварь / Л.П. Богоявленский. – 3-е изд. – Москва; Ленинград: Гос. изд-во, 1930. – 64 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-2778f7dda497cfe06126/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1GA-nsMzUaq-Y-yNofN6mlHi6RHBCvQpW/view",
+  "scanPreview": "additions/book-drive-2778f7dda497cfe06126/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Школа и город",
+    "ru": "Скан издания «Школа и город»"
+  }
+}

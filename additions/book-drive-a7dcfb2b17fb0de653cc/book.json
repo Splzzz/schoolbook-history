@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-a7dcfb2b17fb0de653cc",
+  "title": "Новейшая полная Российская азбука",
+  "authors": [],
+  "year": "1857",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Издание книгопродавца Салаева",
+  "bibliography": "Новейшая полная Российская азбука, заключающая в молитве здравого изречения, правила учтивости, понятия нужные для юношей, всякого христианства, священную историю ветхого и нового завета, анекдоты, повести, басни, стихотворения для детей с гравированными картинками. – Москва: Издание книгопродавца Салаева, 1857. – 72 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-a7dcfb2b17fb0de653cc/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1bYav3FyAHnCkwR3dqvhZzjRZqFkGh5GX/view",
+  "scanPreview": "additions/book-drive-a7dcfb2b17fb0de653cc/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Новейшая полная Российская азбука",
+    "ru": "Скан издания «Новейшая полная Российская азбука»"
+  }
+}

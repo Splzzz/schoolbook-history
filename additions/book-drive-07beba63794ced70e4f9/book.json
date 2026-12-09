@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-07beba63794ced70e4f9",
+  "title": "Златоцвет. Часть 2. Книга 1",
+  "authors": [
+    "А. И. Зачиняев"
+  ],
+  "year": "1911",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Новая школа",
+  "bibliography": "Зачиняев А. И. Златоцвет: книга для чтения и для списывания / сост. А. И. Зачиняев; [ил. И. Билибина]. – Санкт-Петербург: Новая школа, 1911. – (Психологическая система обучения). – Ч. 2. Кн. 1. – 176, VII, 2.",
+  "keywords": [],
+  "pdf": "",
+  "cloudUrl": "https://drive.google.com/file/d/1v5HwRyjhf_gL6gwogBoTWsvv6Ps_LgJg/preview",
+  "cover": "additions/book-drive-07beba63794ced70e4f9/copy.jpg",
+  "scanPreview": "additions/book-drive-07beba63794ced70e4f9/copy.jpg",
+  "coverAlt": {
+    "ru": "Изображение издания «Златоцвет. Часть 2. Книга 1»",
+    "en": "Image from Златоцвет. Часть 2. Книга 1"
+  }
+}

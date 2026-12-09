@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-40ae5a92752aecd26f9b",
+  "title": "The new royal readers",
+  "authors": [],
+  "year": "1884",
+  "country": {
+    "ru": "Великобритания",
+    "en": "Great Britain"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "London",
+  "publisher": "T. Nelson and Sons",
+  "bibliography": "The new royal readers adapted to the latest requirements of the educational departments. № 5. – London: T. Nelson and Sons, 1884. – 253 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-40ae5a92752aecd26f9b/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1-SY0MkfVSpdRqhqqTox0G8YV6Gbgbf9A/view",
+  "scanPreview": "additions/book-drive-40ae5a92752aecd26f9b/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The new royal readers",
+    "ru": "Скан издания «The new royal readers»"
+  }
+}

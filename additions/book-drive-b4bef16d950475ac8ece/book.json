@@ -1,0 +1,32 @@
+{
+  "id": "book-drive-b4bef16d950475ac8ece",
+  "title": "Русский букварь Родная школа",
+  "authors": [],
+  "year": "1913",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    },
+    {
+      "ru": "Церковнославянский",
+      "en": "Church Slavonic"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "В. Д. Корчагин",
+  "bibliography": "Русский букварь «Родная школа»: с церковно-славянской азбукой, с раскрашенными картинками, со множеством рисунков, с прописью и образцами детского рисования / сост. под ред. и с предисл. А. Д. Италинского, Л. Сахаровой и др. учащими в нар. шк. / сост. А. Д. Италинский, Л. Сахарова – Москва: В. Д. Корчагин, 1913. – 68, II с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-b4bef16d950475ac8ece/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1N-O6W3NTxDvwPzsF9Zn85cenCadKsBWY/preview",
+  "scanPreview": "additions/book-drive-b4bef16d950475ac8ece/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Русский букварь Родная школа",
+    "ru": "Скан издания «Русский букварь Родная школа»"
+  }
+}

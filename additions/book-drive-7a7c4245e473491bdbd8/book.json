@@ -1,0 +1,32 @@
+{
+  "id": "book-drive-7a7c4245e473491bdbd8",
+  "title": "Ручеек",
+  "authors": [
+    "Богоявленский Л. П.",
+    "Рыбникова М. А.",
+    "Жебунева М. Н."
+  ],
+  "year": "1930",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва; Ленинград",
+  "publisher": "Гос. изд-во",
+  "bibliography": "Богоявленский Л.П., Рыбникова М.А., Жебунева М.Н. Ручеек: Букварь для деревенской школы / Л. П. Богоявленский, М. Н. Жебунева, М. А. Рыбникова. – 8-е изд. – Москва; Ленинград: Гос. изд-во, 1930. – 64 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-7a7c4245e473491bdbd8/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1Nql4466KkILH0rcCjpxJIxO4a6nY95wf/view",
+  "scanPreview": "additions/book-drive-7a7c4245e473491bdbd8/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Ручеек",
+    "ru": "Скан издания «Ручеек»"
+  }
+}

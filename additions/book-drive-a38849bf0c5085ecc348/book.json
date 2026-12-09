@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-a38849bf0c5085ecc348",
+  "title": "Nauka ku czytniu",
+  "authors": [],
+  "year": "1556",
+  "country": {
+    "ru": "Польша",
+    "en": "Poland"
+  },
+  "languages": [
+    {
+      "ru": "Польский",
+      "en": "Polish"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Nauka ku czytniu dziatkam małym pisma polskiego. – Poznań, 1556. – 8 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-a38849bf0c5085ecc348/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1yaCsTHJWAfLdmjLUB9o9oLLcVzXsyXPZ/view",
+  "scanPreview": "additions/book-drive-a38849bf0c5085ecc348/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Nauka ku czytniu",
+    "ru": "Скан издания «Nauka ku czytniu»"
+  }
+}

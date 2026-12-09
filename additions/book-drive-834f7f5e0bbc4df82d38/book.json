@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-834f7f5e0bbc4df82d38",
+  "title": "Азбука. Начальное учение",
+  "authors": [],
+  "year": "1790",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "[Супрасль]",
+  "publisher": "Супрасльская типография",
+  "bibliography": "Азбука. Начальное учение хотящим учитися книг божественного писания. – [Супрасль]: Супрасльская типография, 1790. – 17 л.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-834f7f5e0bbc4df82d38/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1tNKBnywgpdKr_nWF2QJFVx23Cph5JZK7/view",
+  "scanPreview": "additions/book-drive-834f7f5e0bbc4df82d38/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Азбука. Начальное учение",
+    "ru": "Скан издания «Азбука. Начальное учение»"
+  }
+}

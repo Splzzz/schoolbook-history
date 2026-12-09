@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-15d0477e4e8859aab9b2",
+  "title": "Детский друг",
+  "authors": [],
+  "year": "1873",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "изд. Ф. И. Анского",
+  "bibliography": "Детский друг. Азбука и книжка для чтения. С описанием племен, населяющих Россию. – изд. 2-е, испр. и доп. – Москва: изд. Ф. И. Анского, 1873. – 67 с., 9 л. ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-15d0477e4e8859aab9b2/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1GsJSvYloLtwZKImnu3HmKq9fGmpkBznO/view",
+  "scanPreview": "additions/book-drive-15d0477e4e8859aab9b2/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Детский друг",
+    "ru": "Скан издания «Детский друг»"
+  }
+}

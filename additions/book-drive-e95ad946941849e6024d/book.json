@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-e95ad946941849e6024d",
+  "title": "Краткий курс русской грамматики",
+  "authors": [
+    "Молчанов М."
+  ],
+  "year": "1876",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Типография И. И. Глазунова",
+  "bibliography": "Молчанов М. Краткий курс русской грамматики / М. Молчанов. – Санкт-Петербург: Типография И. И. Глазунова, 1876. – 32 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-e95ad946941849e6024d/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1Pa7WtLUqFjj1MCDp0EFiF_sZqnT_R-DL/view",
+  "scanPreview": "additions/book-drive-e95ad946941849e6024d/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Краткий курс русской грамматики",
+    "ru": "Скан издания «Краткий курс русской грамматики»"
+  }
+}

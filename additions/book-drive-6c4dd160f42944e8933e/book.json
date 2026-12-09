@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-6c4dd160f42944e8933e",
+  "title": "Жизнь народов",
+  "authors": [
+    "Водовозова Е. Н."
+  ],
+  "year": "1875",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Типография. Ф. Сущинскаго",
+  "bibliography": "Водовозова Е. Н. Жизнь европейских народов. Географические рассказы / Е. Н. Водовозова. – Санкт-Петербург: Типография. Ф. Сущинскаго,1875. – 553 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-6c4dd160f42944e8933e/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1rdyI-JBzhmn452QojcpGLxA6aQM_N7h-/preview",
+  "scanPreview": "additions/book-drive-6c4dd160f42944e8933e/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Жизнь народов",
+    "ru": "Скан издания «Жизнь народов»"
+  }
+}

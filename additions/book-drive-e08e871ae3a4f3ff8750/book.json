@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-e08e871ae3a4f3ff8750",
+  "title": "Introduction to the English reader",
+  "authors": [
+    "Lindley Murrey"
+  ],
+  "year": "1835",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "Boston",
+  "publisher": "R.S. Davis",
+  "bibliography": "Murrey Lindley Introduction to the English reader, or A selection of pieces, in prose and poetry ... To which are added, rules and observations for assisting children to read with propriety ... to which, by the aid of a key, is scrupulously applied Mr. Walkers' pronunciation ... – Boston: R.S. Davis, 1835. – 168 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-e08e871ae3a4f3ff8750/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1g9NePEWWbWzaVgac5QCnw64IsgoOs2WA/view",
+  "scanPreview": "additions/book-drive-e08e871ae3a4f3ff8750/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Introduction to the English reader",
+    "ru": "Скан издания «Introduction to the English reader»"
+  }
+}

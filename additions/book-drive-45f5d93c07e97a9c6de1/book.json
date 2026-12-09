@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-45f5d93c07e97a9c6de1",
+  "title": "Азбука и чтение для перваго возраста Часть 2",
+  "authors": [
+    "Вельтман Е. И."
+  ],
+  "year": "1862",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "[б. и.]",
+  "bibliography": "Вельтман Е. И. Азбука и чтение для первого возраста. Ч. 1-2 / Е. И. Вельтман. – Москва: [б. и.], 1862. – Ч. 2. – 218 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-45f5d93c07e97a9c6de1/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1CsoMELbT9u8jgnW5DOTi1OWlePidlgGk/view",
+  "scanPreview": "additions/book-drive-45f5d93c07e97a9c6de1/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Азбука и чтение для перваго возраста Часть 2",
+    "ru": "Скан издания «Азбука и чтение для перваго возраста Часть 2»"
+  }
+}

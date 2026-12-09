@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-16cec61d3dfafd2bce3f",
+  "title": "Граматка",
+  "authors": [
+    "Крушельницький А."
+  ],
+  "year": "1922",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Украинский",
+      "en": "Ukrainian"
+    }
+  ],
+  "place": "Киïв, Відень, Львiв",
+  "publisher": "Земля",
+  "bibliography": "Крушельницький А. Граматка (буквар) і Перша читанка для першого року науки. Малюнки: Юрка Вовка, Олени Кульчицькоï, Франца Пляхи, Юрка Русова. – Киïв, Відень, Львiв: Земля, 1922. – 136 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-16cec61d3dfafd2bce3f/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1491eXq9rJnudzt_bDGzvIdNf3lP94kcH/view",
+  "scanPreview": "additions/book-drive-16cec61d3dfafd2bce3f/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Граматка",
+    "ru": "Скан издания «Граматка»"
+  }
+}

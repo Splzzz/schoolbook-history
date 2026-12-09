@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-030a7e898b07667b38ed",
+  "title": "Abécédaire ou éléments de la lecture française",
+  "authors": [],
+  "year": "1860",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "Paris",
+  "publisher": "librairie Ch. Cauvin et imprimerie de Sucdet Fils",
+  "bibliography": "Abécédaire ou éléments de la lecture française. – Paris: librairie Ch. Cauvin et imprimerie de Sucdet Fils, 1860. – 24 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-030a7e898b07667b38ed/preview.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/19raf-zBr5HorgtGMbHL7CaG-qnUJslEm/view",
+  "scanPreview": "additions/book-drive-030a7e898b07667b38ed/preview.jpg",
+  "coverAlt": {
+    "en": "Scan of Abécédaire ou éléments de la lecture française",
+    "ru": "Скан издания «Abécédaire ou éléments de la lecture française»"
+  }
+}

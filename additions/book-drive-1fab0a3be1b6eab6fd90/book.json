@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-1fab0a3be1b6eab6fd90",
+  "title": "Nouvel Alphabet français",
+  "authors": [],
+  "year": "1852",
+  "country": {
+    "ru": "Франция",
+    "en": "France"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "Paris",
+  "publisher": "Baudry, librairie européenne",
+  "bibliography": "Nouvel alphabet français gradué, facile instructif, récréatif et moral orné de 140 vignettes, lettres ornées, etc. – Paris: Baudry, librairie européenne, 1852. – 68 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-1fab0a3be1b6eab6fd90/preview.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1lLMVlf2M2J_xHvJ9CG1GNRs85DnTishr/view",
+  "scanPreview": "additions/book-drive-1fab0a3be1b6eab6fd90/preview.jpg",
+  "coverAlt": {
+    "en": "Scan of Nouvel Alphabet français",
+    "ru": "Скан издания «Nouvel Alphabet français»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-e2d6bf596b40a7001547",
+  "title": "Практические уроки русской грамматики",
+  "authors": [
+    "Греч Н. И."
+  ],
+  "year": "1832",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "тип. издателя",
+  "bibliography": "Греч Н. И. Практические уроки русской грамматики, изданные Николаем Гречем / Н. И. Греч. – Санкт-Петербург: тип. издателя, 1832. – 346 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-e2d6bf596b40a7001547/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1uQBjtBhlyA9ONrVj8Ogu6LsjUcwo82xa/preview",
+  "scanPreview": "additions/book-drive-e2d6bf596b40a7001547/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Практические уроки русской грамматики",
+    "ru": "Скан издания «Практические уроки русской грамматики»"
+  }
+}

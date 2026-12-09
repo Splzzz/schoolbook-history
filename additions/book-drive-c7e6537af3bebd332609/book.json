@@ -1,0 +1,34 @@
+{
+  "id": "book-drive-c7e6537af3bebd332609",
+  "title": "Наша азбука",
+  "authors": [
+    "Белый В."
+  ],
+  "year": "1898",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    },
+    {
+      "ru": "Церковнославянский",
+      "en": "Church Slavonic"
+    }
+  ],
+  "place": "Одесса",
+  "publisher": "тип. Л. Нитче",
+  "bibliography": "Белый В. Наша азбука с примерами правильного чтения и главными правилами русской и церковно-славянской грамматики / В. Белый. – Одесса: тип. Л. Нитче, 1898. – 100 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-c7e6537af3bebd332609/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1YBhTTgmfybBZYK05qs7ZCmkPcUy2uysJ/view",
+  "scanPreview": "additions/book-drive-c7e6537af3bebd332609/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Наша азбука",
+    "ru": "Скан издания «Наша азбука»"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "book-drive-a195d7a72965c7d90c77",
+  "title": "Abécédaire français à l’usage des enfants russes. Французская азбука для русских детей",
+  "authors": [],
+  "year": "1856",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Французский",
+      "en": "French"
+    },
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Типография Императорской Академии наук",
+  "bibliography": "Abécédaire français à l’usage des enfants russes. Французская азбука для русских детей. – Санкт-Петербург: типография Императорской Академии наук, 1856.",
+  "keywords": [],
+  "pdf": "",
+  "cloudUrl": "https://drive.google.com/file/d/1p4DSwqTqPQDOa9NNhDBlL6eXPqnXGLqP/view",
+  "cover": "additions/book-drive-a195d7a72965c7d90c77/copy.jpg",
+  "scanPreview": "additions/book-drive-a195d7a72965c7d90c77/copy.jpg",
+  "coverAlt": {
+    "ru": "Изображение издания «Abécédaire français à l’usage des enfants russes. Французская азбука для русских детей»",
+    "en": "Image from Abécédaire français à l’usage des enfants russes. Французская азбука для русских детей"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-6859192c0116fe4c75c6",
+  "title": "Подвижная азбука",
+  "authors": [
+    "Главинский И."
+  ],
+  "year": "1867",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "[Санкт-Петербург]",
+  "publisher": "Тип. Майкова",
+  "bibliography": "Главинский И. Подвижная русская азбука Ив. Главинского. Листы крупных букв, печатных и рукописных, знаки остановок и цифры: пособие для домашнего и училищного обучения грамоте / И. Главинский. – [Санкт-Петербург]: Тип. Майкова, 1867.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-6859192c0116fe4c75c6/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1B3WqekHcDA9oGWP7_WHxhlu_B-v2QPOX/view",
+  "scanPreview": "additions/book-drive-6859192c0116fe4c75c6/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Подвижная азбука",
+    "ru": "Скан издания «Подвижная азбука»"
+  }
+}

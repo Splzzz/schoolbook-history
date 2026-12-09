@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-cecf2fc707a2fa0d4d04",
+  "title": "Грамоту в колхозы",
+  "authors": [
+    "Воскресенский В. Д."
+  ],
+  "year": "1932",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Смоленск",
+  "publisher": "Западное областное гос. издательство",
+  "bibliography": "Воскресенский В. Д. Грамоту в колхозы: букварь для сел. шк. Моск. обл. / В. Д. Воскресенский, Р. Павловская. – Смоленск: Западное областное гос. издательство, 1932. – 64 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-cecf2fc707a2fa0d4d04/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1pgLdzgmWenst3aSV0s7MWzrSzrTHxyEl/view",
+  "scanPreview": "additions/book-drive-cecf2fc707a2fa0d4d04/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Грамоту в колхозы",
+    "ru": "Скан издания «Грамоту в колхозы»"
+  }
+}

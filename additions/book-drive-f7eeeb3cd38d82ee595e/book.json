@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-f7eeeb3cd38d82ee595e",
+  "title": "Das ABC cum notis variorum",
+  "authors": [],
+  "year": "1695",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Leipzig, Dresden",
+  "publisher": "J. C. Miethen und J.C. Zimmerman",
+  "bibliography": "Das ABC cum notis variorum. Herausgegeben von einem dessen.... – Leipzig, Dresden: J. C. Miethen und J.C. Zimmerman, 1695. – 212 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-f7eeeb3cd38d82ee595e/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1UFPnIvX078y9onAyjLH1PeQZ_GatLPke/preview",
+  "scanPreview": "additions/book-drive-f7eeeb3cd38d82ee595e/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Das ABC cum notis variorum",
+    "ru": "Скан издания «Das ABC cum notis variorum»"
+  }
+}

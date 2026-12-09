@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-09bb48fe7f97d2d5f464",
+  "title": "Русская азбука (фрагмент)",
+  "authors": [
+    "Главинский И."
+  ],
+  "year": "1861",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Тип. Департамента внеш. торговли",
+  "bibliography": "Главинский И. Русская азбука для народного употребления: сост. по «Рук. к изучению рус. грамоты и счисления» / Ив. Главинский. – Санкт-Петербург: Тип. Департамента внеш. торговли, 1861. – 30 с., 1 л. табл.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-09bb48fe7f97d2d5f464/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1UwTCn9MiksaTkqCBH0xXZnjZqEQ8xrNN/view",
+  "scanPreview": "additions/book-drive-09bb48fe7f97d2d5f464/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Русская азбука (фрагмент)",
+    "ru": "Скан издания «Русская азбука (фрагмент)»"
+  }
+}

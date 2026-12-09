@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-9fb9e608daef836f1342",
+  "title": "The Baldwin primer",
+  "authors": [
+    "Kirk M."
+  ],
+  "year": "1899",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "New York, Cincinnati, Chicago",
+  "publisher": "American Book Company",
+  "bibliography": "Kirk M. The Baldwin primer / M. Kirk. – New York, Cincinnati, Chicago: American Book Company, 1899. – 128 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-9fb9e608daef836f1342/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/13Jtyiuno-HjPB6jaQgnvIHA4xTAiij1g/view",
+  "scanPreview": "additions/book-drive-9fb9e608daef836f1342/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The Baldwin primer",
+    "ru": "Скан издания «The Baldwin primer»"
+  }
+}

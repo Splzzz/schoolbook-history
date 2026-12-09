@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-c36c1fc988dde6cf3fe8",
+  "title": "Родное слово. 2-й год",
+  "authors": [
+    "Ушинский К. Д."
+  ],
+  "year": "1869",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Ушинский К. Д. Родное слово: Год второй. Вторая после азбуки книга для чтения: Для детей мл. возраста / Сост. К. Ушинский. – 6-е изд. – Санкт-Петербург: тип. В. Ф. Сущинского. 1869. – [2], 164, IV с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-c36c1fc988dde6cf3fe8/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1U7qe5fYZsbXSKXnBOXLDsHEjEwrDIg72/view",
+  "scanPreview": "additions/book-drive-c36c1fc988dde6cf3fe8/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Родное слово. 2-й год",
+    "ru": "Скан издания «Родное слово. 2-й год»"
+  }
+}

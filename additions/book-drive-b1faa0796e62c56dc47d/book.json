@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-b1faa0796e62c56dc47d",
+  "title": "Новая Азбука",
+  "authors": [
+    "Толстой Л. Н."
+  ],
+  "year": "1916",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Изд. Т-ва И. Д. Сытина",
+  "bibliography": "Толстой Л. Н. Новая азбука. Л. Н. Толстого / сост. Л. Н. Толстой. – Москва: Изд. Т-ва И. Д. Сытина, 1916. – 108 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-b1faa0796e62c56dc47d/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1mEtJs3wsS8TDo4JEjxdtl7PgD8Z00bv3/preview",
+  "scanPreview": "additions/book-drive-b1faa0796e62c56dc47d/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Новая Азбука",
+    "ru": "Скан издания «Новая Азбука»"
+  }
+}

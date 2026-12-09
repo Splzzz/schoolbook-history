@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-2391b09aa4eb1c3fe9b3",
+  "title": "Букварь для взрослых",
+  "authors": [
+    "Азерб. Центр. комис. по ликвидации неграмотности при Главполитпросвете АССР"
+  ],
+  "year": "1922",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Баку",
+  "publisher": "Гостипография Наркомпроса",
+  "bibliography": "Букварь для взрослых / Сост. по методу Флерова Азерб. Центр. комис. по ликвидации неграмотности при Главполитпросвете АССР. – Баку: Гостипография Наркомпроса, 1922. – 33 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-2391b09aa4eb1c3fe9b3/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1US4k_2oD0n7NJT8mPhoeMEwah2b4WabB/view",
+  "scanPreview": "additions/book-drive-2391b09aa4eb1c3fe9b3/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь бля взрослых",
+    "ru": "Скан издания «Букварь бля взрослых»"
+  }
+}

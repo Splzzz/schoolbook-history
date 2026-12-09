@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-96768391d3d6e09ce176",
+  "title": "Орфографическая пропись. Выпуск 1",
+  "authors": [
+    "Зачиняев А. В."
+  ],
+  "year": "1913",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Изд. журнала «Обновление школы»",
+  "bibliography": "Зачиняев А. В. Орфографическая пропись. Выпуск 1 / А. В. Зачиняев. – Изд. 8-е, стереот. – Санкт-Петербург: Изд. журнала «Обновление школы», 1913. - 112 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-96768391d3d6e09ce176/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1RCMgeCf4MM9ETu7U0sER7mwUvBUuKO4s/view",
+  "scanPreview": "additions/book-drive-96768391d3d6e09ce176/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Орфографическая пропись. Выпуск 1",
+    "ru": "Скан издания «Орфографическая пропись. Выпуск 1»"
+  }
+}

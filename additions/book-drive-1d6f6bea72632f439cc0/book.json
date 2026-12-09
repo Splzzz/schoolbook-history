@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-1d6f6bea72632f439cc0",
+  "title": "Книга для чтения",
+  "authors": [
+    "Фортунатова Е. Я."
+  ],
+  "year": "1937",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Учпедгиз",
+  "bibliography": "Фортунатова Е. Я. Книга для чтения. Ч. 1: 1-й год обучения / Е. Я. Фортунатова, Л. К. Шлегер; ст. о В. И. Ленине и И. В. Сталине написаны Н. К. Крупской. – Изд. 5-е. – Москва: Учпедгиз, 1937. – 96 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-1d6f6bea72632f439cc0/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1o5QWgZR6PEXvGsfxpR4uit6Z5utXL_y3/preview",
+  "scanPreview": "additions/book-drive-1d6f6bea72632f439cc0/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Книга для чтения",
+    "ru": "Скан издания «Книга для чтения»"
+  }
+}

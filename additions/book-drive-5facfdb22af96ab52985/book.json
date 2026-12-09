@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-5facfdb22af96ab52985",
+  "title": "Schreib- und Lesefibel (fragment)",
+  "authors": [
+    "Gurcke G."
+  ],
+  "year": "1913",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Gurcke G. Schreib- und Lesefibel. Mit Bildern von Otto Speckter / Gottfried Gurcke. – Hamburg: O. Meißner 1913. – 123 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-5facfdb22af96ab52985/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1VgSzu-l4dttRRkmxWWl9IL1yKWur2BDn/view",
+  "scanPreview": "additions/book-drive-5facfdb22af96ab52985/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Schreib- und Lesefibel (fragment)",
+    "ru": "Скан издания «Schreib- und Lesefibel (fragment)»"
+  }
+}

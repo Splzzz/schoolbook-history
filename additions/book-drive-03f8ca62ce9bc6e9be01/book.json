@@ -1,0 +1,32 @@
+{
+  "id": "book-drive-03f8ca62ce9bc6e9be01",
+  "title": "Начальное учение",
+  "authors": [],
+  "year": "1804",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    },
+    {
+      "ru": "Мордовский",
+      "en": "Mordvin"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Синодальная типография",
+  "bibliography": "Начальное учение человеком, хотящим обучитися книге божественного писания [церк.-слав. – морд.]. – Москва: Синодальная типография, 1804. – 47 л.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-03f8ca62ce9bc6e9be01/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1b6yq9zPBfYrPE_dBL3sB2FjLsfwb5d5u/preview",
+  "scanPreview": "additions/book-drive-03f8ca62ce9bc6e9be01/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Начальное учение",
+    "ru": "Скан издания «Начальное учение»"
+  }
+}

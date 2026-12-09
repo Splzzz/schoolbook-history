@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-44d7ce43a5b6174a4a58",
+  "title": "Гражданская азбука",
+  "authors": [],
+  "year": "1777",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "СПб.",
+  "publisher": "Типография Вейтбрехта и Шнора",
+  "bibliography": "Гражданская азбука с кратким катехизисом и молитвами для употребления школ Тверского, Новгородского и псковского наместничеств. Продается у книгопродавца Академии наук И.И. Вейтбрехта. – СПб.: Типография Вейтбрехта и Шнора, 1777. – 43 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-44d7ce43a5b6174a4a58/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1-iXPh24VNXbtErqkfVkCPHIYDnplr5N5/view",
+  "scanPreview": "additions/book-drive-44d7ce43a5b6174a4a58/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Гражданская азбука",
+    "ru": "Скан издания «Гражданская азбука»"
+  }
+}

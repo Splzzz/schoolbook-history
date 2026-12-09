@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-a34fcddeede192980c64",
+  "title": "Goldräge",
+  "authors": [
+    "Weber L."
+  ],
+  "year": "1934",
+  "country": {
+    "ru": "Швейцария",
+    "en": "Switzerland"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Solothurn",
+  "publisher": "A.-G. Gassmann",
+  "bibliography": "Weber L. Goldräge: Lesebuch für das zweite Schuljahr / bearbeitet von L. Weber. – Zweite, neu bearbeitete auflage. – Solothurn: A.-G. Gassmann, 1934. – 160 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-a34fcddeede192980c64/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1fXwKBvXLTQI1_TEql8ndhnZo65iA8hEH/view",
+  "scanPreview": "additions/book-drive-a34fcddeede192980c64/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Goldräge",
+    "ru": "Скан издания «Goldräge»"
+  }
+}

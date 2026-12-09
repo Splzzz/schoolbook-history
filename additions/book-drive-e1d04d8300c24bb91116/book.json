@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-e1d04d8300c24bb91116",
+  "title": "Fibel für deutsche Schulen in Brasilien",
+  "authors": [
+    "Rotermund W."
+  ],
+  "year": "1925",
+  "country": {
+    "ru": "Бразилия",
+    "en": "Brazil"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "São Leopoldo (Rio Grande do Sul)",
+  "publisher": "Verlag Rotermund & Co.",
+  "bibliography": "Rotermund W. Fibel für deutsche Schulen in Brasilien / Wil. Rotermund. Neubearb. von R. Heuer. – Ausgabe B, Lateinschrift. 4. Auflage. – São Leopoldo (Rio Grande do Sul): Verlag Rotermund & Co., [1925]. – 97-172, Ⅻ s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-e1d04d8300c24bb91116/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1NhRK3THfSEnjNxVGzjw5R-G-sspvScjA/view",
+  "scanPreview": "additions/book-drive-e1d04d8300c24bb91116/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Fibel für deutsche Schulen in Brasilien",
+    "ru": "Скан издания «Fibel für deutsche Schulen in Brasilien»"
+  }
+}

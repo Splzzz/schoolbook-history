@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-e9e785e176f48ed5cd81",
+  "title": "Изборник статей к изучению литературы",
+  "authors": [
+    "Баталин Н."
+  ],
+  "year": "1879",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Типография Э. Лисснер и Ю. Роман",
+  "bibliography": "Баталин Н. Изборник статей для теоретического изучения образцов русской литературы, применительно к курсу средних учебных заведений / Н. Баталин. – Москва: Типография Э. Лисснер и Ю. Роман, 1879. – 232 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-e9e785e176f48ed5cd81/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/10CxNq2kldVC5VQZ_ydOMDKGSR7WMP1qN/preview",
+  "scanPreview": "additions/book-drive-e9e785e176f48ed5cd81/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Изборник статей к изучению литературы",
+    "ru": "Скан издания «Изборник статей к изучению литературы»"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-38094941d17d2c1cee4e",
+  "title": "Живое слово",
+  "authors": [
+    "Учителя московских городских училищ"
+  ],
+  "year": "1917",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Живое слово: букварь для обучения письму и чтению в шк. и дома: Учен. Ком. М-ва Нар. Просвещения допущен к клас. употреблению в низших учеб. заведениях / сост. учителями моск. гор. училищ; под ред. А. А. Сольдина. [Изд. 3-е, без перемен со 2-го] – Москва; Петроград: Изд. т-ва \"В. В. Думнов: Наследники братьев Салаевых, 1917. – 72 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-38094941d17d2c1cee4e/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/19Khbitv_e8-6Nh5vLBy_nsZWWilqCHhu/preview",
+  "scanPreview": "additions/book-drive-38094941d17d2c1cee4e/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Живое слово",
+    "ru": "Скан издания «Живое слово»"
+  }
+}

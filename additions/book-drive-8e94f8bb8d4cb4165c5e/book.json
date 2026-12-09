@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-8e94f8bb8d4cb4165c5e",
+  "title": "Русская грамота",
+  "authors": [
+    "Соловьева Е. Е."
+  ],
+  "year": "1926",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва; Ленинград",
+  "publisher": "Гос. изд-во",
+  "bibliography": "Соловьева Е.Е. Русская грамота: Букварь / Е. Е. Соловьева, Е. И. Тихеева, Л. И. Тихеева-Чулицкая. – 3-е изд. – Москва; Ленинград : Гос. изд-во, 1926. – 79 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-8e94f8bb8d4cb4165c5e/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1YHg_Q-x7iE3iXfHaFkLSGaWiIMoawi2z/preview",
+  "scanPreview": "additions/book-drive-8e94f8bb8d4cb4165c5e/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Русская грамота",
+    "ru": "Скан издания «Русская грамота»"
+  }
+}

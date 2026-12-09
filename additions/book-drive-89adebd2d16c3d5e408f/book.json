@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-89adebd2d16c3d5e408f",
+  "title": "Друг детей",
+  "authors": [
+    "Бони А. Э."
+  ],
+  "year": "1862",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "М.О. Вольф",
+  "bibliography": "Бони А.Э. Друг детей: Новое собр. поучит. картин: Руководство к наглядному распознаванию, размышлению, счислению и разговорам для детей от 3 до 7 лет. возраста: Назначается к употреблению в семействах и в первонач. училищах / Сост. наставником Бони. – Санкт-Петербург: М.О. Вольф, 1862. – [2], 5 с., 36 л. цв. ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-89adebd2d16c3d5e408f/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1EooMv71XxP1b7LzSwjwO7Tp0OWDso5J4/view",
+  "scanPreview": "additions/book-drive-89adebd2d16c3d5e408f/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Друг детей",
+    "ru": "Скан издания «Друг детей»"
+  }
+}

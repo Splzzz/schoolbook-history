@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-8f28663ce9a709247b31",
+  "title": "Руководство к умственным упражнениям",
+  "authors": [
+    "Гугель Е. О."
+  ],
+  "year": "1833",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "тип. Х. Гинце",
+  "bibliography": "Гугель Е. О. Руководство к умственным упражнениям при преподавании отечественного языка / Е. О. Гугель. – Санкт-Петербург: тип. Х. Гинце, 1833. – 171 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-8f28663ce9a709247b31/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1JnHJ2TSXF9JHJ1EgpNDnVQoEIhIVkLkK/preview",
+  "scanPreview": "additions/book-drive-8f28663ce9a709247b31/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Руководство к умственным упражнениям",
+    "ru": "Скан издания «Руководство к умственным упражнениям»"
+  }
+}

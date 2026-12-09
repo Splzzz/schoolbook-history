@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-8cb708f8bd1488f6d371",
+  "title": "Руководство к географии Российской империи",
+  "authors": [
+    "Павловский И."
+  ],
+  "year": "1858",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "У издателя Ю. А. Юнгмейстера",
+  "bibliography": "Павловский И. Руководство к географии Российской империи в 2-х частях / И. Павловский. – Санкт-Петербург: У издателя Ю. А. Юнгмейстера, 1858. – 99 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-8cb708f8bd1488f6d371/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1BERRHAVkiQtkvnZG7Z9TEQ4JRmq70_4y/preview",
+  "scanPreview": "additions/book-drive-8cb708f8bd1488f6d371/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Руководство к географии Российской империи",
+    "ru": "Скан издания «Руководство к географии Российской империи»"
+  }
+}

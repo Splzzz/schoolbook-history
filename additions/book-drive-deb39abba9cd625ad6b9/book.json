@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-deb39abba9cd625ad6b9",
+  "title": "Malo berilo za slovenske ljudske šole",
+  "authors": [],
+  "year": "1858",
+  "country": {
+    "ru": "Австрия",
+    "en": "Austria"
+  },
+  "languages": [
+    {
+      "ru": "Словенский",
+      "en": "Slovenian"
+    }
+  ],
+  "place": "",
+  "publisher": "",
+  "bibliography": "Malo berilo za slovenske ljudske šole. – Na Dunaju, V. C. K. Zalozbi solskih bukev, 1858. – 154 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-deb39abba9cd625ad6b9/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1gayPxokgj5buco5IGz_JOxPg11l3zg9x/preview",
+  "scanPreview": "additions/book-drive-deb39abba9cd625ad6b9/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Malo berilo za slovenske ljudske šole",
+    "ru": "Скан издания «Malo berilo za slovenske ljudske šole»"
+  }
+}

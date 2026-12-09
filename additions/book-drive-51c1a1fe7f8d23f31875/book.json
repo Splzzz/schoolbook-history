@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-51c1a1fe7f8d23f31875",
+  "title": "Раздельная азбука",
+  "authors": [
+    "Душечкин Я. И."
+  ],
+  "year": "1895",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Новгород",
+  "publisher": "Типо-литогр. Новгор. губ. правления",
+  "bibliography": "Душечкин Я. И. Раздельная азбука / Я. И. Душечкин, рук. Пед. курсов для учителей нач. училищ в городах: Старой Руссе, Крестцах и Тихвине. – Новгород : Типо-литогр. Новгор. губ. правления, 1895. – 48 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-51c1a1fe7f8d23f31875/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1WfCfK2mmx5gyAGO7oJWJD2pOaCxLjByk/view",
+  "scanPreview": "additions/book-drive-51c1a1fe7f8d23f31875/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Раздельная азбука",
+    "ru": "Скан издания «Раздельная азбука»"
+  }
+}

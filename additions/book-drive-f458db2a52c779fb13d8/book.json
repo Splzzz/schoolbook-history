@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-f458db2a52c779fb13d8",
+  "title": "К грамоте",
+  "authors": [
+    "Соловьев П."
+  ],
+  "year": "1927",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Баку",
+  "publisher": "Долой неграмотность",
+  "bibliography": "Соловьев П. К грамоте. Букварь для взрослых / П. Соловьев, Г. Гаврилов, Ю. Коновалов. – Баку: Долой неграмотность,1927. – 284, VIII c.: карт.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-f458db2a52c779fb13d8/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1hkdN350fahIRa4qIo5dSZc90uPL-O_sn/view",
+  "scanPreview": "additions/book-drive-f458db2a52c779fb13d8/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of К грамоте",
+    "ru": "Скан издания «К грамоте»"
+  }
+}

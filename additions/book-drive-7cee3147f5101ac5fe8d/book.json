@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-7cee3147f5101ac5fe8d",
+  "title": "Поход за грамоту",
+  "authors": [
+    "Робинсон М. Ф."
+  ],
+  "year": "1931",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Учпедгиз",
+  "bibliography": "Робинсон М. Ф. Поход за грамоту: рабочая кн. по грамоте для шк. подростков / М. Ф. Робинсон, М. Л. Закожурникова; под ред. Е. М. Кушнир; ил.: В. Сайгун, Н. Алякринский, М. Евстафьев, И. Лебедев. – Изд. 3-е, перераб. – Москва: Учпедгиз, 1931. – 77 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-7cee3147f5101ac5fe8d/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1kVuaaAUrVtPcI2DwAwpr-qR-tk65L095/view",
+  "scanPreview": "additions/book-drive-7cee3147f5101ac5fe8d/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Поход за грамоту",
+    "ru": "Скан издания «Поход за грамоту»"
+  }
+}

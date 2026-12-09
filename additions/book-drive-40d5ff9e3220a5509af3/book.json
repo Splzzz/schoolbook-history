@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-40d5ff9e3220a5509af3",
+  "title": "Букварь",
+  "authors": [
+    "Афанасьев П. О."
+  ],
+  "year": "1934",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Учпедгиз",
+  "bibliography": "Афанасьев П. О. Букварь / П. О. Афанасьев, Н. А. Костин; пер.: И. Кулешов; ил.: Н. Гембицкая, А. Лаптев, В. Лингарт [и др.]. – Изд. 2-е – Москва: Учпедгиз, 1934. – 64 с.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-40d5ff9e3220a5509af3/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1CUXGxdIgChkgjLxrv9WjawqTC00P9npC/view",
+  "scanPreview": "additions/book-drive-40d5ff9e3220a5509af3/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь",
+    "ru": "Скан издания «Букварь»"
+  }
+}

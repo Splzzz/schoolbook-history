@@ -1,0 +1,23 @@
+{
+  "id": "book-drive-fb692fc56fbac986f104",
+  "title": "Малая книжица",
+  "authors": [],
+  "year": "1786",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [],
+  "place": "Львов",
+  "publisher": "Тип. Успенского братства",
+  "bibliography": "Малая кныжица на чтение для учащихся в народних училищах в цесарско-кролевских областех. Ч. 1: Наукы о богочестии. – Львов: Тип. Успенского братства, 1786. – 280 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-fb692fc56fbac986f104/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1IDQv2f8dwQpIpttGCxj3wBYgYrwg8hbv/preview",
+  "scanPreview": "additions/book-drive-fb692fc56fbac986f104/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Малая книжица",
+    "ru": "Скан издания «Малая книжица»"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-e8431e7945d6ec9c9703",
+  "title": "Азбука из разнощиков",
+  "authors": [],
+  "year": "1871",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Н. А. Калашников и Н. Ф. Коноплев",
+  "bibliography": "Азбука из разнощиков с прибаутками. Для елки. Подарок детям. – Москва: Н. А. Калашников и Н. Ф. Коноплев, 1871. – 25 л.: ил.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-e8431e7945d6ec9c9703/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1oL2s7dbDldiWHBDIqGuo8jw4ZPS7wrdp/view",
+  "scanPreview": "additions/book-drive-e8431e7945d6ec9c9703/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Азбука из разнощиков",
+    "ru": "Скан издания «Азбука из разнощиков»"
+  }
+}

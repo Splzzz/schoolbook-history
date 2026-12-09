@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-595dea57a8f9e703b83c",
+  "title": "Zweites Sprach- und Lesebuch",
+  "authors": [],
+  "year": "1858",
+  "country": {
+    "ru": "Австрия",
+    "en": "Austria"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Wien",
+  "publisher": "K.K. Schulbücher",
+  "bibliography": "Zweites Sprach- und Lesebuch für die evangelischen Volksschulen im Kaiferthum Österreich. – Wien: K.K. Schulbücher, 1858. – 284 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-595dea57a8f9e703b83c/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1Tcd_jNaIhxetnQKEqH9dqs2Tu2Zb3wxM/view",
+  "scanPreview": "additions/book-drive-595dea57a8f9e703b83c/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Zweites Sprach- und Lesebuch",
+    "ru": "Скан издания «Zweites Sprach- und Lesebuch»"
+  }
+}

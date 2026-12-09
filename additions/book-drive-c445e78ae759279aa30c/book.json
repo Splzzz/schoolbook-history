@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-c445e78ae759279aa30c",
+  "title": "Abezédnik sa Şhole na Kmétih",
+  "authors": [
+    "Ravnikar M."
+  ],
+  "year": "1818",
+  "country": {
+    "ru": "Словения",
+    "en": "Slovenia"
+  },
+  "languages": [
+    {
+      "ru": "Словенский",
+      "en": "Slovenian"
+    }
+  ],
+  "place": "V’ Ljublani",
+  "publisher": "na prodaj per Juliu Lihtu",
+  "bibliography": "Ravnikar M. Abezédnik sa shole na kmétih v' zesárskih kraljévih deshélah / Matevž Ravnikar. – V’ Ljublani: na prodaj per Juliu Lihtu, 1818. – 36 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-c445e78ae759279aa30c/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1AbWBd0BD4wMoE1p4eeDtUjw0QbyTcstP/view",
+  "scanPreview": "additions/book-drive-c445e78ae759279aa30c/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Abezédnik sa Şhole na Kmétih",
+    "ru": "Скан издания «Abezédnik sa Şhole na Kmétih»"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-259546c601a1c3e4d35c",
+  "title": "Зоологический учебник для гимназий",
+  "authors": [],
+  "year": "1853",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "тип. К. Вингебера",
+  "bibliography": "Зоологический учебник для гимназий. Часть 3. Курс 7-го Класса. Физиология. – Санкт-Петербург: тип. К. Вингебера, 1853. – 644 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-259546c601a1c3e4d35c/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1x5Sv0pkXSLEmlh7tH8XpsxnrMQ0bL46z/view",
+  "scanPreview": "additions/book-drive-259546c601a1c3e4d35c/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Зоологический учебник для гимназий",
+    "ru": "Скан издания «Зоологический учебник для гимназий»"
+  }
+}

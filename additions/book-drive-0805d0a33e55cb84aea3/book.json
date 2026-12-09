@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-0805d0a33e55cb84aea3",
+  "title": "Elementarz",
+  "authors": [
+    "Tync S."
+  ],
+  "year": "1937",
+  "country": {
+    "ru": "Польша",
+    "en": "Poland"
+  },
+  "languages": [
+    {
+      "ru": "Польский",
+      "en": "Polish"
+    }
+  ],
+  "place": "Lwów-Warszawa",
+  "publisher": "Książnica-Atlas",
+  "bibliography": "Tync S. Elementarz dla 1 klasy szkół powszechnych wiejskich / S. Tync, J. Gołąbek i J. Duszyńska. Illustr. wyk: Feliks Ciechowski i Zenon Sauk. – Lwów-Warszawa: Książnica-Atlas, 1937. – 139 S.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-0805d0a33e55cb84aea3/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1tB7ht4ZOmIkYLlfStWUmCm8bpQYZn-P7/view",
+  "scanPreview": "additions/book-drive-0805d0a33e55cb84aea3/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Elementarz",
+    "ru": "Скан издания «Elementarz»"
+  }
+}

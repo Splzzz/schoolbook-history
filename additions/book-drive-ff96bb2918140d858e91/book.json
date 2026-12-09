@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-ff96bb2918140d858e91",
+  "title": "Fibel (fragment)",
+  "authors": [
+    "Mundt S."
+  ],
+  "year": "1912",
+  "country": {
+    "ru": "Германия",
+    "en": "Germany"
+  },
+  "languages": [
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "Dusseldorf",
+  "publisher": "L. Schwan",
+  "bibliography": "Mundt S. Fibel. Herausgegeben von B. J. Büscher / Schulrat J. Mundt. – Dusseldorf: L. Schwan, 1912. – 12 s. (fragment)",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-ff96bb2918140d858e91/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1aw9TCrJQnUsPuxe0YwCy6RuK5J7aYI5j/view",
+  "scanPreview": "additions/book-drive-ff96bb2918140d858e91/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Fibel (fragment)",
+    "ru": "Скан издания «Fibel (fragment)»"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "book-drive-6ad35273848946d49615",
+  "title": "Abece",
+  "authors": [
+    "Keipenvarlik M.",
+    "Krükle E."
+  ],
+  "year": "1935",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Латышский",
+      "en": "Latvian"
+    },
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Maskawa",
+  "publisher": "Prometejs",
+  "bibliography": "Keipenvarlik M., Krükle E. Abece / M. Keipenvarlik, E. Krükle. – 2s izd. – Maskawa: Prometejs, 1935. – 89 s. (Кейпернварлиц М., Крукле Е. Букварь. На латышском языке. 2-е перераб. изд. Москва).",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-6ad35273848946d49615/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1wtKQ8e__9wNbdSpcOHnCt1TOCfozemI4/view",
+  "scanPreview": "additions/book-drive-6ad35273848946d49615/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Abece",
+    "ru": "Скан издания «Abece»"
+  }
+}

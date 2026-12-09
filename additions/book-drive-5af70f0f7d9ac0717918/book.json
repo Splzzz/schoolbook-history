@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-5af70f0f7d9ac0717918",
+  "title": "Азбука",
+  "authors": [
+    "Островская Н."
+  ],
+  "year": "1887",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Тип. М. Г. Волчанинова",
+  "bibliography": "Островская Н. Азбука для обучения по звуковому методу Н. Островской. Методика обучения грамоте изложена в особой книге «Руководство для учащих» / Н. Островская. – Москва: Тип. М. Г. Волчанинова, 1887. – 59 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-5af70f0f7d9ac0717918/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1EoEewk9QinHPkRrs6B42UVmTwk4o-_wx/view",
+  "scanPreview": "additions/book-drive-5af70f0f7d9ac0717918/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Азбука",
+    "ru": "Скан издания «Азбука»"
+  }
+}

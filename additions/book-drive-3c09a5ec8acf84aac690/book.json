@@ -1,0 +1,34 @@
+{
+  "id": "book-drive-3c09a5ec8acf84aac690",
+  "title": "Plateltaf ali bukve",
+  "authors": [
+    "Pohlin M."
+  ],
+  "year": "1808",
+  "country": {
+    "ru": "Словения",
+    "en": "Slovenia"
+  },
+  "languages": [
+    {
+      "ru": "Словенский",
+      "en": "Slovenian"
+    },
+    {
+      "ru": "Немецкий",
+      "en": "German"
+    }
+  ],
+  "place": "V’ Ljubljani",
+  "publisher": "so natisnene, inu se dobe per Joannesu Rezerju",
+  "bibliography": "Pohlin M. Plateltaf ali bukve inu besedi sa vfe kateri fi hozhejo krajnfko brati is sazhetka vuzhiti / Marko Pohlin. – V’ Ljubljani: so natisnene, inu se dobe per Joannesu Rezerju, 1808. – 40 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-3c09a5ec8acf84aac690/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1w1rrT6BqHNX7d5aO4TQGRCTWPHV_SeRq/view",
+  "scanPreview": "additions/book-drive-3c09a5ec8acf84aac690/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Plateltaf ali bukve",
+    "ru": "Скан издания «Plateltaf ali bukve»"
+  }
+}

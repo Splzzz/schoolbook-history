@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-3288988b7da2b1db6830",
+  "title": "The Action Primer",
+  "authors": [
+    "Thomas O. Baker"
+  ],
+  "year": "1906",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "New York-Cincinnaty-Chicago",
+  "publisher": "American Book Company",
+  "bibliography": "Baker Thomas O. The Action Primer. – New York-Cincinnaty-Chicago: American Book Company, 1906. – 112 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-3288988b7da2b1db6830/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1ZZX8TQ1wvTmWLirLeDNx6Qw5YUuziNx0/view",
+  "scanPreview": "additions/book-drive-3288988b7da2b1db6830/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The Action Primer",
+    "ru": "Скан издания «The Action Primer»"
+  }
+}

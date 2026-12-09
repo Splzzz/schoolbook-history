@@ -1,0 +1,31 @@
+{
+  "id": "book-drive-116af1a534ffe5037822",
+  "title": "Abecednik",
+  "authors": [
+    "Fran Gabršek",
+    "Anton Razinger"
+  ],
+  "year": "1911",
+  "country": {
+    "ru": "Словения",
+    "en": "Slovenia"
+  },
+  "languages": [
+    {
+      "ru": "Словенский",
+      "en": "Slovenian"
+    }
+  ],
+  "place": "V Ljubljani",
+  "publisher": "Kleinmayr & Fed. Bamberg",
+  "bibliography": "Berilo za obče ljudske šole. 1 Del. Abecednik: Prvo šolsko leto / Sestavila Fran Gabršek im Anton Razinger. – V Ljubljani: Kleinmayr & Fed. Bamberg, 1911. – 95 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-116af1a534ffe5037822/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1mEoxhgicG6YKvYhWk1D0pl_XH-hC7E8U/preview",
+  "scanPreview": "additions/book-drive-116af1a534ffe5037822/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Abecednik",
+    "ru": "Скан издания «Abecednik»"
+  }
+}

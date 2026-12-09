@@ -1,0 +1,32 @@
+{
+  "id": "book-drive-9780736dc8d53468f1e7",
+  "title": "Букварь для чуваш с присоединением русской азбуки. Издание третье",
+  "authors": [],
+  "year": "1884",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Чувашский",
+      "en": "Chuvash"
+    },
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Казань",
+  "publisher": "Православное миссионерское общество",
+  "bibliography": "Букварь для чуваш с присоединением русской азбуки. Ҫăваш кĕнеки. – Изд. 3-е. – Казань: Православное миссионерское общество, 1884.",
+  "keywords": [],
+  "pdf": "",
+  "cloudUrl": "https://drive.google.com/file/d/1JEedLqZDKHTvIMvrY37cvT6NVQ7khTcp/view",
+  "cover": "additions/book-drive-9780736dc8d53468f1e7/copy.jpg",
+  "scanPreview": "additions/book-drive-9780736dc8d53468f1e7/copy.jpg",
+  "coverAlt": {
+    "ru": "Изображение издания «Букварь для чуваш с присоединением русской азбуки. Издание третье»",
+    "en": "Image from Букварь для чуваш с присоединением русской азбуки. Издание третье"
+  }
+}

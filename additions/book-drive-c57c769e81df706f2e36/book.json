@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-c57c769e81df706f2e36",
+  "title": "Друг детей",
+  "authors": [
+    "Максимович П. П."
+  ],
+  "year": "1873",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "тип. Имп. Акад. наук",
+  "bibliography": "Максимович П.П. Друг детей: Кн. для первонач. чтения / Это соч. сост. инспектором К.У.С. Петерб. учеб. окр. П. Максимовичем... – 17-е изд., вновь испр. и доп. – Санкт-Петербург: тип. Имп. Акад. наук, 1873. – [4], IV, 141 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-c57c769e81df706f2e36/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/14dcARdteAJFbmKXgJkrc8I_MUXoaJDAh/view",
+  "scanPreview": "additions/book-drive-c57c769e81df706f2e36/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Друг детей",
+    "ru": "Скан издания «Друг детей»"
+  }
+}

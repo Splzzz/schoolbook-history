@@ -1,0 +1,34 @@
+{
+  "id": "book-drive-ea7a352e4d95e4955ecf",
+  "title": "Modern French spelling book",
+  "authors": [
+    "Louis P. R. Fenwick de Porquet"
+  ],
+  "year": "1830",
+  "country": {
+    "ru": "Великобритания",
+    "en": "Great Britain"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    },
+    {
+      "ru": "Французский",
+      "en": "French"
+    }
+  ],
+  "place": "London",
+  "publisher": "Simpkin & Marshall",
+  "bibliography": "Fenwick de Porquet L. P. R. Modern French spelling book / Louis P. R. Fenwick de Porquet. – London: Simpkin & Marshall, 1830. – 206 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-ea7a352e4d95e4955ecf/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1bwwQyZ1Mn-m8OFnrw1XZNCJdNIv_vIQw/view",
+  "scanPreview": "additions/book-drive-ea7a352e4d95e4955ecf/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Modern French spelling book",
+    "ru": "Скан издания «Modern French spelling book»"
+  }
+}

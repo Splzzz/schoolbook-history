@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-a1f9ece351336bf43396",
+  "title": "Букварь",
+  "authors": [
+    "Паульсон И. И."
+  ],
+  "year": "1862",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Тип. Э. Веймара",
+  "bibliography": "Паульсон, И. И. Букварь для соединенного обучения чтению и письму / И. И. Паульсон. – Изд. 2-е, изм. – Санкт-Петербург: Тип. Э. Веймара, 1862. – 80 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-a1f9ece351336bf43396/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/12RAoYJLtbKQvaT_5MKBGr2m-rJGsXjwo/preview",
+  "scanPreview": "additions/book-drive-a1f9ece351336bf43396/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь",
+    "ru": "Скан издания «Букварь»"
+  }
+}

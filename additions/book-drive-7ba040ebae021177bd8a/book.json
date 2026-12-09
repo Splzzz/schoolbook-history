@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-7ba040ebae021177bd8a",
+  "title": "Повествовательное землеописание",
+  "authors": [],
+  "year": "1795",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Санкт-Петербург",
+  "publisher": "Тип. Императорской Академии наук",
+  "bibliography": "Новейшее повествовательное землеописание всех четырех частей света. – Санкт-Петербург: Тип. Императорской Академии наук, 1795. – 195 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-7ba040ebae021177bd8a/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1u9Ibk_XLTZCNzj35yEbEjEYq3sjrATJt/view",
+  "scanPreview": "additions/book-drive-7ba040ebae021177bd8a/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Повествовательное землеописание",
+    "ru": "Скан издания «Повествовательное землеописание»"
+  }
+}

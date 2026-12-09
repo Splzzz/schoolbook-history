@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-3edf95a1f371d2940727",
+  "title": "Nov popravleni plateltaf",
+  "authors": [
+    "Pohlin M."
+  ],
+  "year": "1794",
+  "country": {
+    "ru": "Словения",
+    "en": "Slovenia"
+  },
+  "languages": [
+    {
+      "ru": "Словенский",
+      "en": "Slovenian"
+    }
+  ],
+  "place": "V Ljubljani",
+  "publisher": "Fridrihu Egerju",
+  "bibliography": "Pohlin M. Nov popravleni plateltaf ali Bukve teh zherk, inu besedi; sa vsse kateri se ozho Kransku brati is fundamenta vuzhiti / Marko Pohlin. – V Ljubljani: Fridrihu Egerju, 1794. – 34 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-3edf95a1f371d2940727/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1Yrv8D5jppRGfhtOyzwGCt9RJ7ZVaUfCa/view",
+  "scanPreview": "additions/book-drive-3edf95a1f371d2940727/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Nov popravleni plateltaf",
+    "ru": "Скан издания «Nov popravleni plateltaf»"
+  }
+}

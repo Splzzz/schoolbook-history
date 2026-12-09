@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-542dbd5eca61d5de9573",
+  "title": "The New-York Reader",
+  "authors": [],
+  "year": "1815",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "New-York",
+  "publisher": "printed and sold by Samuel Woon & Sons",
+  "bibliography": "The New-York Reader, № 3: being, selections in prose and poetry from the best writers, designed for the use of schools… – New-York: printed and sold by Samuel Woon & Sons, 1815. – 238 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-542dbd5eca61d5de9573/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/115s7VYHwC67emesAvny3jUPdNq9vTkSo/view",
+  "scanPreview": "additions/book-drive-542dbd5eca61d5de9573/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of The New-York Reader",
+    "ru": "Скан издания «The New-York Reader»"
+  }
+}

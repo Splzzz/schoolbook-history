@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-be0f24c33c0f66504a09",
+  "title": "New England Primer",
+  "authors": [],
+  "year": "1830",
+  "country": {
+    "ru": "США",
+    "en": "United States"
+  },
+  "languages": [
+    {
+      "ru": "Английский",
+      "en": "English"
+    }
+  ],
+  "place": "Worcester",
+  "publisher": "S. A. Howland",
+  "bibliography": "New England Primer: containing the assembly's catechism ; the account of the burning of John Rogers; a dialogue between Christ, a youth, and the devil ; and various other useful and instructive matter; adorned with cuts, with a historical introduction. – Worcester: S. A. Howland, 1830. – 64 p.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-be0f24c33c0f66504a09/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1dV1BLXwIAbRvHtP6nFOb-SI4FPYki0vY/view",
+  "scanPreview": "additions/book-drive-be0f24c33c0f66504a09/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of New England Primer",
+    "ru": "Скан издания «New England Primer»"
+  }
+}

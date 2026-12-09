@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-992caaa7681e879dec06",
+  "title": "Букварь языка славенска",
+  "authors": [],
+  "year": "1708",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Церковнославянский",
+      "en": "Church Slavonic"
+    }
+  ],
+  "place": "М.",
+  "publisher": "Печатный двор",
+  "bibliography": "Букварь языка славенска, сиречь начало учения детем, хотящым учитися чтению писании. – М.: Печатный двор, 1708. – 102 л.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-992caaa7681e879dec06/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1yH9yhxGwDWpXUvf6DF6l_KASYZtPM444/preview",
+  "scanPreview": "additions/book-drive-992caaa7681e879dec06/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Букварь языка славенска",
+    "ru": "Скан издания «Букварь языка славенска»"
+  }
+}

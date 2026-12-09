@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-66152400fa92dae45bdd",
+  "title": "Народная читальня. Фрагмент",
+  "authors": [
+    "Андрияшев А. Ф."
+  ],
+  "year": "1875",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Киев",
+  "publisher": "Тип. Федорова",
+  "bibliography": "Андрияшев А. Ф. Народная читальня. Начальное обучение грамоте по звуковому способу / А. Ф. Андрияшев. – Киев: Тип. Федорова, 1875. – 67 с.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-66152400fa92dae45bdd/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1UN7S5YHLqr0qQzcCmOl8crBnchFVh1Ra/view",
+  "scanPreview": "additions/book-drive-66152400fa92dae45bdd/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Народная читальня. Фрагмент",
+    "ru": "Скан издания «Народная читальня. Фрагмент»"
+  }
+}

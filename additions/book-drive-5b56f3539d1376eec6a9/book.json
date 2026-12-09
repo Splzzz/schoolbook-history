@@ -1,0 +1,28 @@
+{
+  "id": "book-drive-5b56f3539d1376eec6a9",
+  "title": "Abecednik za slovenske šole na Krajnskem",
+  "authors": [],
+  "year": "1862",
+  "country": {
+    "ru": "Австрия",
+    "en": "Austria"
+  },
+  "languages": [
+    {
+      "ru": "Словенский",
+      "en": "Slovenian"
+    }
+  ],
+  "place": "Na Dunaju",
+  "publisher": "Ces. kralj. založba šolskih bukev",
+  "bibliography": "Abecednik za slovenske šole na Krajnskem. – Na Dunaju: Ces. kralj. založba šolskih bukev, 1862. – 78 s.",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-5b56f3539d1376eec6a9/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1qTemgwSw-IE9pLnEUm5m_ZvRMlDg87eZ/view",
+  "scanPreview": "additions/book-drive-5b56f3539d1376eec6a9/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Abecednik za slovenske šole na Krajnskem",
+    "ru": "Скан издания «Abecednik za slovenske šole na Krajnskem»"
+  }
+}

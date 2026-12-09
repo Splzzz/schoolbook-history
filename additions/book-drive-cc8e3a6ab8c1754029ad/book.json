@@ -1,0 +1,30 @@
+{
+  "id": "book-drive-cc8e3a6ab8c1754029ad",
+  "title": "Первый шаг",
+  "authors": [
+    "Вахтеров В. П."
+  ],
+  "year": "1918",
+  "country": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "languages": [
+    {
+      "ru": "Русский",
+      "en": "Russian"
+    }
+  ],
+  "place": "Москва",
+  "publisher": "Сытин",
+  "bibliography": "Вахтеров В. П. Первый шаг. Букварь для письма и чтения по новой орфографии / В. П. Вахтеров, Э. О. Вахтерова. – Москва: Сытин, 1918. – 32 с.: ил",
+  "keywords": [],
+  "pdf": "",
+  "cover": "additions/book-drive-cc8e3a6ab8c1754029ad/copy.jpg",
+  "cloudUrl": "https://drive.google.com/file/d/1v2uCFv6Ep6bKH2HQ0VzU2lYYvKm87kiN/view",
+  "scanPreview": "additions/book-drive-cc8e3a6ab8c1754029ad/copy.jpg",
+  "coverAlt": {
+    "en": "Scan of Первый шаг",
+    "ru": "Скан издания «Первый шаг»"
+  }
+}
