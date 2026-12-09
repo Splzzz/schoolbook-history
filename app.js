@@ -260,8 +260,10 @@
     try { localStorage.setItem("textbook-locale",state.lang); } catch {}
   }
   let navigation = 0;
+  const exhibitScripts = [["data/carousel.js", () => Boolean(window.CAROUSEL_SCENES)]];
   const sectionScripts = {
-    home: [["data/carousel.js", () => Boolean(window.CAROUSEL_SCENES)]],
+    home: exhibitScripts,
+    book: exhibitScripts,
     about: [["data/about.js", () => Boolean(edit.about)]],
     researchers: [["data/researchers.js", () => Boolean(edit.researchers)], ["data/studies.js", () => Boolean(edit.studies)]],
     studies: [["data/studies.js", () => Boolean(edit.studies)]]
@@ -286,7 +288,8 @@
   async function render() {
     const current = ++navigation;
     readLocation();
-    const dependencies = (Object.hasOwn(sectionScripts, state.page) ? sectionScripts[state.page] : [])
+    const section = state.page.split("/")[0];
+    const dependencies = (Object.hasOwn(sectionScripts, section) ? sectionScripts[section] : [])
       .filter(([, loaded]) => !loaded());
     if (dependencies.length) {
       document.documentElement.lang = state.lang;

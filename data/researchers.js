@@ -152,13 +152,6 @@ Object.assign(window.EDITORIAL, {
             "ru": "Фотография 1",
             "en": "Photograph 1"
           }
-        },
-        {
-          "file": "assets/editorial/efimova-photo-2.jpg",
-          "label": {
-            "ru": "Фотография 2",
-            "en": "Photograph 2"
-          }
         }
       ],
       "languages": {

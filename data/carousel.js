@@ -983,6 +983,7 @@ window.CAROUSEL_FRAMES = {
   },
   "book-drive-7a4af9bce4b9d0228bfe": {
     "path": "assets/collection/book-details/book-drive-7a4af9bce4b9d0228bfe-winter-v2.webp",
+    "bookPlate": true,
     "width": 760,
     "height": 703,
     "label": {
@@ -1037,6 +1038,7 @@ window.CAROUSEL_FRAMES = {
   },
   "book-drive-7fadc7eabdc2e05e92cc": {
     "path": "assets/collection/book-details/book-drive-7fadc7eabdc2e05e92cc.webp",
+    "bookPlate": true,
     "width": 313,
     "height": 259,
     "label": {
@@ -2396,6 +2398,7 @@ window.CAROUSEL_FRAMES = {
   },
   "book-drive-57585f819eb29aebb866": {
     "path": "assets/collection/book-details/book-drive-57585f819eb29aebb866-wide.webp",
+    "bookPlate": true,
     "width": 700,
     "height": 740,
     "label": {
@@ -3135,6 +3138,7 @@ window.CAROUSEL_FRAMES = {
   },
   "book-drive-c899b39b1a10c6ee2e39": {
     "path": "assets/collection/book-details/book-drive-c899b39b1a10c6ee2e39-wide.webp",
+    "bookPlate": true,
     "width": 452,
     "height": 492,
     "label": {
@@ -3513,6 +3517,7 @@ window.CAROUSEL_SCENES = {
   "book-drive-0876083a8260934586aa": [
     {
       "path": "assets/collection/page-scenes/book-drive-0876083a8260934586aa-41-3.webp",
+    "bookPlate": true,
       "width": 800,
       "height": 497,
       "label": {
@@ -3615,6 +3620,7 @@ window.CAROUSEL_SCENES = {
     },
     {
       "path": "assets/collection/page-scenes/book-drive-0d6ce8121e3744134c42-58d-19.webp",
+      "bookPlate": true,
       "width": 649,
       "height": 501,
       "label": {
@@ -3699,6 +3705,7 @@ window.CAROUSEL_SCENES = {
     },
     {
       "path": "assets/collection/page-scenes/book-drive-10ffbda727a05c6cc0a0-72-6.webp",
+      "bookPlate": true,
       "width": 651,
       "height": 850,
       "label": {
@@ -3743,6 +3750,7 @@ window.CAROUSEL_SCENES = {
     },
     {
       "path": "assets/collection/page-scenes/book-drive-221b4d69e88d03c3e2f1-136d-1.webp",
+      "bookPlate": true,
       "width": 811,
       "height": 850,
       "label": {
@@ -3775,6 +3783,7 @@ window.CAROUSEL_SCENES = {
     },
     {
       "path": "assets/collection/page-scenes/book-drive-34cbccbf9abd7af5d722-221d-1.webp",
+      "bookPlate": true,
       "width": 790,
       "height": 537,
       "label": {
@@ -3787,6 +3796,7 @@ window.CAROUSEL_SCENES = {
   "book-drive-357f2fa8d7f52906f56d": [
     {
       "path": "assets/collection/page-scenes/book-drive-357f2fa8d7f52906f56d-227-1.webp",
+    "bookPlate": true,
       "width": 790,
       "height": 833,
       "label": {
@@ -3839,6 +3849,7 @@ window.CAROUSEL_SCENES = {
     },
     {
       "path": "assets/collection/page-scenes/book-drive-44f317abcd3b12ac091d-294-1.webp",
+      "bookPlate": true,
       "width": 777,
       "height": 850,
       "label": {
@@ -3861,6 +3872,7 @@ window.CAROUSEL_SCENES = {
     },
     {
       "path": "assets/collection/page-scenes/book-drive-479b0dd7e1ccb4a55a10-304d-26.webp",
+      "bookPlate": true,
       "width": 980,
       "height": 371,
       "label": {
@@ -3883,6 +3895,7 @@ window.CAROUSEL_SCENES = {
     },
     {
       "path": "assets/collection/page-scenes/book-drive-53647a3211ad823d0579-365-6.webp",
+      "bookPlate": true,
       "width": 873,
       "height": 850,
       "label": {
@@ -3915,6 +3928,7 @@ window.CAROUSEL_SCENES = {
     },
     {
       "path": "assets/collection/page-scenes/book-drive-58602328a18525663e4b-391d-1.webp",
+      "bookPlate": true,
       "width": 749,
       "height": 732,
       "label": {
@@ -3977,6 +3991,7 @@ window.CAROUSEL_SCENES = {
     },
     {
       "path": "assets/collection/page-scenes/book-drive-5899ed08f839b09010ed-392-7.webp",
+      "bookPlate": true,
       "width": 644,
       "height": 847,
       "label": {
@@ -4029,6 +4044,7 @@ window.CAROUSEL_SCENES = {
     },
     {
       "path": "assets/collection/page-scenes/book-drive-58cc337cdda35fd514bb-395d-1-qa2.webp",
+      "bookPlate": true,
       "width": 749,
       "height": 636,
       "label": {
@@ -4081,6 +4097,7 @@ window.CAROUSEL_SCENES = {
     },
     {
       "path": "assets/collection/page-scenes/book-drive-5a1351fee3b841e425e3-399-4.webp",
+      "bookPlate": true,
       "width": 705,
       "height": 557,
       "label": {
@@ -4113,6 +4130,7 @@ window.CAROUSEL_SCENES = {
   "book-drive-61b39355889985d9b20f": [
     {
       "path": "assets/collection/page-scenes/book-drive-61b39355889985d9b20f-438d-21.webp",
+    "bookPlate": true,
       "width": 800,
       "height": 398,
       "label": {
@@ -4229,6 +4247,7 @@ window.CAROUSEL_SCENES = {
     },
     {
       "path": "assets/collection/page-scenes/book-drive-73ea50fe2e6213adda1d-501d-13.webp",
+      "bookPlate": true,
       "width": 759,
       "height": 475,
       "label": {
@@ -4281,6 +4300,7 @@ window.CAROUSEL_SCENES = {
     },
     {
       "path": "assets/collection/page-scenes/book-drive-7d3ea90fbe36b7e6c59b-538-7.webp",
+      "bookPlate": true,
       "width": 750,
       "height": 430,
       "label": {
@@ -4433,6 +4453,7 @@ window.CAROUSEL_SCENES = {
     },
     {
       "path": "assets/collection/page-scenes/book-drive-7ea343d32d128a864a66-546d-3.webp",
+      "bookPlate": true,
       "width": 586,
       "height": 279,
       "label": {
@@ -4455,6 +4476,7 @@ window.CAROUSEL_SCENES = {
     },
     {
       "path": "assets/collection/page-scenes/book-drive-889025d4771d5b392685-596-3.webp",
+      "bookPlate": true,
       "width": 659,
       "height": 696,
       "label": {
@@ -4487,6 +4509,7 @@ window.CAROUSEL_SCENES = {
     },
     {
       "path": "assets/collection/page-scenes/book-drive-8b25434c3920777042fe-606d-26.webp",
+      "bookPlate": true,
       "width": 826,
       "height": 614,
       "label": {
@@ -4589,6 +4612,7 @@ window.CAROUSEL_SCENES = {
     },
     {
       "path": "assets/collection/page-scenes/book-drive-8fd8cae05019a8164c58-627-2.webp",
+      "bookPlate": true,
       "width": 662,
       "height": 565,
       "label": {
@@ -4693,6 +4717,7 @@ window.CAROUSEL_SCENES = {
     },
     {
       "path": "assets/collection/page-scenes/book-drive-9aaac0772a1e812917b9-685d-1.webp",
+      "bookPlate": true,
       "width": 980,
       "height": 628,
       "label": {
@@ -4755,6 +4780,7 @@ window.CAROUSEL_SCENES = {
     },
     {
       "path": "assets/collection/page-scenes/book-drive-a17aad4d9f1cd5795672-713d-9.webp",
+      "bookPlate": true,
       "width": 972,
       "height": 772,
       "label": {
@@ -4817,6 +4843,7 @@ window.CAROUSEL_SCENES = {
     },
     {
       "path": "assets/collection/page-scenes/book-drive-ae0af3fe1d2754eec9ae-762-2.webp",
+      "bookPlate": true,
       "width": 890,
       "height": 850,
       "label": {
@@ -4879,6 +4906,7 @@ window.CAROUSEL_SCENES = {
     },
     {
       "path": "assets/collection/page-scenes/book-drive-b018de9d9c7499802d05-772-3.webp",
+      "bookPlate": true,
       "width": 980,
       "height": 739,
       "label": {
@@ -4981,6 +5009,7 @@ window.CAROUSEL_SCENES = {
     },
     {
       "path": "assets/collection/page-scenes/book-drive-b866f73c3a822e969cd8-811-4.webp",
+      "bookPlate": true,
       "width": 569,
       "height": 459,
       "label": {
@@ -5053,6 +5082,7 @@ window.CAROUSEL_SCENES = {
     },
     {
       "path": "assets/collection/page-scenes/book-drive-b92382071f688ee4ad9b-813-5.webp",
+      "bookPlate": true,
       "width": 720,
       "height": 504,
       "label": {
@@ -5087,6 +5117,7 @@ window.CAROUSEL_SCENES = {
   "book-drive-bd815c3d4166501039ac": [
     {
       "path": "assets/collection/page-scenes/book-drive-bd815c3d4166501039ac-833d-6.webp",
+    "bookPlate": true,
       "width": 503,
       "height": 421,
       "label": {
@@ -5109,6 +5140,7 @@ window.CAROUSEL_SCENES = {
   "book-drive-be0f24c33c0f66504a09": [
     {
       "path": "assets/collection/page-scenes/book-drive-be0f24c33c0f66504a09-835-6.webp",
+    "bookPlate": true,
       "width": 832,
       "height": 709,
       "label": {
@@ -5163,6 +5195,7 @@ window.CAROUSEL_SCENES = {
     },
     {
       "path": "assets/collection/page-scenes/book-drive-cd0750f401a95773fd52-903d-1.webp",
+      "bookPlate": true,
       "width": 774,
       "height": 762,
       "label": {
@@ -5255,6 +5288,7 @@ window.CAROUSEL_SCENES = {
     },
     {
       "path": "assets/collection/page-scenes/book-drive-d1fc60ed9d1506f4ab62-926-3.webp",
+      "bookPlate": true,
       "width": 935,
       "height": 794,
       "label": {
@@ -5317,6 +5351,7 @@ window.CAROUSEL_SCENES = {
   "book-drive-d93ffeb8b8a6aac1d302": [
     {
       "path": "assets/collection/page-scenes/book-drive-d93ffeb8b8a6aac1d302-946-9.webp",
+    "bookPlate": true,
       "width": 740,
       "height": 587,
       "label": {
@@ -5421,6 +5456,7 @@ window.CAROUSEL_SCENES = {
     },
     {
       "path": "assets/collection/page-scenes/book-drive-ea3fd89f6c99ae59d15f-1030-5.webp",
+      "bookPlate": true,
       "width": 749,
       "height": 493,
       "label": {
@@ -5507,6 +5543,7 @@ window.CAROUSEL_SCENES = {
   "book-drive-044979d66b6626a107f4": [
     {
       "path": "assets/collection/page-scenes/book-drive-044979d66b6626a107f4-24-4.webp",
+      "bookPlate": true,
       "width": 790,
       "height": 586,
       "label": {
@@ -5529,6 +5566,7 @@ window.CAROUSEL_SCENES = {
   "book-drive-288195749ff0d105f020": [
     {
       "path": "assets/collection/page-scenes/book-drive-288195749ff0d105f020-166-1.webp",
+      "bookPlate": true,
       "width": 835,
       "height": 850,
       "label": {
@@ -5651,6 +5689,7 @@ window.CAROUSEL_SCENES = {
     },
     {
       "path": "assets/collection/page-scenes/book-drive-2aa23fa97235e7549723-178-6.webp",
+      "bookPlate": true,
       "width": 751,
       "height": 421,
       "label": {
@@ -5753,6 +5792,7 @@ window.CAROUSEL_SCENES = {
     },
     {
       "path": "assets/collection/page-scenes/book-drive-436e965e48c4a4512f3f-282-4.webp",
+      "bookPlate": true,
       "width": 750,
       "height": 596,
       "label": {
@@ -5805,6 +5845,7 @@ window.CAROUSEL_SCENES = {
     },
     {
       "path": "assets/collection/page-scenes/book-drive-4f11e72262c39d66fd69-341-8.webp",
+      "bookPlate": true,
       "width": 515,
       "height": 630,
       "label": {
@@ -5929,6 +5970,7 @@ window.CAROUSEL_SCENES = {
   "book-drive-763c24be1d29b07e72d7": [
     {
       "path": "assets/collection/page-scenes/book-drive-763c24be1d29b07e72d7-508-1.webp",
+      "bookPlate": true,
       "width": 980,
       "height": 587,
       "label": {
@@ -6085,6 +6127,7 @@ window.CAROUSEL_SCENES = {
   "book-drive-8e8c6d7bf63ded8d25a1": [
     {
       "path": "assets/collection/page-scenes/book-drive-8e8c6d7bf63ded8d25a1-621-1.webp",
+      "bookPlate": true,
       "width": 677,
       "height": 760,
       "label": {
@@ -6097,6 +6140,7 @@ window.CAROUSEL_SCENES = {
   "book-drive-964815c0726888adc061": [
     {
       "path": "assets/collection/page-scenes/book-drive-964815c0726888adc061-665d-3.webp",
+      "bookPlate": true,
       "width": 936,
       "height": 701,
       "label": {
@@ -6229,6 +6273,7 @@ window.CAROUSEL_SCENES = {
     },
     {
       "path": "assets/collection/page-scenes/book-drive-9ec1f13f3a75e7f8899b-703d-3.webp",
+      "bookPlate": true,
       "width": 742,
       "height": 550,
       "label": {
@@ -6311,6 +6356,7 @@ window.CAROUSEL_SCENES = {
     },
     {
       "path": "assets/collection/page-scenes/book-drive-a0c77197b875eec9b565-711-5.webp",
+      "bookPlate": true,
       "width": 820,
       "height": 592,
       "label": {
@@ -6393,6 +6439,7 @@ window.CAROUSEL_SCENES = {
     },
     {
       "path": "assets/collection/page-scenes/book-drive-a195d7a72965c7d90c77-715-1.webp",
+      "bookPlate": true,
       "width": 664,
       "height": 805,
       "label": {
@@ -6465,6 +6512,7 @@ window.CAROUSEL_SCENES = {
     },
     {
       "path": "assets/collection/page-scenes/book-drive-b42263801316a2154a20-788d-2.webp",
+      "bookPlate": true,
       "width": 573,
       "height": 850,
       "label": {
@@ -6507,6 +6555,7 @@ window.CAROUSEL_SCENES = {
     },
     {
       "path": "assets/collection/page-scenes/book-drive-bef159fd9ac9d5cd8471-840-2.webp",
+      "bookPlate": true,
       "width": 734,
       "height": 850,
       "label": {
@@ -6599,6 +6648,7 @@ window.CAROUSEL_SCENES = {
     },
     {
       "path": "assets/collection/page-scenes/book-drive-c0c177161c6a0cd6e821-849d-16.webp",
+      "bookPlate": true,
       "width": 806,
       "height": 540,
       "label": {
@@ -6623,6 +6673,7 @@ window.CAROUSEL_SCENES = {
   "book-drive-ed6acac8bb61b92eaa59": [
     {
       "path": "assets/collection/page-scenes/book-drive-ed6acac8bb61b92eaa59-1047-5.webp",
+      "bookPlate": true,
       "width": 720,
       "height": 508,
       "label": {
@@ -6665,6 +6716,7 @@ window.CAROUSEL_SCENES = {
     },
     {
       "path": "assets/collection/page-scenes/book-drive-f7472b0311f7489291d6-1087d-3.webp",
+      "bookPlate": true,
       "width": 962,
       "height": 603,
       "label": {
@@ -6737,6 +6789,7 @@ window.CAROUSEL_SCENES = {
     },
     {
       "path": "assets/collection/page-scenes/book-drive-fc4e87d2e5e1e2ab189a-1115-8.webp",
+      "bookPlate": true,
       "width": 579,
       "height": 338,
       "label": {
@@ -6766,4 +6819,899 @@ window.CAROUSEL_SCENES = {
       "pdfPage": 24
     }
   ]
+};
+
+// Additional plates for book pages only. Keep the homepage selection unchanged.
+window.BOOK_PLATES = {
+  "royal-readers-1898": {
+    "path": "assets/collection/book-plates/royal-readers-1898.webp",
+    "pdfPage": 3
+  },
+  "azbuka-1874-2": {
+    "path": "assets/collection/book-plates/azbuka-1874-2.webp",
+    "pdfPage": 5
+  },
+  "drug-1940": {
+    "path": "assets/collection/book-plates/drug-1940.webp",
+    "pdfPage": 4
+  },
+  "book-drive-3a2654e5add6cfd2431a": {
+    "path": "assets/collection/book-plates/book-drive-3a2654e5add6cfd2431a.webp",
+    "pdfPage": 4
+  },
+  "book-drive-445d0f2790addad90314": {
+    "path": "assets/collection/book-plates/book-drive-445d0f2790addad90314.webp",
+    "pdfPage": 2
+  },
+  "book-drive-9484ef5133ac6c38ba93": {
+    "path": "assets/collection/book-plates/book-drive-9484ef5133ac6c38ba93.webp",
+    "pdfPage": 4
+  },
+  "book-drive-bf7ec15599918099271b": {
+    "path": "assets/collection/book-plates/book-drive-bf7ec15599918099271b.webp",
+    "pdfPage": 5
+  },
+  "book-drive-d79a6034564e5d5ffc90": {
+    "path": "assets/collection/book-plates/book-drive-d79a6034564e5d5ffc90.webp",
+    "pdfPage": 3
+  },
+  "book-drive-dc6ae2deb374234c21d9": {
+    "path": "assets/collection/book-plates/book-drive-dc6ae2deb374234c21d9.webp",
+    "pdfPage": 3
+  },
+  "book-drive-e0afedefb72bce892489": {
+    "path": "assets/collection/book-plates/book-drive-e0afedefb72bce892489.webp",
+    "pdfPage": 3
+  },
+  "book-drive-c00afa5cfb997619f2db": {
+    "path": "assets/collection/book-plates/book-drive-c00afa5cfb997619f2db.webp",
+    "pdfPage": 2
+  },
+  "book-drive-03189ac6849d22be7393": {
+    "path": "assets/collection/book-plates/book-drive-03189ac6849d22be7393.webp",
+    "pdfPage": 3
+  },
+  "book-drive-72deb5a9438394c8b110": {
+    "path": "assets/collection/book-plates/book-drive-72deb5a9438394c8b110.webp",
+    "pdfPage": 3
+  },
+  "book-drive-7ef9dae6e48a27112417": {
+    "path": "assets/collection/book-plates/book-drive-7ef9dae6e48a27112417.webp",
+    "pdfPage": 7
+  },
+  "book-drive-bc5b98e6747ee155acd1": {
+    "path": "assets/collection/book-plates/book-drive-bc5b98e6747ee155acd1.webp",
+    "pdfPage": 5
+  },
+  "book-drive-3b869409cde462556c21": {
+    "path": "assets/collection/book-plates/book-drive-3b869409cde462556c21.webp",
+    "pdfPage": 3
+  },
+  "book-drive-3ee24bd7e2356cca511a": {
+    "path": "assets/collection/book-plates/book-drive-3ee24bd7e2356cca511a.webp",
+    "pdfPage": 4
+  },
+  "book-drive-45f5d93c07e97a9c6de1": {
+    "path": "assets/collection/book-plates/book-drive-45f5d93c07e97a9c6de1.webp",
+    "pdfPage": 3
+  },
+  "book-drive-9193195b588048e232b7": {
+    "path": "assets/collection/book-plates/book-drive-9193195b588048e232b7.webp",
+    "pdfPage": 2
+  },
+  "book-drive-a5792ed4f77d3ef9219b": {
+    "path": "assets/collection/book-plates/book-drive-a5792ed4f77d3ef9219b.webp",
+    "pdfPage": 3
+  },
+  "book-drive-ca9c980342fef08c14c2": {
+    "path": "assets/collection/book-plates/book-drive-ca9c980342fef08c14c2.webp",
+    "pdfPage": 4
+  },
+  "book-drive-cadb9f268e586084ac59": {
+    "path": "assets/collection/book-plates/book-drive-cadb9f268e586084ac59.webp",
+    "pdfPage": 5
+  },
+  "book-drive-f648c1d3cc2348553914": {
+    "path": "assets/collection/book-plates/book-drive-f648c1d3cc2348553914.webp",
+    "pdfPage": 6
+  },
+  "book-drive-01a06517db71777f6c36": {
+    "path": "assets/collection/book-plates/book-drive-01a06517db71777f6c36.webp",
+    "pdfPage": 2
+  },
+  "book-drive-08a5aa4af9cf112356dd": {
+    "path": "assets/collection/book-plates/book-drive-08a5aa4af9cf112356dd.webp",
+    "pdfPage": 3
+  },
+  "book-drive-142c4d9346903867f60b": {
+    "path": "assets/collection/book-plates/book-drive-142c4d9346903867f60b.webp",
+    "pdfPage": 2
+  },
+  "book-drive-14a9ddba5dea619df209": {
+    "path": "assets/collection/book-plates/book-drive-14a9ddba5dea619df209.webp",
+    "pdfPage": 5
+  },
+  "book-drive-1714be4cb18e2998ebbe": {
+    "path": "assets/collection/book-plates/book-drive-1714be4cb18e2998ebbe.webp",
+    "pdfPage": 3
+  },
+  "book-drive-183eaea1e72d44518524": {
+    "path": "assets/collection/book-plates/book-drive-183eaea1e72d44518524.webp",
+    "pdfPage": 5
+  },
+  "book-drive-1b73f8262f7108707fbb": {
+    "path": "assets/collection/book-plates/book-drive-1b73f8262f7108707fbb.webp",
+    "pdfPage": 3
+  },
+  "book-drive-1eafb423466d3657359c": {
+    "path": "assets/collection/book-plates/book-drive-1eafb423466d3657359c.webp",
+    "pdfPage": 2
+  },
+  "book-drive-294e614136d76cb194d0": {
+    "path": "assets/collection/book-plates/book-drive-294e614136d76cb194d0.webp",
+    "pdfPage": 4
+  },
+  "book-drive-2a6bb0ec2974a2f3ca96": {
+    "path": "assets/collection/book-plates/book-drive-2a6bb0ec2974a2f3ca96.webp",
+    "pdfPage": 2
+  },
+  "book-drive-2c50478931e51a864538": {
+    "path": "assets/collection/book-plates/book-drive-2c50478931e51a864538.webp",
+    "pdfPage": 3
+  },
+  "book-drive-2ee974359e0bc4724959": {
+    "path": "assets/collection/book-plates/book-drive-2ee974359e0bc4724959.webp",
+    "pdfPage": 6
+  },
+  "book-drive-31665b079b84e61e8987": {
+    "path": "assets/collection/book-plates/book-drive-31665b079b84e61e8987.webp",
+    "pdfPage": 2
+  },
+  "book-drive-32c51fd52cfe817d49dd": {
+    "path": "assets/collection/book-plates/book-drive-32c51fd52cfe817d49dd.webp",
+    "pdfPage": 2
+  },
+  "book-drive-344fe8fa2ce0a57382cb": {
+    "path": "assets/collection/book-plates/book-drive-344fe8fa2ce0a57382cb.webp",
+    "pdfPage": 4
+  },
+  "book-drive-353fb67614c10f80da68": {
+    "path": "assets/collection/book-plates/book-drive-353fb67614c10f80da68.webp",
+    "pdfPage": 6
+  },
+  "book-drive-395ed99349c04116ca5a": {
+    "path": "assets/collection/book-plates/book-drive-395ed99349c04116ca5a.webp",
+    "pdfPage": 5
+  },
+  "book-drive-4181efebd745eb2479af": {
+    "path": "assets/collection/book-plates/book-drive-4181efebd745eb2479af.webp",
+    "pdfPage": 2
+  },
+  "book-drive-475138bb91aec7eabbc2": {
+    "path": "assets/collection/book-plates/book-drive-475138bb91aec7eabbc2.webp",
+    "pdfPage": 2
+  },
+  "book-drive-51286b1caad00d5c0b5a": {
+    "path": "assets/collection/book-plates/book-drive-51286b1caad00d5c0b5a.webp",
+    "pdfPage": 2
+  },
+  "book-drive-54b5eb9c110d8aa021f5": {
+    "path": "assets/collection/book-plates/book-drive-54b5eb9c110d8aa021f5.webp",
+    "pdfPage": 5
+  },
+  "book-drive-54d15baffbd807efe071": {
+    "path": "assets/collection/book-plates/book-drive-54d15baffbd807efe071.webp",
+    "pdfPage": 2
+  },
+  "book-drive-60b3b713eb7081c8973a": {
+    "path": "assets/collection/book-plates/book-drive-60b3b713eb7081c8973a.webp",
+    "pdfPage": 5
+  },
+  "book-drive-65cce2307b26eefcab24": {
+    "path": "assets/collection/book-plates/book-drive-65cce2307b26eefcab24.webp",
+    "pdfPage": 3
+  },
+  "book-drive-70d0bf220e0a0f8d3e6a": {
+    "path": "assets/collection/book-plates/book-drive-70d0bf220e0a0f8d3e6a.webp",
+    "pdfPage": 2
+  },
+  "book-drive-192bbf0c1efed7ee8b4e": {
+    "path": "assets/collection/book-plates/book-drive-192bbf0c1efed7ee8b4e.webp",
+    "pdfPage": 5
+  },
+  "book-drive-56db7429dd457dd35084": {
+    "path": "assets/collection/book-plates/book-drive-56db7429dd457dd35084.webp",
+    "pdfPage": 2
+  },
+  "book-drive-6f03a20492e31346c770": {
+    "path": "assets/collection/book-plates/book-drive-6f03a20492e31346c770.webp",
+    "pdfPage": 4
+  },
+  "book-drive-71ef694993bfe814d86c": {
+    "path": "assets/collection/book-plates/book-drive-71ef694993bfe814d86c.webp",
+    "pdfPage": 5
+  },
+  "book-drive-76d0c300bb5c98befafb": {
+    "path": "assets/collection/book-plates/book-drive-76d0c300bb5c98befafb.webp",
+    "pdfPage": 2
+  },
+  "book-drive-7b5ede048045aebb0eaa": {
+    "path": "assets/collection/book-plates/book-drive-7b5ede048045aebb0eaa.webp",
+    "pdfPage": 2
+  },
+  "book-drive-7e3ea85136177e6dab77": {
+    "path": "assets/collection/book-plates/book-drive-7e3ea85136177e6dab77.webp",
+    "pdfPage": 2
+  },
+  "book-drive-7ee10b78a0034244ee26": {
+    "path": "assets/collection/book-plates/book-drive-7ee10b78a0034244ee26.webp",
+    "pdfPage": 2
+  },
+  "book-drive-84d3e7f66a869ed979e8": {
+    "path": "assets/collection/book-plates/book-drive-84d3e7f66a869ed979e8.webp",
+    "pdfPage": 2
+  },
+  "book-drive-870ebcc222808f099042": {
+    "path": "assets/collection/book-plates/book-drive-870ebcc222808f099042.webp",
+    "pdfPage": 5
+  },
+  "book-drive-8bfde2f34805de7888a3": {
+    "path": "assets/collection/book-plates/book-drive-8bfde2f34805de7888a3.webp",
+    "pdfPage": 4
+  },
+  "book-drive-93ab2d8f6cf3a45f1722": {
+    "path": "assets/collection/book-plates/book-drive-93ab2d8f6cf3a45f1722.webp",
+    "pdfPage": 5
+  },
+  "book-drive-943d58dc126db9fa985a": {
+    "path": "assets/collection/book-plates/book-drive-943d58dc126db9fa985a.webp",
+    "pdfPage": 2
+  },
+  "book-drive-978a4a9e059901b7881a": {
+    "path": "assets/collection/book-plates/book-drive-978a4a9e059901b7881a.webp",
+    "pdfPage": 2
+  },
+  "book-drive-9b2728afd61cebcdf101": {
+    "path": "assets/collection/book-plates/book-drive-9b2728afd61cebcdf101.webp",
+    "pdfPage": 2
+  },
+  "book-drive-9b67a9dd7518562f6156": {
+    "path": "assets/collection/book-plates/book-drive-9b67a9dd7518562f6156.webp",
+    "pdfPage": 4
+  },
+  "book-drive-9dfb957e4078b61e5c52": {
+    "path": "assets/collection/book-plates/book-drive-9dfb957e4078b61e5c52.webp",
+    "pdfPage": 5
+  },
+  "book-drive-9f4ceb6c6d714a41730a": {
+    "path": "assets/collection/book-plates/book-drive-9f4ceb6c6d714a41730a.webp",
+    "pdfPage": 2
+  },
+  "book-drive-a1fdf361cc16769d1728": {
+    "path": "assets/collection/book-plates/book-drive-a1fdf361cc16769d1728.webp",
+    "pdfPage": 3
+  },
+  "book-drive-a4840b767745fdf56b01": {
+    "path": "assets/collection/book-plates/book-drive-a4840b767745fdf56b01.webp",
+    "pdfPage": 2
+  },
+  "book-drive-a70b9fb8e2e46b00bc25": {
+    "path": "assets/collection/book-plates/book-drive-a70b9fb8e2e46b00bc25.webp",
+    "pdfPage": 2
+  },
+  "book-drive-afe689bdbb9e34bbbb94": {
+    "path": "assets/collection/book-plates/book-drive-afe689bdbb9e34bbbb94.webp",
+    "pdfPage": 2
+  },
+  "book-drive-cf9e2a2e6b4f12df36dc": {
+    "path": "assets/collection/book-plates/book-drive-cf9e2a2e6b4f12df36dc.webp",
+    "pdfPage": 2
+  },
+  "book-drive-dc26ddb942249269861a": {
+    "path": "assets/collection/book-plates/book-drive-dc26ddb942249269861a.webp",
+    "pdfPage": 2
+  },
+  "book-drive-e292c3a0ba4ad7af614d": {
+    "path": "assets/collection/book-plates/book-drive-e292c3a0ba4ad7af614d.webp",
+    "pdfPage": 4
+  },
+  "book-drive-f54271460e43ec9244e9": {
+    "path": "assets/collection/book-plates/book-drive-f54271460e43ec9244e9.webp",
+    "pdfPage": 2
+  },
+  "book-drive-fe1ae9ade423b3973f7c": {
+    "path": "assets/collection/book-plates/book-drive-fe1ae9ade423b3973f7c.webp",
+    "pdfPage": 2
+  },
+  "book-drive-e3c8f7e7505e9d960fbe": {
+    "path": "assets/collection/book-plates/book-drive-e3c8f7e7505e9d960fbe.webp",
+    "pdfPage": 3
+  },
+  "book-drive-8172b07889271b49e061": {
+    "path": "assets/collection/book-plates/book-drive-8172b07889271b49e061.webp",
+    "pdfPage": 2
+  },
+  "book-drive-07aa01971aa95dd087c2": {
+    "path": "assets/collection/book-plates/book-drive-07aa01971aa95dd087c2.webp",
+    "pdfPage": 4
+  },
+  "book-drive-34da581b1e71d87f230b": {
+    "path": "assets/collection/book-plates/book-drive-34da581b1e71d87f230b.webp",
+    "pdfPage": 3
+  },
+  "book-drive-fc89eb25420b9ff25b73": {
+    "path": "assets/collection/book-plates/book-drive-fc89eb25420b9ff25b73.webp",
+    "pdfPage": 2
+  },
+  "book-drive-d4b142145e7c02225c7d": {
+    "path": "assets/collection/book-plates/book-drive-d4b142145e7c02225c7d.webp",
+    "pdfPage": 9
+  },
+  "book-drive-2c4925aeaff97c74ab2a": {
+    "path": "assets/collection/book-plates/book-drive-2c4925aeaff97c74ab2a.webp",
+    "pdfPage": 9
+  },
+  "book-drive-0de21ed4b641fdeb8b43": {
+    "path": "assets/collection/book-plates/book-drive-0de21ed4b641fdeb8b43.webp",
+    "pdfPage": 8
+  },
+  "book-drive-e69e5b02da27bb2eda5b": {
+    "path": "assets/collection/book-plates/book-drive-e69e5b02da27bb2eda5b.webp",
+    "pdfPage": 7
+  },
+  "book-drive-41ea5e7af3e194b9385e": {
+    "path": "assets/collection/framed/book-drive-41ea5e7af3e194b9385e.webp"
+  },
+  "book-drive-0805d0a33e55cb84aea3": {
+    "path": "assets/collection/framed/book-drive-0805d0a33e55cb84aea3.webp"
+  },
+  "book-drive-1b30c76caf837fd59e6d": {
+    "path": "assets/collection/framed/book-drive-1b30c76caf837fd59e6d.webp"
+  },
+  "book-drive-1d0a045f03963d4b1a10": {
+    "path": "assets/collection/framed/book-drive-1d0a045f03963d4b1a10.webp"
+  },
+  "book-drive-219ee671e320d7216521": {
+    "path": "assets/collection/framed/book-drive-219ee671e320d7216521.webp"
+  },
+  "book-drive-25490a7b0dac62d2ef21": {
+    "path": "assets/collection/framed/book-drive-25490a7b0dac62d2ef21.webp"
+  },
+  "book-drive-2a7863ad207375bf1b8e": {
+    "path": "assets/collection/framed/book-drive-2a7863ad207375bf1b8e.webp"
+  },
+  "book-drive-3288988b7da2b1db6830": {
+    "path": "assets/collection/framed/book-drive-3288988b7da2b1db6830.webp"
+  },
+  "book-drive-33fe17caa1690c06a261": {
+    "path": "assets/collection/framed/book-drive-33fe17caa1690c06a261.webp"
+  },
+  "book-drive-3a964ae343a537513291": {
+    "path": "assets/collection/framed/book-drive-3a964ae343a537513291.webp"
+  },
+  "book-drive-3ad44a6f923abb6bc925": {
+    "path": "assets/collection/framed/book-drive-3ad44a6f923abb6bc925.webp"
+  },
+  "book-drive-3e24993aa7446f449683": {
+    "path": "assets/collection/framed/book-drive-3e24993aa7446f449683.webp"
+  },
+  "book-drive-44c53c6320e8830de9c2": {
+    "path": "assets/collection/framed/book-drive-44c53c6320e8830de9c2.webp"
+  },
+  "book-drive-48ef4c0ecd27fb77cd5e": {
+    "path": "assets/collection/framed/book-drive-48ef4c0ecd27fb77cd5e.webp"
+  },
+  "book-drive-4ce3994701ad9dd4b8a2": {
+    "path": "assets/collection/framed/book-drive-4ce3994701ad9dd4b8a2.webp"
+  },
+  "book-drive-4f8a6a0fdcca9545cb76": {
+    "path": "assets/collection/framed/book-drive-4f8a6a0fdcca9545cb76.webp"
+  },
+  "book-drive-57665351fa7144d3ffeb": {
+    "path": "assets/collection/framed/book-drive-57665351fa7144d3ffeb.webp"
+  },
+  "book-drive-5a4310a6210e766af642": {
+    "path": "assets/collection/framed/book-drive-5a4310a6210e766af642.webp"
+  },
+  "book-drive-5e6ad00e3837a4132686": {
+    "path": "assets/collection/framed/book-drive-5e6ad00e3837a4132686.webp"
+  },
+  "book-drive-5f8663dcbe26f3fad56f": {
+    "path": "assets/collection/framed/book-drive-5f8663dcbe26f3fad56f.webp"
+  },
+  "book-drive-6a271bf97bf887e0a511": {
+    "path": "assets/collection/framed/book-drive-6a271bf97bf887e0a511.webp"
+  },
+  "book-drive-7a7c4245e473491bdbd8": {
+    "path": "assets/collection/framed/book-drive-7a7c4245e473491bdbd8.webp"
+  },
+  "book-drive-7bace8e3a72421cc23be": {
+    "path": "assets/collection/framed/book-drive-7bace8e3a72421cc23be.webp"
+  },
+  "book-drive-87815c29439745742635": {
+    "path": "assets/collection/framed/book-drive-87815c29439745742635.webp"
+  },
+  "book-drive-8e4adea5436a28f298b6": {
+    "path": "assets/collection/framed/book-drive-8e4adea5436a28f298b6.webp"
+  },
+  "book-drive-90a8a690b0db3d829d84": {
+    "path": "assets/collection/framed/book-drive-90a8a690b0db3d829d84.webp"
+  },
+  "book-drive-90b02b51da9bd28dfe5b": {
+    "path": "assets/collection/framed/book-drive-90b02b51da9bd28dfe5b.webp"
+  },
+  "book-drive-90ce826f96e7750b7785": {
+    "path": "assets/collection/framed/book-drive-90ce826f96e7750b7785.webp"
+  },
+  "book-drive-a83ad635d12b7e36094e": {
+    "path": "assets/collection/framed/book-drive-a83ad635d12b7e36094e.webp"
+  },
+  "book-drive-a85a36e2a267124e6402": {
+    "path": "assets/collection/framed/book-drive-a85a36e2a267124e6402.webp"
+  },
+  "book-drive-aa1639754c714da8cdf4": {
+    "path": "assets/collection/framed/book-drive-aa1639754c714da8cdf4.webp"
+  },
+  "book-drive-b13612cc6f54eef7074e": {
+    "path": "assets/collection/framed/book-drive-b13612cc6f54eef7074e.webp"
+  },
+  "book-drive-b4fcecb2454b8ad8e359": {
+    "path": "assets/collection/framed/book-drive-b4fcecb2454b8ad8e359.webp"
+  },
+  "book-drive-b5140e2ff8787e347a7a": {
+    "path": "assets/collection/framed/book-drive-b5140e2ff8787e347a7a.webp"
+  },
+  "book-drive-b6505334a8cdda15286a": {
+    "path": "assets/collection/framed/book-drive-b6505334a8cdda15286a.webp"
+  },
+  "book-drive-b90f381ec6e10f2155c3": {
+    "path": "assets/collection/framed/book-drive-b90f381ec6e10f2155c3.webp"
+  },
+  "book-drive-bdf10a0c6aa44aefb39c": {
+    "path": "assets/collection/framed/book-drive-bdf10a0c6aa44aefb39c.webp"
+  },
+  "book-drive-be8d3c3222a9bf74d8e7": {
+    "path": "assets/collection/framed/book-drive-be8d3c3222a9bf74d8e7.webp"
+  },
+  "book-drive-c0bf0ee4ca0a0f5ef25c": {
+    "path": "assets/collection/framed/book-drive-c0bf0ee4ca0a0f5ef25c.webp"
+  },
+  "book-drive-c22823a168a9a831c161": {
+    "path": "assets/collection/framed/book-drive-c22823a168a9a831c161.webp"
+  },
+  "book-drive-c86bc6eee2efd7b4be6d": {
+    "path": "assets/collection/framed/book-drive-c86bc6eee2efd7b4be6d.webp"
+  },
+  "book-drive-ccbacd1c2525c71ca5c3": {
+    "path": "assets/collection/framed/book-drive-ccbacd1c2525c71ca5c3.webp"
+  },
+  "book-drive-cecf2fc707a2fa0d4d04": {
+    "path": "assets/collection/framed/book-drive-cecf2fc707a2fa0d4d04.webp"
+  },
+  "book-drive-e9599ec93c4ffb78703c": {
+    "path": "assets/collection/framed/book-drive-e9599ec93c4ffb78703c.webp"
+  },
+  "book-drive-e95ad946941849e6024d": {
+    "path": "assets/collection/framed/book-drive-e95ad946941849e6024d.webp"
+  },
+  "book-drive-f40e91310e4dc8bfa96b": {
+    "path": "assets/collection/framed/book-drive-f40e91310e4dc8bfa96b.webp"
+  },
+  "book-drive-f438883cc6521ce4d22a": {
+    "path": "assets/collection/framed/book-drive-f438883cc6521ce4d22a.webp"
+  },
+  "book-drive-f9887ebb20b07d9a7cbc": {
+    "path": "assets/collection/framed/book-drive-f9887ebb20b07d9a7cbc.webp"
+  },
+  "mohawk-1786": {
+    "path": "assets/books/mohawk-1786-scan.png"
+  },
+  "book-drive-00b6ac624914e4b313f1": {
+    "path": "assets/collection/framed/book-drive-00b6ac624914e4b313f1.webp"
+  },
+  "book-drive-03e54912932fdeec29ed": {
+    "path": "assets/collection/framed/book-drive-03e54912932fdeec29ed.webp"
+  },
+  "book-drive-042c9ca5b616ec33dd18": {
+    "path": "assets/collection/framed/book-drive-042c9ca5b616ec33dd18.webp"
+  },
+  "book-drive-05b3be2031888d032114": {
+    "path": "assets/collection/framed/book-drive-05b3be2031888d032114.webp"
+  },
+  "book-drive-07d770abd07341a2121c": {
+    "path": "assets/collection/framed/book-drive-07d770abd07341a2121c.webp"
+  },
+  "book-drive-098dbcc8a306cd9f3b5d": {
+    "path": "assets/collection/framed/book-drive-098dbcc8a306cd9f3b5d.webp"
+  },
+  "book-drive-0c9f1db9aa0472fd4282": {
+    "path": "assets/collection/framed/book-drive-0c9f1db9aa0472fd4282.webp"
+  },
+  "book-drive-0e4916b5741bfdea0720": {
+    "path": "assets/collection/framed/book-drive-0e4916b5741bfdea0720.webp"
+  },
+  "book-drive-0f7f23a0196f4de655fd": {
+    "path": "assets/collection/framed/book-drive-0f7f23a0196f4de655fd.webp"
+  },
+  "book-drive-114c6920d320dfe1135e": {
+    "path": "assets/collection/framed/book-drive-114c6920d320dfe1135e.webp"
+  },
+  "book-drive-1339e99a20d76e72b5be": {
+    "path": "assets/collection/framed/book-drive-1339e99a20d76e72b5be.webp"
+  },
+  "book-drive-151e7efe21558d2612c2": {
+    "path": "assets/collection/framed/book-drive-151e7efe21558d2612c2.webp"
+  },
+  "book-drive-1566bb18b52f837d2085": {
+    "path": "assets/collection/framed/book-drive-1566bb18b52f837d2085.webp"
+  },
+  "book-drive-16cb20c2ad175284d7a0": {
+    "path": "assets/collection/framed/book-drive-16cb20c2ad175284d7a0.webp"
+  },
+  "book-drive-18712822bf3692572702": {
+    "path": "assets/collection/framed/book-drive-18712822bf3692572702.webp"
+  },
+  "book-drive-196e2f71b1ff810c3f66": {
+    "path": "assets/collection/framed/book-drive-196e2f71b1ff810c3f66.webp"
+  },
+  "book-drive-1afc39fd6b2d8225b36d": {
+    "path": "assets/collection/framed/book-drive-1afc39fd6b2d8225b36d.webp"
+  },
+  "book-drive-21598f8f4001e94d69bf": {
+    "path": "assets/collection/framed/book-drive-21598f8f4001e94d69bf.webp"
+  },
+  "book-drive-22e8d5a62f83bbb7632f": {
+    "path": "assets/collection/framed/book-drive-22e8d5a62f83bbb7632f.webp"
+  },
+  "book-drive-259546c601a1c3e4d35c": {
+    "path": "assets/collection/framed/book-drive-259546c601a1c3e4d35c.webp"
+  },
+  "book-drive-25aa7a828981e4334b6b": {
+    "path": "assets/collection/framed/book-drive-25aa7a828981e4334b6b.webp"
+  },
+  "book-drive-25ceddb2e4331c57a580": {
+    "path": "assets/collection/framed/book-drive-25ceddb2e4331c57a580.webp"
+  },
+  "book-drive-267da038526b79090085": {
+    "path": "assets/collection/framed/book-drive-267da038526b79090085.webp"
+  },
+  "book-drive-270292f5dc57557b3565": {
+    "path": "assets/collection/framed/book-drive-270292f5dc57557b3565.webp"
+  },
+  "book-drive-270e296ffa131abb9916": {
+    "path": "assets/collection/framed/book-drive-270e296ffa131abb9916.webp"
+  },
+  "book-drive-28ea5246ab0cc59ca237": {
+    "path": "assets/collection/framed/book-drive-28ea5246ab0cc59ca237.webp"
+  },
+  "book-drive-2c22a31b3662c5b34c9f": {
+    "path": "assets/collection/framed/book-drive-2c22a31b3662c5b34c9f.webp"
+  },
+  "book-drive-319059e962f45e8b03f0": {
+    "path": "assets/collection/book-details/book-drive-319059e962f45e8b03f0.webp"
+  },
+  "book-drive-32d7de9fccfb9bc266c9": {
+    "path": "assets/collection/framed/book-drive-32d7de9fccfb9bc266c9.webp"
+  },
+  "book-drive-33542122486363273a27": {
+    "path": "assets/collection/framed/book-drive-33542122486363273a27.webp"
+  },
+  "book-drive-33dec4780206390c3256": {
+    "path": "assets/collection/framed/book-drive-33dec4780206390c3256.webp"
+  },
+  "book-drive-35265ac928d62bad9a36": {
+    "path": "assets/collection/framed/book-drive-35265ac928d62bad9a36.webp"
+  },
+  "book-drive-37f3baa8dad2fd6d4622": {
+    "path": "assets/collection/framed/book-drive-37f3baa8dad2fd6d4622.webp"
+  },
+  "book-drive-392e5eed2e2afd96e91a": {
+    "path": "assets/collection/framed/book-drive-392e5eed2e2afd96e91a.webp"
+  },
+  "book-drive-44d7ce43a5b6174a4a58": {
+    "path": "assets/collection/book-details/book-drive-44d7ce43a5b6174a4a58.webp"
+  },
+  "book-drive-477fbbbb87d86a864ddc": {
+    "path": "assets/collection/framed/book-drive-477fbbbb87d86a864ddc.webp"
+  },
+  "book-drive-48e79e3c31602a1e2e7a": {
+    "path": "assets/collection/framed/book-drive-48e79e3c31602a1e2e7a.webp"
+  },
+  "book-drive-4913e26240061145a0b5": {
+    "path": "assets/collection/framed/book-drive-4913e26240061145a0b5.webp"
+  },
+  "book-drive-4b33e128230f124a048a": {
+    "path": "assets/collection/framed/book-drive-4b33e128230f124a048a.webp"
+  },
+  "book-drive-4ba3e53bf1ffd74c5f3d": {
+    "path": "assets/collection/framed/book-drive-4ba3e53bf1ffd74c5f3d.webp"
+  },
+  "book-drive-51233dbe6681fbb98f7f": {
+    "path": "assets/collection/framed/book-drive-51233dbe6681fbb98f7f.webp"
+  },
+  "book-drive-5233b33f1b93254ceeb7": {
+    "path": "assets/collection/framed/book-drive-5233b33f1b93254ceeb7.webp"
+  },
+  "book-drive-55477a0aacc7b94246e7": {
+    "path": "assets/collection/framed/book-drive-55477a0aacc7b94246e7.webp"
+  },
+  "book-drive-56703b18c0eaa9026c34": {
+    "path": "assets/collection/framed/book-drive-56703b18c0eaa9026c34.webp"
+  },
+  "book-drive-56b9b8545e96903d73dd": {
+    "path": "assets/collection/framed/book-drive-56b9b8545e96903d73dd.webp"
+  },
+  "book-drive-58a404130b2c6875ee5b": {
+    "path": "assets/collection/framed/book-drive-58a404130b2c6875ee5b.webp"
+  },
+  "book-drive-595dea57a8f9e703b83c": {
+    "path": "assets/collection/framed/book-drive-595dea57a8f9e703b83c.webp"
+  },
+  "book-drive-5af70f0f7d9ac0717918": {
+    "path": "assets/collection/framed/book-drive-5af70f0f7d9ac0717918.webp"
+  },
+  "book-drive-5bbf4bc8ffa70138a5cc": {
+    "path": "assets/collection/framed/book-drive-5bbf4bc8ffa70138a5cc.webp"
+  },
+  "book-drive-5f7be6509e994004f83e": {
+    "path": "assets/collection/framed/book-drive-5f7be6509e994004f83e.webp"
+  },
+  "book-drive-60ebfccff0dfd734b7f6": {
+    "path": "assets/collection/framed/book-drive-60ebfccff0dfd734b7f6.webp"
+  },
+  "book-drive-612fc94fd1f8635687c0": {
+    "path": "assets/collection/book-details/book-drive-612fc94fd1f8635687c0.webp"
+  },
+  "book-drive-66152400fa92dae45bdd": {
+    "path": "assets/collection/framed/book-drive-66152400fa92dae45bdd.webp"
+  },
+  "book-drive-6859192c0116fe4c75c6": {
+    "path": "assets/collection/framed/book-drive-6859192c0116fe4c75c6.webp"
+  },
+  "book-drive-6896471f4bc2fe77e5e9": {
+    "path": "assets/collection/framed/book-drive-6896471f4bc2fe77e5e9.webp"
+  },
+  "book-drive-6968dbaa6ca8442d0b61": {
+    "path": "assets/collection/framed/book-drive-6968dbaa6ca8442d0b61.webp"
+  },
+  "book-drive-6feeac15ca8d8c0b8cb0": {
+    "path": "assets/collection/framed/book-drive-6feeac15ca8d8c0b8cb0.webp"
+  },
+  "book-drive-72397a486cb3fba2dbcc": {
+    "path": "assets/collection/framed/book-drive-72397a486cb3fba2dbcc.webp"
+  },
+  "book-drive-77ec045ab5b8de94dc70": {
+    "path": "assets/collection/framed/book-drive-77ec045ab5b8de94dc70.webp"
+  },
+  "book-drive-783639f80348f3d1ff18": {
+    "path": "assets/collection/framed/book-drive-783639f80348f3d1ff18.webp"
+  },
+  "book-drive-79969406fde9ca762858": {
+    "path": "assets/collection/framed/book-drive-79969406fde9ca762858.webp"
+  },
+  "book-drive-7b54cea7d07c7228a1b8": {
+    "path": "assets/collection/framed/book-drive-7b54cea7d07c7228a1b8.webp"
+  },
+  "book-drive-7ba040ebae021177bd8a": {
+    "path": "assets/collection/framed/book-drive-7ba040ebae021177bd8a.webp"
+  },
+  "book-drive-7ce060d34d40dd5b231c": {
+    "path": "assets/collection/book-details/book-drive-7ce060d34d40dd5b231c.webp"
+  },
+  "book-drive-7d8e3a971771e98c5431": {
+    "path": "assets/collection/framed/book-drive-7d8e3a971771e98c5431.webp"
+  },
+  "book-drive-7e1f982e240608ae741c": {
+    "path": "assets/collection/framed/book-drive-7e1f982e240608ae741c.webp"
+  },
+  "book-drive-7f8ce8423d5cb9c28cda": {
+    "path": "assets/collection/book-details/book-drive-7f8ce8423d5cb9c28cda.webp"
+  },
+  "book-drive-808004a8b6179cf9ae55": {
+    "path": "assets/collection/framed/book-drive-808004a8b6179cf9ae55.webp"
+  },
+  "book-drive-80c7648990ff3e143211": {
+    "path": "assets/collection/framed/book-drive-80c7648990ff3e143211.webp"
+  },
+  "book-drive-81836d46e50ca0318f29": {
+    "path": "assets/collection/framed/book-drive-81836d46e50ca0318f29.webp"
+  },
+  "book-drive-834f7f5e0bbc4df82d38": {
+    "path": "assets/collection/framed/book-drive-834f7f5e0bbc4df82d38.webp"
+  },
+  "book-drive-84c31b2d2edbcbee3e7b": {
+    "path": "assets/collection/framed/book-drive-84c31b2d2edbcbee3e7b.webp"
+  },
+  "book-drive-89637d3ab8bd52bb07f9": {
+    "path": "assets/collection/framed/book-drive-89637d3ab8bd52bb07f9.webp"
+  },
+  "book-drive-8979b9027b4ad2b4a906": {
+    "path": "assets/collection/framed/book-drive-8979b9027b4ad2b4a906.webp"
+  },
+  "book-drive-8c0276217e6976807678": {
+    "path": "assets/collection/framed/book-drive-8c0276217e6976807678.webp"
+  },
+  "book-drive-8d6bfdc48d1ac4595299": {
+    "path": "assets/collection/framed/book-drive-8d6bfdc48d1ac4595299.webp"
+  },
+  "book-drive-8eb84cca8a84b89ed909": {
+    "path": "assets/collection/framed/book-drive-8eb84cca8a84b89ed909.webp"
+  },
+  "book-drive-900c9cefffd32775f192": {
+    "path": "assets/collection/framed/book-drive-900c9cefffd32775f192.webp"
+  },
+  "book-drive-9097cbf8bb9e1435f470": {
+    "path": "assets/collection/framed/book-drive-9097cbf8bb9e1435f470.webp"
+  },
+  "book-drive-926e845eaf49b95715e7": {
+    "path": "assets/collection/framed/book-drive-926e845eaf49b95715e7.webp"
+  },
+  "book-drive-93e384ad6f32c1a993b4": {
+    "path": "assets/collection/book-details/book-drive-93e384ad6f32c1a993b4.webp"
+  },
+  "book-drive-97149084afca04b6a720": {
+    "path": "assets/collection/framed/book-drive-97149084afca04b6a720.webp"
+  },
+  "book-drive-9838e0a90188c21fdf4d": {
+    "path": "assets/collection/framed/book-drive-9838e0a90188c21fdf4d.webp"
+  },
+  "book-drive-9da411cbbf20d73b1e8a": {
+    "path": "assets/collection/framed/book-drive-9da411cbbf20d73b1e8a.webp"
+  },
+  "book-drive-a0c6dace7b5736130be8": {
+    "path": "assets/collection/framed/book-drive-a0c6dace7b5736130be8.webp"
+  },
+  "book-drive-a4e0bf014436f401b231": {
+    "path": "assets/collection/framed/book-drive-a4e0bf014436f401b231.webp"
+  },
+  "book-drive-a68870d341193afb6837": {
+    "path": "assets/collection/framed/book-drive-a68870d341193afb6837.webp"
+  },
+  "book-drive-a78a519b8a5c7542b48e": {
+    "path": "assets/collection/framed/book-drive-a78a519b8a5c7542b48e.webp"
+  },
+  "book-drive-a7ab9bd70635f05abec7": {
+    "path": "assets/collection/framed/book-drive-a7ab9bd70635f05abec7.webp"
+  },
+  "book-drive-a7dcfb2b17fb0de653cc": {
+    "path": "assets/collection/framed/book-drive-a7dcfb2b17fb0de653cc.webp"
+  },
+  "book-drive-aa5969206c4b9699fe20": {
+    "path": "assets/collection/framed/book-drive-aa5969206c4b9699fe20.webp"
+  },
+  "book-drive-aae55a498d9a746a1b42": {
+    "path": "assets/collection/framed/book-drive-aae55a498d9a746a1b42.webp"
+  },
+  "book-drive-abc7cf6500493687578e": {
+    "path": "assets/collection/framed/book-drive-abc7cf6500493687578e.webp"
+  },
+  "book-drive-aec41c2255c315241c34": {
+    "path": "assets/collection/framed/book-drive-aec41c2255c315241c34.webp"
+  },
+  "book-drive-b04e75bf42bdae0f329b": {
+    "path": "assets/collection/framed/book-drive-b04e75bf42bdae0f329b.webp"
+  },
+  "book-drive-b462879211663f1992bb": {
+    "path": "assets/collection/framed/book-drive-b462879211663f1992bb.webp"
+  },
+  "book-drive-b66c7d172347ca9bc11e": {
+    "path": "assets/collection/framed/book-drive-b66c7d172347ca9bc11e.webp"
+  },
+  "book-drive-b840942c516e757b4e46": {
+    "path": "assets/collection/framed/book-drive-b840942c516e757b4e46.webp"
+  },
+  "book-drive-b989bdfeed1024de22ba": {
+    "path": "assets/collection/framed/book-drive-b989bdfeed1024de22ba.webp"
+  },
+  "book-drive-b9caaaa439fe19dd0b7e": {
+    "path": "assets/collection/framed/book-drive-b9caaaa439fe19dd0b7e.webp"
+  },
+  "book-drive-bb189c457d0e0199887b": {
+    "path": "assets/collection/framed/book-drive-bb189c457d0e0199887b.webp"
+  },
+  "book-drive-bd1a70b05d855d35e8a5": {
+    "path": "assets/collection/framed/book-drive-bd1a70b05d855d35e8a5.webp"
+  },
+  "book-drive-c7e6537af3bebd332609": {
+    "path": "assets/collection/framed/book-drive-c7e6537af3bebd332609.webp"
+  },
+  "book-drive-c88ed2194c649e9ee576": {
+    "path": "assets/collection/framed/book-drive-c88ed2194c649e9ee576.webp"
+  },
+  "book-drive-c8bec241f02cb4da4fbb": {
+    "path": "assets/collection/framed/book-drive-c8bec241f02cb4da4fbb.webp"
+  },
+  "book-drive-cc8e3a6ab8c1754029ad": {
+    "path": "assets/collection/framed/book-drive-cc8e3a6ab8c1754029ad.webp"
+  },
+  "book-drive-cdc14beba9bef9927aac": {
+    "path": "assets/collection/framed/book-drive-cdc14beba9bef9927aac.webp"
+  },
+  "book-drive-cf8aa01ac351895c31d5": {
+    "path": "assets/collection/framed/book-drive-cf8aa01ac351895c31d5.webp"
+  },
+  "book-drive-d003f603904b886f3894": {
+    "path": "assets/collection/framed/book-drive-d003f603904b886f3894.webp"
+  },
+  "book-drive-d244c9d44d67f6082275": {
+    "path": "assets/collection/framed/book-drive-d244c9d44d67f6082275.webp"
+  },
+  "book-drive-d7b742c2be921d76c7a9": {
+    "path": "assets/collection/framed/book-drive-d7b742c2be921d76c7a9.webp"
+  },
+  "book-drive-d8022970a3da4baecd6f": {
+    "path": "assets/collection/framed/book-drive-d8022970a3da4baecd6f.webp"
+  },
+  "book-drive-e0c01dc1641fab2687ab": {
+    "path": "assets/collection/framed/book-drive-e0c01dc1641fab2687ab.webp"
+  },
+  "book-drive-e1d04d8300c24bb91116": {
+    "path": "assets/collection/framed/book-drive-e1d04d8300c24bb91116.webp"
+  },
+  "book-drive-e60f459037292bd69960": {
+    "path": "assets/collection/framed/book-drive-e60f459037292bd69960.webp"
+  },
+  "book-drive-e673c84866deec1c1d2e": {
+    "path": "assets/collection/framed/book-drive-e673c84866deec1c1d2e.webp"
+  },
+  "book-drive-e8431e7945d6ec9c9703": {
+    "path": "assets/collection/framed/book-drive-e8431e7945d6ec9c9703.webp"
+  },
+  "book-drive-e8de25a08294152243a9": {
+    "path": "assets/collection/framed/book-drive-e8de25a08294152243a9.webp"
+  },
+  "book-drive-e91da7b763a6bebb7a48": {
+    "path": "assets/collection/framed/book-drive-e91da7b763a6bebb7a48.webp"
+  },
+  "book-drive-eb4200da7577a37f0d2f": {
+    "path": "assets/collection/framed/book-drive-eb4200da7577a37f0d2f.webp"
+  },
+  "book-drive-ec28340446a6c7d65e48": {
+    "path": "assets/collection/framed/book-drive-ec28340446a6c7d65e48.webp"
+  },
+  "book-drive-ec3aebe65d766e609af7": {
+    "path": "assets/collection/framed/book-drive-ec3aebe65d766e609af7.webp"
+  },
+  "book-drive-eca6860a623817695ca7": {
+    "path": "assets/collection/framed/book-drive-eca6860a623817695ca7.webp"
+  },
+  "book-drive-eccf496b9aff27622f13": {
+    "path": "assets/collection/framed/book-drive-eccf496b9aff27622f13.webp"
+  },
+  "book-drive-ece86a333982f0ce21e8": {
+    "path": "assets/collection/framed/book-drive-ece86a333982f0ce21e8.webp"
+  },
+  "book-drive-ed9195aeaabfdd081d20": {
+    "path": "assets/collection/framed/book-drive-ed9195aeaabfdd081d20.webp"
+  },
+  "book-drive-efe860c8718be7876061": {
+    "path": "assets/collection/framed/book-drive-efe860c8718be7876061.webp"
+  },
+  "book-drive-f458db2a52c779fb13d8": {
+    "path": "assets/collection/framed/book-drive-f458db2a52c779fb13d8.webp"
+  },
+  "book-drive-f69dbd41256cc74b89fe": {
+    "path": "assets/collection/framed/book-drive-f69dbd41256cc74b89fe.webp"
+  },
+  "book-drive-f825b3375608e83c84e9": {
+    "path": "assets/collection/framed/book-drive-f825b3375608e83c84e9.webp"
+  },
+  "book-drive-f9242619773c9118ec1e": {
+    "path": "assets/collection/framed/book-drive-f9242619773c9118ec1e.webp"
+  },
+  "book-drive-fb58ec10e948f2195685": {
+    "path": "assets/collection/framed/book-drive-fb58ec10e948f2195685.webp"
+  },
+  "book-drive-fbbcbb2967a105c10e9e": {
+    "path": "assets/collection/framed/book-drive-fbbcbb2967a105c10e9e.webp"
+  },
+  "book-drive-fc4917bd6968e0aefa31": {
+    "path": "assets/collection/framed/book-drive-fc4917bd6968e0aefa31.webp"
+  },
+  "book-drive-fd57b707fcc6af7c97f4": {
+    "path": "assets/collection/framed/book-drive-fd57b707fcc6af7c97f4.webp"
+  },
+  "book-drive-fd6827ab09be7f0136c3": {
+    "path": "assets/collection/framed/book-drive-fd6827ab09be7f0136c3.webp"
+  }
 };

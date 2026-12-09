@@ -163,8 +163,12 @@
     }).join("")}<a class="reset" href="${h(route("catalog", {view:readView()}))}">${h(t("reset"))}</a></div>`;
   }
   function bookPlate(book) {
-    const preview = db.displayPreview(book);
-    return preview ? image(preview.path, local(preview.label || book.coverAlt) || book.title) : icon("book", 72);
+    const frames = [window.CAROUSEL_FRAMES?.[book.id], ...(window.CAROUSEL_SCENES?.[book.id] || [])].filter(Boolean);
+    const plate = window.BOOK_PLATES?.[book.id];
+    const preview = frames.find(frame => frame.bookPlate) || frames[0] || plate || db.displayPreview(book);
+    if (!preview) return icon("book", 72);
+    const alt = preview === plate ? book.title : local(preview.label || book.coverAlt) || book.title;
+    return image(preview.path, alt);
   }
   function resultCard(book) {
     const details = route(`book/${encodeURIComponent(book.id)}`, state.params);
