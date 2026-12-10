@@ -7,7 +7,7 @@ Object.assign(window.EDITORIAL, {
         "en": "Vitaly Bezrogov"
       },
       "dates": "1959–2019",
-      "photo": "assets/editorial/vitaly-bezrogov.webp",
+      "photo": "assets/editorial/vitaly-bezrogov-cropped.jpg",
       "role": {
         "ru": "Доктор педагогических наук, член-корреспондент РАО",
         "en": "Doctor of Sciences in Pedagogy, Corresponding Member of the Russian Academy of Education"
@@ -125,7 +125,7 @@ Object.assign(window.EDITORIAL, {
         "en": "Elena Efimova"
       },
       "dates": "",
-      "photo": "assets/editorial/elena-efimova-portrait.jpg",
+      "photo": "assets/editorial/elena-efimova-cropped.jpg",
       "role": {
         "ru": "Кандидат педагогических наук, старший методист",
         "en": "PhD in Pedagogic Sciences, Senior Methodologist"
@@ -156,7 +156,7 @@ Object.assign(window.EDITORIAL, {
         "ru": "Егорова Анастасия Юрьевна",
         "en": "Anastasiya Egorova"
       },
-      "photo": "assets/editorial/egorova.webp",
+      "photo": "assets/editorial/egorova-cropped.jpg",
       "role": {
         "ru": "Кандидат педагогических наук",
         "en": "PhD (Pedagogical Sciences)"
@@ -190,7 +190,7 @@ Object.assign(window.EDITORIAL, {
         "ru": "Илюха Ольга Павловна",
         "en": "Olga Ilyukha"
       },
-      "photo": "assets/editorial/ilyukha.webp",
+      "photo": "assets/editorial/ilyukha-cropped.jpg",
       "role": {
         "ru": "Доктор исторических наук",
         "en": "Dr. Sc. (History)"
@@ -225,7 +225,7 @@ Object.assign(window.EDITORIAL, {
         "ru": "Кароли Дорена",
         "en": "Caroli Dorena"
       },
-      "photo": "assets/editorial/caroli.webp",
+      "photo": "assets/editorial/caroli-cropped.jpg",
       "role": {
         "ru": "PhD (История и цивилизации), доцент",
         "en": "PhD (History and Civilization), associate professor"
@@ -260,7 +260,7 @@ Object.assign(window.EDITORIAL, {
         "ru": "Кондратьева Галина Вячеславовна",
         "en": "Kondratyeva Galina"
       },
-      "photo": "assets/editorial/kondratyeva.webp",
+      "photo": "assets/editorial/kondratyeva-cropped.jpg",
       "role": {
         "ru": "Кандидат педагогических наук",
         "en": "PhD (Pedagogical Sciences)"
@@ -292,7 +292,7 @@ Object.assign(window.EDITORIAL, {
         "ru": "Корзо Маргарита Анатольевна",
         "en": "Korzo Margarita A."
       },
-      "photo": "assets/editorial/korzo.webp",
+      "photo": "assets/editorial/korzo-cropped.jpg",
       "role": {
         "ru": "Кандидат исторических наук",
         "en": "PhD (History)"
@@ -325,7 +325,7 @@ Object.assign(window.EDITORIAL, {
         "ru": "Костина Татьяна Владимировна",
         "en": "Tatiana Kostina"
       },
-      "photo": "assets/editorial/kostina.webp",
+      "photo": "assets/editorial/kostina-cropped.jpg",
       "role": {
         "ru": "Кандидат исторических наук",
         "en": "PhD (History)"
@@ -357,7 +357,7 @@ Object.assign(window.EDITORIAL, {
         "ru": "Кошелева Ольга Евгеньевна",
         "en": "Olga E. Kosheleva"
       },
-      "photo": "assets/editorial/kosheleva.webp",
+      "photo": "assets/editorial/kosheleva-cropped.jpg",
       "role": {
         "ru": "Доктор исторических наук",
         "en": "Dr. Sc. (History)"
@@ -392,7 +392,7 @@ Object.assign(window.EDITORIAL, {
         "ru": "Левинсон Кирилл Алексеевич",
         "en": "Kirill Levinson"
       },
-      "photo": "assets/editorial/levinson.webp",
+      "photo": "assets/editorial/levinson-cropped.jpg",
       "role": {
         "ru": "Кандидат исторических наук",
         "en": "C. Sc. (History), Dr. phil. (History)"
@@ -425,7 +425,7 @@ Object.assign(window.EDITORIAL, {
         "ru": "Макаревич Галина Викторовна",
         "en": "Makarevich Galina"
       },
-      "photo": "assets/editorial/makarevich.webp",
+      "photo": "assets/editorial/makarevich-cropped.jpg",
       "role": {
         "ru": "Кандидат культурологии",
         "en": "PhD (Cultural Studies)"
@@ -471,7 +471,7 @@ Object.assign(window.EDITORIAL, {
         "ru": "Маслинская Светлана Геннадьевна",
         "en": "Svetlana Gennadyevna Maslinskaya"
       },
-      "photo": "assets/editorial/maslinskaya.webp",
+      "photo": "assets/editorial/maslinskaya-cropped.jpg",
       "role": {
         "ru": "Кандидат филологических наук",
         "en": "PhD in Philology"
@@ -500,7 +500,7 @@ Object.assign(window.EDITORIAL, {
         "ru": "Мошкова Людмила Владимировна",
         "en": "Moshkova Ludmila"
       },
-      "photo": "assets/editorial/moshkova.webp",
+      "photo": "assets/editorial/moshkova-cropped.jpg",
       "role": {
         "ru": "Кандидат исторических наук",
         "en": "PhD (History)"
@@ -538,7 +538,7 @@ Object.assign(window.EDITORIAL, {
         "ru": "Ненарокова Мария Равильевна",
         "en": "Maria Nenarokova"
       },
-      "photo": "assets/editorial/nenarokova.webp",
+      "photo": "assets/editorial/nenarokova-cropped.jpg",
       "role": {
         "ru": "Доктор филологических наук",
         "en": "Doctor of Philology"
@@ -572,7 +572,7 @@ Object.assign(window.EDITORIAL, {
         "ru": "Пашкова Татьяна Ильинична",
         "en": "Pashkova Tatiana"
       },
-      "photo": "assets/editorial/pashkova.webp",
+      "photo": "assets/editorial/pashkova-cropped.jpg",
       "role": {
         "ru": "Кандидат исторических наук",
         "en": "PhD (History), Associate Professor"
@@ -609,7 +609,7 @@ Object.assign(window.EDITORIAL, {
         "ru": "Рожков Александр Юрьевич",
         "en": "Rozhkov Alexander"
       },
-      "photo": "assets/editorial/rozhkov.webp",
+      "photo": "assets/editorial/rozhkov-cropped.jpg",
       "role": {
         "ru": "Доктор исторических наук, профессор",
         "en": "Sc.D (History), Professor"
@@ -641,7 +641,7 @@ Object.assign(window.EDITORIAL, {
         "ru": "Ромашина Екатерина Юрьевна",
         "en": "Romashina Ekaterina"
       },
-      "photo": "assets/editorial/romashina.webp",
+      "photo": "assets/editorial/romashina-cropped.jpg",
       "role": {
         "ru": "Доктор педагогических наук, профессор",
         "en": "Sc.D. (Pedagogy), Professor"
@@ -678,7 +678,7 @@ Object.assign(window.EDITORIAL, {
         "ru": "Срока Венделин",
         "en": "Sroka Wendelin"
       },
-      "photo": "assets/editorial/sroka.webp",
+      "photo": "assets/editorial/sroka-cropped.jpg",
       "role": {
         "ru": "Доктор наук (образование)",
         "en": "Dr. phil. (educational sciences)"
@@ -708,7 +708,7 @@ Object.assign(window.EDITORIAL, {
         "ru": "Тендрякова Мария Владимировна",
         "en": "Tendryakova  Maria"
       },
-      "photo": "assets/editorial/tendryakova.webp",
+      "photo": "assets/editorial/tendryakova-cropped.jpg",
       "role": {
         "ru": "Кандидат исторических наук, доцент",
         "en": "PhD (History)"
@@ -754,7 +754,7 @@ Object.assign(window.EDITORIAL, {
         "ru": "Тетерин Иван Игорьевич",
         "en": "Ivan Teterin"
       },
-      "photo": "assets/editorial/teterin.webp",
+      "photo": "assets/editorial/teterin-cropped.jpg",
       "role": {
         "ru": "Кандидат педагогических наук",
         "en": "PhD (Pedagogical Sciences)"
@@ -785,7 +785,7 @@ Object.assign(window.EDITORIAL, {
         "ru": "Халилова Зилола Эркиновна",
         "en": "Khalilova Zilola"
       },
-      "photo": "assets/editorial/khalilova.webp",
+      "photo": "assets/editorial/khalilova-cropped.jpg",
       "role": {
         "ru": "Кандидат исторических наук",
         "en": "PhD (Historical Sciences)"

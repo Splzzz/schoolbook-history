@@ -436,18 +436,7 @@ input::placeholder { color:#71695d; opacity:1; }
 .study-file { align-self:center; display:grid; justify-items:start; gap:.45rem; max-width:16rem; }
 .person-index { display:flex; flex-wrap:wrap; gap:.6rem 1.8rem; margin-bottom:1.4rem; }
 .person { border:1px solid var(--rule); padding:clamp(1.1rem,3vw,2.4rem); margin-block:1.25rem; display:grid; grid-template-columns:clamp(9rem,20vw,15rem) minmax(0,1fr); gap:clamp(1.25rem,3vw,3rem); align-items:start; scroll-margin-top:1rem; }
-.person-photo img { display:block; width:100%; height:auto; aspect-ratio:4 / 5; object-fit:contain; background:var(--paper); border:1px solid var(--rule); }
-.person-photo.bezrogov img { object-view-box:inset(0 3% 0 22%); }
-.person-photo.efimova img { object-view-box:inset(0 14% 0 12%); }
-.person-photo.egorova img { object-view-box:inset(0 5% 0 2%); }
-.person-photo.ilyukha img { object-view-box:inset(0 21% 0 19%); }
-.person-photo.caroli img { object-view-box:inset(0 24% 0 13%); }
-.person-photo.kondratyeva img { object-view-box:inset(0 12% 0 21%); }
-.person-photo.kosheleva img { object-view-box:inset(0 20% 0 14%); }
-.person-photo.moshkova img { object-view-box:inset(5% 8% 3% 9%); }
-.person-photo.pashkova img { object-view-box:inset(0 17% 0 11%); }
-.person-photo.rozhkov img { object-view-box:inset(0 32% 0 0); }
-.person-photo.tendryakova img { object-view-box:inset(0 6% 0 0); }
+.person-photo img { display:block; width:100%; height:auto; aspect-ratio:38 / 47; object-fit:contain; background:var(--paper); border:1px solid var(--rule); }
 .person-text { min-width:0; overflow-wrap:anywhere; }
 .person-text h2 { margin:0; }
 .person-languages,.person-id { font-size:1rem; }
